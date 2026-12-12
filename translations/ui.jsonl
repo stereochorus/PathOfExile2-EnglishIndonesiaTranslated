@@ -11412,3 +11412,2036 @@
 {"id": "920f29a918c1", "tr": "Bicaralah dengan Rafe tentang Harta Terlarang"}
 {"id": "6f94d745aaf3", "tr": "Bicaralah dengan Rafe tentang Den of Pleasure"}
 {"id": "085f23f988a0", "tr": "Bicaralah dengan Rafe tentang Blighted Crypt"}
+{"id": "dcebf2c65d35", "tr": "Transmuted Reliquary"}
+{"id": "f00a222b099c", "tr": "Augmented Reliquary"}
+{"id": "fd162940e815", "tr": "Regal Reliquary"}
+{"id": "e14277582bc0", "tr": "Exalted Reliquary"}
+{"id": "9c811ce25167", "tr": "Master Aktif"}
+{"id": "f5df8dad765c", "tr": "Tidak ada Item yang bisa digunakan."}
+{"id": "2da4f890b0ab", "tr": "Atur Skill agar memakai pengaturan target <b>{Melee} atau <b>{Ranged}."}
+{"id": "559d8e1dda32", "tr": "Menyelam"}
+{"id": "0a8a6dff9f79", "tr": "<<endgame_objective_bullet_point>>[MapBoss| Defeat {0}]"}
+{"id": "0ba5ff710138", "tr": "<<endgame_objective_bullet_point>>[MapBossMapDrop| Defeat {0}]"}
+{"id": "6ec5090c89e5", "tr": "<<endgame_objective_bullet_point>> Map Selesai"}
+{"id": "320fc1c98377", "tr": "<<endgame_objective_bullet_point>> Kalahkan Corrupted Boss"}
+{"id": "993b256c74e1", "tr": "<<endgame_objective_bullet_point>> Kalahkan Immured Fury"}
+{"id": "6e9f3d5d8306", "tr": "<<endgame_objective_bullet_point>> [RareMonsterMapDrop|Kill all Rare Monsters]"}
+{"id": "d657aa2f804b", "tr": "<<endgame_objective_bullet_point>> Selesaikan semua Abyss"}
+{"id": "94957b0dd30f", "tr": "<<endgame_objective_bullet_point>> Selesaikan Abyssal Depths"}
+{"id": "ace8d69401c8", "tr": "<b>{Mode Auto-Target} Aktif!"}
+{"id": "07a2e9ba3eff", "tr": "<b>{Mode Target Melee} Aktif untuk SEMUA skill!"}
+{"id": "563ba349492d", "tr": "<b>{Mode Target Ranged} Aktif untuk SEMUA skill!"}
+{"id": "2635560b2536", "tr": "{0} Kontrol gerak sangat memengaruhi prioritas Auto-target."}
+{"id": "3ce36f7adb87", "tr": "Arah hadap karaktermu memengaruhi prioritas Auto-target."}
+{"id": "379762c73034", "tr": "Precise Target Area memfokuskan auto-target berdasarkan arah bidikanmu."}
+{"id": "26471d5ed7de", "tr": "Wide Target Area memberi auto-target yang merata ke segala arah."}
+{"id": "3d293f8f6d3d", "tr": "Proximity Bias dikurangi agar jarak lebih sedikit memengaruhi Auto-target."}
+{"id": "ea87d41f237b", "tr": "Proximity Bias ditingkatkan agar musuh yang berdekatan diprioritaskan."}
+{"id": "6be8e1ab98f2", "tr": "Semua musuh punya bias yang sama untuk pemilihan Auto-target."}
+{"id": "b042e840e4a5", "tr": "Musuh <unique>{Boss} dan <rare>{Rare} punya bias ringan pada pemilihan Auto-target."}
+{"id": "809b86d85b28", "tr": "Musuh <unique>{Boss} dan <rare>{Rare} mudah ditargetkan oleh pemilihan Auto-target."}
+{"id": "a950133c79e8", "tr": "Musuh <unique>{Boss} dan <rare>{Rare} akan selalu ditargetkan lebih dulu dibanding musuh lain dalam jangkauan."}
+{"id": "08404f8ac3f2", "tr": "Gunakan {0} untuk memilih target secara manual tanpa mengunci target."}
+{"id": "4e9d9e5ea954", "tr": "Gunakan {0} untuk mengunci target. Kunci bertahan selama serangan berlanjut."}
+{"id": "e7f4462fef88", "tr": "Atur preferensi target Anda.\r\nPreferensi target disimpan per karakter."}
+{"id": "c28b62254f29", "tr": "Lihat Semua Progres"}
+{"id": "1fff564df3bb", "tr": "Target Aktif"}
+{"id": "64e094f80fb7", "tr": "Target Valid"}
+{"id": "d4cb4555e96e", "tr": "Boss Enemy"}
+{"id": "6627b9734f97", "tr": "Atau pilih favorit yang ada untuk menimpanya."}
+{"id": "4a6423a8596c", "tr": "Timpa Favorit yang Ada"}
+{"id": "6e4cbe23817a", "tr": "Yakin ingin menimpa isi {0}?"}
+{"id": "bada31cca6c8", "tr": "{0} telah diperbarui."}
+{"id": "f3c59dfc02c0", "tr": "Terapkan Pengaturan Melee ke Semua"}
+{"id": "876ea4b5aebe", "tr": "Terapkan Pengaturan Ranged ke Semua"}
+{"id": "f6f25541c040", "tr": "{0} Ubah pengaturan target Anda"}
+{"id": "2b7dcbc80620", "tr": "Disarankan untuk Melee"}
+{"id": "fa2bdfefa6e7", "tr": "Disarankan untuk Ranged"}
+{"id": "fad0da5b63bc", "tr": "<b>{Reliquary Key} diperlukan untuk membuka Vault."}
+{"id": "ecd2997a9ce6", "tr": "Terapkan Langsung"}
+{"id": "9dd6f522cf26", "tr": "Target Crafting"}
+{"id": "a7b943757730", "tr": "Memeriksa Stash"}
+{"id": "5ae0e2b446e5", "tr": "Item di Stash Anda saat ini tidak tersedia."}
+{"id": "34f6e5633e64", "tr": "Tidak Ada Item yang Bisa Dipakai"}
+{"id": "c12faf92ae25", "tr": "Bell of Felicity"}
+{"id": "769867d400ef", "tr": "Bell of Hope"}
+{"id": "e77424199315", "tr": "Bell of Auspice"}
+{"id": "ae567884d7cf", "tr": "Cocoon"}
+{"id": "749fc9684d1b", "tr": "Lepas Gem"}
+{"id": "783f414ddc1b", "tr": "Pilih Gem"}
+{"id": "42ee428c4dd1", "tr": "Ambil Hadiah Anda dan akhiri Trial, atau lanjutkan Trial untuk mendapat lebih banyak Hadiah"}
+{"id": "b16886234eb2", "tr": "Tawaran Trialmaster"}
+{"id": "1008a5c9329c", "tr": "Pilih Gem yang akan dipakai"}
+{"id": "e4e99b33ddc5", "tr": "Tidak Ada Gem yang Bisa Dipakai"}
+{"id": "e6db87c54a7e", "tr": "Uncut Skill Gems"}
+{"id": "6288066c1092", "tr": "Uncut Support Gems"}
+{"id": "5302a59fdcc9", "tr": "Uncut Spirit Gems"}
+{"id": "262940be2533", "tr": "Spirit Gems"}
+{"id": "e5c7492e219e", "tr": "Disarankan untuk Melee Dan Ranged"}
+{"id": "9a278f83854f", "tr": "Yakin ingin mengakhiri Trial?"}
+{"id": "e0da7895c932", "tr": "Yakin ingin meninggalkan trial? Semua progres dan Hadiah Trial saat ini akan hilang."}
+{"id": "caabef0434ae", "tr": "Interaksi\r\nTahan: Beli Item"}
+{"id": "a31f6f0fe23e", "tr": "Interaksi\r\nTahan: Identifikasi Item"}
+{"id": "cc63a6672fb3", "tr": "Gunakan Waypoint\r\nTahan: Pergi ke Kota"}
+{"id": "f27623e77893", "tr": "Inventaris Anda terlalu penuh untuk memilih opsi ini."}
+{"id": "deec65a187a0", "tr": "Support Strength"}
+{"id": "d0ac6176b93b", "tr": "Support Dexterity"}
+{"id": "54f0a840ef91", "tr": "Support Intelligence"}
+{"id": "5fcef4019c8d", "tr": "Gem yang Bisa Dipakai"}
+{"id": "1515016b7529", "tr": "Lineage Supports"}
+{"id": "0949532a2a89", "tr": "Kalguuran Skills"}
+{"id": "bafabd357189", "tr": "Spectre / Tamed Beast"}
+{"id": "c29ea6ff167a", "tr": "Mulai Encounter\r\nTahan: Gunakan Currency"}
+{"id": "99ea8235a9c5", "tr": "Tahan untuk Memulai Encounter"}
+{"id": "5270ac8e3653", "tr": "Mulai Encounter\r\nTap: Ubah Pilihan"}
+{"id": "83d3e6f81151", "tr": "Tidak ada Item di Inventaris Anda yang bisa diterapkan."}
+{"id": "7431466487d4", "tr": "Bust of High Templar Voll"}
+{"id": "c2a119d92b7a", "tr": "Bust of High Templar Maxarius"}
+{"id": "fc889c18c650", "tr": "Bust of High Templar Speratus"}
+{"id": "78fef8a9f353", "tr": "Bust of High Templar Gallio"}
+{"id": "4ab11be1f7b2", "tr": "Voll's Plinth"}
+{"id": "36c7258d1198", "tr": "Maxarius' Plinth"}
+{"id": "20d2a78a4fa7", "tr": "Speratus' Plinth"}
+{"id": "d11abaf24081", "tr": "Gallio's Plinth"}
+{"id": "8d8e90814e30", "tr": "Pemindahan cepat tidak dapat dilakukan."}
+{"id": "69da6c8f6972", "tr": "Ornate Display"}
+{"id": "18846f72a591", "tr": "Sesuatu bergeser terbuka di bagian lain rumah."}
+{"id": "7182f4f5a2f8", "tr": "Selesaikan Ritual di Area untuk mendapatkan Favour"}
+{"id": "13407ba47a88", "tr": "Simpan Pencarian"}
+{"id": "9f92f1094e87", "tr": "Simpan pencarian ini ke favorit Anda"}
+{"id": "0aed6edde214", "tr": "Ubah pencarian ini di favorit Anda"}
+{"id": "f313a0b1810b", "tr": "Simpan sebagai"}
+{"id": "ca6643e0d222", "tr": "Masukkan Nama..."}
+{"id": "e9e8d1f5bc85", "tr": "Favorit Baru"}
+{"id": "2f4bd749ecf7", "tr": "Panel"}
+{"id": "cac431c6e126", "tr": "Tomb of the Infected Templar"}
+{"id": "a47a460b6412", "tr": "Dominus mengira penyakit ini sudah terkendali, tapi tahun-tahun membuktikan sebaliknya"}
+{"id": "da6c39d2b5bc", "tr": "Ascension of the Sekhema"}
+{"id": "9c1636dcc57e", "tr": "Pasir Vastiri terdiam di hadapannya"}
+{"id": "086b4f1717d2", "tr": "Hubris of the Thaumaturge"}
+{"id": "8f99bba88e26", "tr": "Untuk menyelamatkan Vaal, ia mengutuk mereka menjadi batu"}
+{"id": "4f8488253569", "tr": "Rule of the Chieftain"}
+{"id": "51ec6835f290", "tr": "Jalannya menuntut kesetiaan dengan segala cara"}
+{"id": "def99fdd529b", "tr": "Church of the Broken"}
+{"id": "19809daec933", "tr": "Ia membesarkan dan memelihara kehancuran dunia"}
+{"id": "a36fdd19e8fe", "tr": "Den of the Beast"}
+{"id": "63cdfa28d844", "tr": "Meski mustahil, ia harus dibunuh"}
+{"id": "b0ed7793f5c2", "tr": "Anda telah menyelesaikan semua Ritual di Area ini"}
+{"id": "c742f9c8d424", "tr": "Golden Bust"}
+{"id": "9a7ad8753bb3", "tr": "Memerlukan nama yang valid"}
+{"id": "1844a85cdf8b", "tr": "Batas pencarian tersimpan tercapai"}
+{"id": "cb04a5399e8e", "tr": "Ganti pencarian Anda saat ini dengan pencarian tersimpan ini?"}
+{"id": "84219262228f", "tr": "Timpa"}
+{"id": "5d1f469cb6ad", "tr": "Yakin ingin menimpa pencarian tersimpan ini?"}
+{"id": "52d90b5dd650", "tr": "Ukuran Daftar Info"}
+{"id": "3f7a937e1553", "tr": "Mengatur ukuran daftar di sisi kanan layar."}
+{"id": "12bb70e21383", "tr": "Biaya Tribute terlampaui sebesar {0}x <<RitualTribute>>, memakai {1}% lebih banyak Offered Tribute"}
+{"id": "47e9554608c8", "tr": "Tribute yang tidak cukup akan memakai {0}% lebih banyak Offered Tribute"}
+{"id": "df181877e70a", "tr": "{0}x <<RitualTribute>> Tribute"}
+{"id": "ef40b8ebac28", "tr": "Ganti pencarian Anda saat ini dengan pencarian terbaru ini?"}
+{"id": "dd6cd018a181", "tr": "Kata Kunci Dicari:"}
+{"id": "7d3d60e8d5e1", "tr": "Tipe Item Dicari:"}
+{"id": "67fb20fc6259", "tr": "Kategori Item Dicari:"}
+{"id": "4d46b14e3f09", "tr": "Harga Dicek:"}
+{"id": "a594c43766a9", "tr": "Favorit Dicari:"}
+{"id": "beb44518885b", "tr": "Buka Atlas Anda"}
+{"id": "5279ec9e6671", "tr": "Spyglass"}
+{"id": "b6f9ef404dd4", "tr": "Foul Oubliette"}
+{"id": "a46df66fe7c7", "tr": "Dipenuhi hama yang berkembang biak di tengah kebusukan Oriath"}
+{"id": "d47ed974bdbe", "tr": "Turncoat's Landing"}
+{"id": "4a6a0b88b791", "tr": "Mereka yang membelot dibiarkan untuk burung camar"}
+{"id": "b1d31c9d1a06", "tr": "Gunakan Pencarian Keyboard"}
+{"id": "1a58cfc3e7f0", "tr": "Buka Stash\r\nTahan: Pengaturan Stash"}
+{"id": "c96ad8c61fa1", "tr": "<bigger>{<<xbox_button_rb>>} Pilih & Mulai Encounter"}
+{"id": "c3f2676719e1", "tr": "Aktifkan Pratinjau Karakter"}
+{"id": "df8e186a6a33", "tr": "Mengaktifkan pratinjau karakter saat menu layar penuh ditampilkan.\r\nPengaturan ini hanya berlaku untuk mode panel layar penuh."}
+{"id": "a04127b8cbee", "tr": "Pilih Kata Kunci yang akan dipakai dalam pencarian Anda\r\nMenampilkan semua Kata Kunci yang tersedia"}
+{"id": "7a36bfb360ce", "tr": "Simpan & Terapkan Pencarian"}
+{"id": "75d881657649", "tr": "Buat Kata Kunci kustom..."}
+{"id": "783a78c53e7f", "tr": "Terapkan Kata Kunci"}
+{"id": "856e16b56f90", "tr": "Buat Filter Pencarian Baru"}
+{"id": "4b26d222cc31", "tr": "Tahan: Gunakan Currency"}
+{"id": "024a74528ba5", "tr": "Map Selesai: {0}"}
+{"id": "e710a398670e", "tr": "<crafted>{Meningkatkan Skill Level memperbaiki stat dasar Minion}"}
+{"id": "b987a037ee12", "tr": "Tinggalkan Mimpi"}
+{"id": "265b73784f56", "tr": "Promenade of Heroes"}
+{"id": "b8bddb283aab", "tr": "Penghormatan bagi para pahlawan gemilang Grand Arena"}
+{"id": "d5f10bb6d641", "tr": "Pilih Kata Kunci yang akan dipakai dalam pencarian Anda\r\nMenampilkan saran berdasarkan Skill & Perlengkapan Anda"}
+{"id": "da2b8c0e61cd", "tr": "Pencarian penuh \r\n{0} Kata Kunci diizinkan per Pencarian"}
+{"id": "e0352ee50463", "tr": "Semua Kata Kunci yang Tersedia"}
+{"id": "bb234d8e65f2", "tr": "Hanya Kata Kunci yang Disarankan"}
+{"id": "5eff9be5d40a", "tr": "Yakin ingin menghapus pencarian ini?"}
+{"id": "80c4e3dc953e", "tr": "Offhand"}
+{"id": "f749d85face6", "tr": "Flask"}
+{"id": "4f50e0325b2b", "tr": "Pilih Perlengkapan"}
+{"id": "247762353cfc", "tr": "Tidak Ada Item yang Bisa Dipakai"}
+{"id": "183f64ccc8f1", "tr": "Memuat Data..."}
+{"id": "4e66cb938e5d", "tr": "Crypt of the Faithful"}
+{"id": "1440b013bb56", "tr": "Cahayanya membara murni di hati mereka"}
+{"id": "695d6b281470", "tr": "Shrine of the Dark Brother"}
+{"id": "2c3343c87be2", "tr": "Secara diam-diam sang kambing hitam dipuja"}
+{"id": "32a9f962b858", "tr": "Cecilia's Hedge Maze"}
+{"id": "8331ae15a3c5", "tr": "Tempat kaki dulu melangkah tanpa beban"}
+{"id": "78b09ef150c6", "tr": "Cecilia's Conservatory"}
+{"id": "59db095fa98f", "tr": "Ia menanam pangan dan menjaga kampung kumuh tetap kenyang"}
+{"id": "3428adfc29a7", "tr": "The Night Watch"}
+{"id": "bd0a7c8a2d1d", "tr": "Dermaga harus dibersihkan dari semua yang menodainya"}
+{"id": "f67bd9f14619", "tr": "The Orphanage"}
+{"id": "48369a02bb3c", "tr": "Rumah bagi mereka yang terbuang setelah harapan mati"}
+{"id": "5d548eb6e037", "tr": "Court of Wasting"}
+{"id": "1ebd2146c14c", "tr": "Monumen keberanian memelintir menjadi kekejian yang membusuk"}
+{"id": "e89e2705e36a", "tr": "Hall of Auria"}
+{"id": "eee4a03edeed", "tr": "Kemewahan berlapis emas yang dirawat seorang pelayan terhukum"}
+{"id": "3ae4a159e058", "tr": "Site of the Chosen"}
+{"id": "34d369163280", "tr": "Hanya satu yang layak lulus ujian terakhir"}
+{"id": "6b6cba4f4230", "tr": "Pulpit of the Pontifex"}
+{"id": "39017fdea1e8", "tr": "Ia memastikan tak ada yang diserahkan pada kebetulan"}
+{"id": "869425838a33", "tr": "The Belltower"}
+{"id": "98e273cf889e", "tr": "Esok berdentang untuk Saviour yang akan datang"}
+{"id": "128fd4d3357d", "tr": "Precipice of Tomorrow"}
+{"id": "c3f9c5a434cb", "tr": "Sang Beast telah tumbuh dan menuju ritual Utopia"}
+{"id": "62cfe0a67f5b", "tr": "Loose Membrane"}
+{"id": "bfd6b51a6762", "tr": "Jadikan portal favorit"}
+{"id": "9eb6e47fc24a", "tr": "Batalkan portal favorit"}
+{"id": "313e131a70c5", "tr": "Anda hanya bisa memiliki {0} portal favorit. Hapus satu dari favorit Anda sebelum memilih yang lain."}
+{"id": "c258c6a3aea9", "tr": "Theater of Flesh"}
+{"id": "c2bd5cbdffc6", "tr": "Harga tiket masuk bisa jadi nyawa Anda"}
+{"id": "35d9547bc651", "tr": "Valora's Suite"}
+{"id": "0879a51670a9", "tr": "Sang Madam dari Den itu selalu meninggalkan bekas"}
+{"id": "e37f33db41c4", "tr": "The Menagerie Suite"}
+{"id": "2c73a1bdc03b", "tr": "Beberapa selera meninggalkan lebih banyak pertanyaan daripada jawaban"}
+{"id": "7a5ba73fb899", "tr": "Blood Basin"}
+{"id": "4bd6246cb3c5", "tr": "Kembalikan Pedang"}
+{"id": "8fd5c949b4c9", "tr": "Bangun Kastil"}
+{"id": "316395d83c7a", "tr": "The Last Bastion"}
+{"id": "3b3c9a7a8bd2", "tr": "Hunting Ground: {0}"}
+{"id": "51ef5570e013", "tr": "Letakkan Item di Weapon Set II"}
+{"id": "b747cdce8184", "tr": "Terapkan & Tutup"}
+{"id": "50290ae296bd", "tr": "Hapus Perubahan"}
+{"id": "2954684a5ae0", "tr": "Kandang"}
+{"id": "00ddb75c3d60", "tr": "Ikat <<gamepad_interact>> untuk Menghidupkan"}
+{"id": "01be2d38bbc2", "tr": "Corrupted Precursor Beacon"}
+{"id": "8c5b8feafc0d", "tr": "Aktifkan Corrupted Precursor Beacon."}
+{"id": "7de90a65241a", "tr": "Umum"}
+{"id": "a6c045d9ea69", "tr": "Langka"}
+{"id": "18366fd39ed8", "tr": "Daftar abaikan dikosongkan"}
+{"id": "03684916b976", "tr": "Interaksi\r\nTahan: Peta Misi"}
+{"id": "286378bf777f", "tr": "Perbendaharaan"}
+{"id": "d8b4b2ce0bf4", "tr": "Eternal Blood Basin telah terungkap."}
+{"id": "cdeaa0fc1159", "tr": "Toko Penukaran"}
+{"id": "b46e94f55ea7", "tr": "Pintu Masuk Event"}
+{"id": "6ba8bf8509a9", "tr": "Durasi Event"}
+{"id": "8b2c52d13901", "tr": "Batas penukaran"}
+{"id": "ec5d7d5b5a1f", "tr": "Akun dengan nama ini sudah ada."}
+{"id": "9a554717e16a", "tr": "Nama akun minimal 3 karakter dan hanya boleh berisi karakter a-z, 0-9 dan _"}
+{"id": "1ee602d208a7", "tr": "Alamat email tidak valid."}
+{"id": "e1117cf3854e", "tr": "Akun dengan alamat email ini sudah ada."}
+{"id": "ed026972f49f", "tr": "Akun yang dimaksud tidak ada."}
+{"id": "351dbfe37efc", "tr": "Kata sandi salah untuk akun ini."}
+{"id": "7db78e15bc46", "tr": "Operasi tidak dapat diselesaikan karena akun ini sudah dipakai masuk oleh orang lain."}
+{"id": "5dc21c400a48", "tr": "Akses ke game saat ini tidak diaktifkan pada akun ini."}
+{"id": "59dd02c6354e", "tr": "Orang lain telah masuk ke akun ini."}
+{"id": "7a8f62c65b34", "tr": "Operasi ini mengharuskan akun dalam keadaan masuk."}
+{"id": "12ce47c6e97e", "tr": "Operasi melewati batas waktu."}
+{"id": "ad79105b3d9e", "tr": "Terputus dari server."}
+{"id": "6b7b4d5bc65f", "tr": "Generator terrain di klien tidak sinkron dengan server. Buat instance baru dan coba lagi."}
+{"id": "8328c8af11ea", "tr": "Terjadi pemutusan koneksi yang tidak terduga."}
+{"id": "8925183c6036", "tr": "Karakter yang dimaksud tidak ada."}
+{"id": "5148e7647024", "tr": "Terjadi upaya mengambil karakter yang bukan milik akun ini."}
+{"id": "fdc4a5477219", "tr": "Item tertaut yang dimaksud tidak ada."}
+{"id": "3289a5d11431", "tr": "Terjadi kesalahan database yang tidak terduga. Coba lagi."}
+{"id": "48193df01499", "tr": "Akun telah dipindahkan ke instance lain."}
+{"id": "960e3942f21b", "tr": "Karakter dengan nama ini sudah ada."}
+{"id": "d43d2a850033", "tr": "Nama karakter mengandung karakter tidak valid. Nama yang valid hanya berisi huruf dan garis bawah."}
+{"id": "ce65215b7cfe", "tr": "Nama karakter terlalu panjang."}
+{"id": "74fb1e25c413", "tr": "Class karakter tidak valid."}
+{"id": "29f39eb82cec", "tr": "League ini tidak ada."}
+{"id": "c5b5b67e583b", "tr": "Flag karakter tidak valid."}
+{"id": "907be0791cf1", "tr": "League dengan nama ini sudah ada."}
+{"id": "3bc9b284b728", "tr": "Nama league tidak valid."}
+{"id": "84295f698c9d", "tr": "Deskripsi league tidak valid."}
+{"id": "51f22711a924", "tr": "Operasi tidak dapat diselesaikan karena Anda sudah berada dalam party."}
+{"id": "4f202c835df8", "tr": "Karakter Anda bukan pemilik item ini."}
+{"id": "45d458f0f79d", "tr": "Target operasi ini bukan anggota party."}
+{"id": "4e602278585a", "tr": "Anda tidak dapat melakukan operasi ini karena bukan pemimpin party"}
+{"id": "b0fb4592904c", "tr": "Party tidak ada."}
+{"id": "dd0e3dfe8142", "tr": "Hanya Party Leader yang dapat membuka Map Portal. Party Leader dapat mengangkat pemain lain menjadi Party Leader dari UI Party."}
+{"id": "4e8c81a9a3fd", "tr": "Layanan tidak ada."}
+{"id": "74ee9a617317", "tr": "Layanan tidak merespons perintah ini, atau ada kesalahan sintaks."}
+{"id": "548d3e4324d7", "tr": "Tidak dapat menghubungi layanan."}
+{"id": "53e69c5557fd", "tr": "Anda harus berada dalam party dengan pemain ini."}
+{"id": "34ec30c7233f", "tr": "Anda tidak berada dalam party ini."}
+{"id": "9512340c0f8d", "tr": "Instance penuh."}
+{"id": "38a028024294", "tr": "Transfer ke instance ini tidak diizinkan dengan cara ini."}
+{"id": "d46272871182", "tr": "Sisi lain portal terputus."}
+{"id": "01b46d8f1e73", "tr": "Karakter itu berada di League yang berbeda."}
+{"id": "369a5cff6396", "tr": "Realm sedang down untuk perawatan. Coba lagi nanti."}
+{"id": "2b639200655e", "tr": "Autentikasi Anda untuk transfer instance tidak valid."}
+{"id": "088213e1a5ff", "tr": "Party Anda penuh."}
+{"id": "996f18e9802c", "tr": "Anda tidak punya slot karakter tersisa."}
+{"id": "9c13ab9551f6", "tr": "Kunci aktivasi tidak valid."}
+{"id": "983888979ab3", "tr": "Akun dengan alamat email ini sudah dibuat. Anda harus memverifikasi akun lewat email sebelum masuk."}
+{"id": "37b4b75a809c", "tr": "Harap isi semua kolom yang wajib diisi."}
+{"id": "db8ac7ce2857", "tr": "Argumen tidak valid."}
+{"id": "48a0fb6cefc5", "tr": "Game telah berakhir."}
+{"id": "1703b33ce4fa", "tr": "League telah berakhir. Anda tidak bisa lagi membuat karakter di dalamnya."}
+{"id": "7b9861c0267f", "tr": "Pendaftaran ke league ini telah ditutup."}
+{"id": "7a6f5a3c5f51", "tr": "Akun ini sudah ada di daftar abaikan Anda."}
+{"id": "fdd0ce15e4fd", "tr": "Akun ini tidak ada di daftar abaikan Anda."}
+{"id": "866fe0f9d650", "tr": "Daftar abaikan Anda penuh."}
+{"id": "525a5e4869bc", "tr": "Tidak dapat menambahkan {0} ke daftar abaikan karena: {1}"}
+{"id": "1f8abba2458d", "tr": "{0} telah ditambahkan ke daftar abaikan Anda."}
+{"id": "4fe079b460cd", "tr": "Tidak dapat menghapus {0} dari daftar abaikan karena: {1}"}
+{"id": "4f8063705705", "tr": "{0} telah dihapus dari daftar abaikan Anda."}
+{"id": "66836b2db398", "tr": "Tidak dapat mengosongkan daftar abaikan karena: {0}"}
+{"id": "41054322fabb", "tr": "Daftar abaikan Anda telah dikosongkan."}
+{"id": "86a0dc403541", "tr": "Tidak dapat menambahkan {0} ke daftar teman karena: {1}"}
+{"id": "e8bd9de19ed4", "tr": "Tidak dapat menambahkan akun ke daftar teman karena: {0}"}
+{"id": "258dfb4fbb5f", "tr": "Tidak dapat menerima permintaan pertemanan karena: {0}"}
+{"id": "352bfc663502", "tr": "Tidak dapat menghapus teman karena: {0}"}
+{"id": "0e43a33078e9", "tr": "Anda tidak dapat menambahkan diri sendiri sebagai teman."}
+{"id": "b4d2f9156f8d", "tr": "Akun Anda telah diblokir oleh administrator."}
+{"id": "ee383f2773d9", "tr": "Akun Anda telah dikunci oleh orang tua."}
+{"id": "7a856f165e81", "tr": "Anda terlalu sering mencoba masuk dalam waktu singkat. Coba lagi nanti."}
+{"id": "59f8f716a9ce", "tr": "Akun Anda telah dikunci. Silakan hubungi dukungan."}
+{"id": "5da2a10c8199", "tr": "Operasi tidak dapat dilakukan karena instance ini bukan pemilik akun."}
+{"id": "1a581ea0c514", "tr": "Akun Anda dikunci sementara selagi administrator menanganinya."}
+{"id": "05690160114b", "tr": "Anda telah dikeluarkan dari server oleh administrator."}
+{"id": "e3df76ac06fa", "tr": "Tab stash yang dimaksud tidak ada."}
+{"id": "467aa67c997e", "tr": "Kata sandi salah untuk league ini."}
+{"id": "407d646a477e", "tr": "Anda dikeluarkan karena melakukan terlalu banyak aksi terlalu cepat."}
+{"id": "817f09615e1a", "tr": "Daftar teman Anda telah mencapai ukuran maksimum."}
+{"id": "435c9c8af7f9", "tr": "Akun ini tidak ada di daftar teman Anda."}
+{"id": "10160fccfabb", "tr": "Akun ini sudah ada di daftar teman Anda."}
+{"id": "19ab28b7c7d1", "tr": "League ini hanya tersedia untuk pemain Beta."}
+{"id": "f0c94f0a75dd", "tr": "Instance tidak ada."}
+{"id": "d6e9c9080de7", "tr": "Anda tidak dapat melakukan aksi ini saat dibisukan."}
+{"id": "d79df49508aa", "tr": "Anda diabaikan oleh pemain target."}
+{"id": "32c9bd510b60", "tr": "Tipe pertandingan PvP ini tidak ada."}
+{"id": "9ad637a467e1", "tr": "Item yang dimaksud tidak ada."}
+{"id": "e605bc17b8f6", "tr": "Anda harus punya setidaknya satu tab stash normal untuk melakukan upgrade."}
+{"id": "07205063fe02", "tr": "Kredit Anda tidak cukup untuk membeli item ini."}
+{"id": "873770f13a2a", "tr": "Pembelian Anda tidak berhasil diselesaikan. Silakan hubungi dukungan."}
+{"id": "accd32263b4e", "tr": "Anda hanya dapat membeli microtransaction ini sekali."}
+{"id": "472d8ae9dd27", "tr": "Harap lepas dulu semua efek kosmetik dari item pada karakter ini. Anda bisa melakukannya di stash Microtransaction."}
+{"id": "de133b3ea2db", "tr": "Anda masuk dari lokasi baru. Masukkan ulang kata sandi Anda."}
+{"id": "3386fdad29c9", "tr": "Kredensial tersimpan Anda sudah kedaluwarsa. Masukkan ulang kata sandi Anda."}
+{"id": "9ef4810d6bb9", "tr": "Akun Anda dikunci sampai Anda memberikan kode buka kunci dari email Anda."}
+{"id": "cd8c13dfd909", "tr": "Kode buka kunci yang Anda berikan salah."}
+{"id": "f51a4673d4ec", "tr": "Terlalu cepat sejak email buka kunci akun terakhir dikirim."}
+{"id": "d9ed540a2489", "tr": "Deal tidak ada."}
+{"id": "f235293e166f", "tr": "Microtransaction tidak ada."}
+{"id": "04c9aa3a1dba", "tr": "Nama akun tidak diizinkan."}
+{"id": "6882744a084d", "tr": "IP Anda telah diblokir. Hubungi dukungan jika Anda merasa ini kesalahan."}
+{"id": "c9419c638e26", "tr": "Terjadi masalah yang tidak terduga."}
+{"id": "c0297954d96c", "tr": "Anda tidak dapat men-trade currency atau item unique ke pemain lain sampai salah satu karakter di akun Anda mencapai level 25."}
+{"id": "5e5539332fc6", "tr": "Email telah dikirim untuk memastikan Anda pemilik akun ini. Klik tautan di email Anda untuk melanjutkan."}
+{"id": "6b01d7a7be6d", "tr": "Alamat email ini sudah terhubung ke akun Path of Exile."}
+{"id": "6179e1f868ff", "tr": "Akun ini sudah terhubung ke sebuah alamat email."}
+{"id": "7ee2b41ec604", "tr": "Akun ini belum terhubung ke alamat email."}
+{"id": "e2c2f42de516", "tr": "Akun Steam ini sudah terhubung ke akun Path of Exile."}
+{"id": "1fb348de4034", "tr": "Akun ini sudah terhubung ke sebuah akun Steam."}
+{"id": "6716fad8aecf", "tr": "Akun ini belum terhubung ke akun Steam."}
+{"id": "3569199833ab", "tr": "Akun Epic ini sudah terhubung ke akun Path of Exile."}
+{"id": "8ead43e0f001", "tr": "Akun ini sudah terhubung ke sebuah akun Epic."}
+{"id": "cebf7eafda5a", "tr": "Akun ini belum terhubung ke akun Epic."}
+{"id": "f238bf75b9aa", "tr": "Akun Kakao ini sudah terhubung ke akun Path of Exile."}
+{"id": "46e8da9115ce", "tr": "Akun ini sudah terhubung ke sebuah akun Kakao."}
+{"id": "7f0ebc2b78da", "tr": "Akun ini belum terhubung ke akun Kakao."}
+{"id": "69e57987d6c9", "tr": "Akun Sony ini sudah terhubung ke akun Path of Exile."}
+{"id": "68f94bd0f4a6", "tr": "Akun ini sudah terhubung ke sebuah akun Sony."}
+{"id": "6909c11ed478", "tr": "Akun ini belum terhubung ke akun Sony."}
+{"id": "c53f5f7270be", "tr": "Profil XBOX ini sudah terhubung ke akun Path of Exile."}
+{"id": "2269a2ebbe75", "tr": "Akun ini sudah terhubung ke sebuah profil XBOX."}
+{"id": "88be3f37dcdd", "tr": "Akun ini belum terhubung ke profil XBOX."}
+{"id": "0058e736c585", "tr": "Akun WeGame ini sudah terhubung ke akun Path of Exile."}
+{"id": "f2f59f4f858d", "tr": "Akun ini sudah terhubung ke sebuah akun WeGame."}
+{"id": "50f5dcb35131", "tr": "Akun ini belum terhubung ke akun WeGame."}
+{"id": "470d76483994", "tr": "Aktivasi gagal. Perangkat sedang sibuk."}
+{"id": "268e1c922507", "tr": "Aktivasi gagal. Tidak ada map di dalam map device."}
+{"id": "c8b6cf73b845", "tr": "Aktivasi gagal. Tidak dapat membuka portal ke area."}
+{"id": "0a1731853899", "tr": "Aktivasi dibatalkan."}
+{"id": "b2669adc2e28", "tr": "Aktivasi gagal. Perangkat memerlukan sebuah map."}
+{"id": "348c71d1f508", "tr": "{0} telah meninggalkan area."}
+{"id": "5b9261467f78", "tr": "{0} telah bergabung ke area."}
+{"id": "9fde6b3e6b16", "tr": "Anda telah memasuki {0}."}
+{"id": "eacf2a15d622", "tr": "League belum dimulai sehingga Anda belum bisa bergerak. Setelah league dimulai, Anda akan bisa bergerak."}
+{"id": "8256a030c014", "tr": "League ini sudah berakhir."}
+{"id": "a8fb65a6e32b", "tr": "{1}. {0} Level {2} {3} Exp: {4}"}
+{"id": "b9a683cab253", "tr": "{1}. {0} (Mati) Level {2} {3} Exp: {4}"}
+{"id": "6687a1cbc318", "tr": "{1}. {0} Level {2} {3} Waktu: {4}"}
+{"id": "45456ab54d2f", "tr": "{0} ({1}) kini level {2}"}
+{"id": "d0332e65549a", "tr": "Anda harus membatalkan antrean PvP terlebih dahulu."}
+{"id": "bb026a2a4d8a", "tr": "Anda tidak memiliki status quest yang diperlukan."}
+{"id": "6671df15799b", "tr": "Error: Gagal bergabung ke instance mana pun."}
+{"id": "b5c3e4962494", "tr": "Error: Gagal bergabung ke instance karena: {0}"}
+{"id": "3d8addff96b4", "tr": "Gagal terhubung ke instance"}
+{"id": "5eeb05528808", "tr": "Gagal menerapkan item: {0}"}
+{"id": "d0d2df65f2f2", "tr": "Anda tidak boleh mengirim lebih dari {0} item di chat global."}
+{"id": "92a6d0de3e98", "tr": "Akun Anda dibisukan oleh GM. Anda akan bisa berbicara lagi dalam {0}."}
+{"id": "83dd43365fd6", "tr": "Akun Anda dibisukan oleh GM. Anda akan bisa berbicara lagi dalam {0}. Jika ingin membahasnya, silakan kirim PM ke \"Support\" lewat situs web."}
+{"id": "010714046890", "tr": "Kau pasti berani atau bodoh jika mengira bisa menjarah hartaku dan hidup. Bagaimanapun, aku salut padamu!"}
+{"id": "67c63c64bd30", "tr": "Lanjutkan, exile, dan rebut apa yang bisa kau rebut, selagi kau bisa."}
+{"id": "684a91c4f498", "tr": "Corruption terus tumbuh. Cepatlah, sebelum ia melahapmu seperti yang terjadi padaku."}
+{"id": "2294baeb7a8d", "tr": "Bah! Kau tak layak memikul warisanku. Beri makan corruption dengan jasadmu."}
+{"id": "a225f7c5a12a", "tr": "Nightmare telah mengendus baumu. Kini ia lapar akan dagingmu."}
+{"id": "240d6805ca57", "tr": "Apakah cangkirmu setengah kosong atau setengah penuh, exile?"}
+{"id": "53758486a5c0", "tr": "Mengecewakan. Sepertinya corruption akan mengalahkanmu pada akhirnya."}
+{"id": "dcdc0a515926", "tr": "Anda harus membunuh Vaal Oversoul."}
+{"id": "b071cadf72ca", "tr": "Anda harus memberikan amulet bandit kepada Eramir dan mendapatkan Apex."}
+{"id": "900d1fd65c71", "tr": "Anda harus mendapatkan amulet para bandit lord."}
+{"id": "9afb12193c1f", "tr": "Anda harus mengambil Apex dari Kraityn."}
+{"id": "480944368be7", "tr": "Anda harus mengambil Apex dari Oak."}
+{"id": "c0415cb4058d", "tr": "Anda harus mengambil Apex dari Alira."}
+{"id": "d7a8092c22ae", "tr": "Anda harus mengambil Apex dari Eramir."}
+{"id": "8090136fd58c", "tr": "Tersisa 1 monster."}
+{"id": "f2db0c151eb5", "tr": "Tersisa {0} monster."}
+{"id": "64e0470d8d1d", "tr": "Tersisa lebih dari 50 monster."}
+{"id": "e876e985058e", "tr": "Anda telah mati 1 kali."}
+{"id": "ef150db28431", "tr": "Anda telah mati {0} kali."}
+{"id": "ec50575768cc", "tr": "Anda telah membunuh {0} monster."}
+{"id": "50e83b391cf1", "tr": "1v1 W/L/D: {0}/{1}/{2}"}
+{"id": "9ad7edd15a82", "tr": "3v3 W/L/D: {0}/{1}/{2}"}
+{"id": "39ac6e030aa8", "tr": "{0} telah bergabung ke tim {1}."}
+{"id": "b8f232f3a01f", "tr": "Pertandingan gagal dimulai. Pemain yang bergabung tidak cukup."}
+{"id": "576d8de21141", "tr": "{0} telah dibunuh oleh {1}."}
+{"id": "cadbfd631a84", "tr": "Tidak dapat bergabung ke PvP: terlalu banyak anggota party untuk tipe PvP ini."}
+{"id": "401614bc86c5", "tr": "Tidak dapat bergabung ke PvP: Anda sudah mengantre untuk PvP."}
+{"id": "477759b74623", "tr": "Tidak dapat bergabung ke PvP: Anggota party sudah mengantre untuk PvP."}
+{"id": "f853f3c84499", "tr": "Tidak dapat bergabung ke PvP: Progres quest Anda melebihi batas untuk tipe PvP ini."}
+{"id": "1d130a3c1cdc", "tr": "Tidak dapat bergabung ke PvP: Progres quest anggota party melebihi batas untuk tipe PvP ini."}
+{"id": "b2f27f5fb953", "tr": "Tidak dapat bergabung ke PvP: Anda di atas batas level untuk tipe PvP ini."}
+{"id": "7159c90bf21b", "tr": "Tidak dapat bergabung ke PvP: Anggota party di atas batas level untuk tipe PvP ini."}
+{"id": "11b25cdf6823", "tr": "Tidak dapat bergabung ke PvP: Anda telah memilih class Ascendancy, yang tidak diizinkan untuk tipe PvP ini."}
+{"id": "271d601c28be", "tr": "Tidak dapat bergabung ke PvP: Anggota party telah memilih class Ascendancy, yang tidak diizinkan untuk tipe PvP ini."}
+{"id": "43a67d79ad2b", "tr": "Tidak dapat bergabung ke antrean PvP karena: {0}"}
+{"id": "b83c742658bf", "tr": "Antrean PvP dibatalkan."}
+{"id": "a4f8f16d48e9", "tr": "Antrean PvP dibatalkan oleh {0}."}
+{"id": "183ece8e70e2", "tr": "Tidak dapat mengambil daftar pertandingan PvP karena: {0}"}
+{"id": "94e070c882ac", "tr": "PvP dinonaktifkan di sini."}
+{"id": "971aacb336cf", "tr": "{0} telah bunuh diri."}
+{"id": "eaf905ea47a5", "tr": "{0} telah terbunuh."}
+{"id": "68c5cdc38709", "tr": "Harap tentukan nama karakter."}
+{"id": "6fc318f25d9d", "tr": "{0} adalah {3} level {2} di league {1} yang saat ini tidak online."}
+{"id": "b6b5d0d890c4", "tr": "{0} adalah {3} level {2} di league {1} dan saat ini bermain di {4}."}
+{"id": "b6906c64a1b5", "tr": "Item di kursor adalah level {0}."}
+{"id": "ccf4019cc25b", "tr": "Tidak ada item di kursor."}
+{"id": "39d62f2b7429", "tr": "Item di kursor tidak punya level (harus yang bisa mendapat mod)."}
+{"id": "a2aa3c1c6ada", "tr": "Helm diperbarui."}
+{"id": "5cbfc7c9232d", "tr": "Operasi gagal."}
+{"id": "172d46985b75", "tr": "Helm itu sudah memiliki identitas visual yang benar."}
+{"id": "bf8e17e4ee5f", "tr": "Helm di kursor adalah Unique."}
+{"id": "ec38e5e2f245", "tr": "Item di kursor bukan helm."}
+{"id": "2141dcefd39b", "tr": "Anda tidak dapat melakukan ini pada item dengan efek microtransaction. Lepas efek microtransaction dan coba lagi."}
+{"id": "935665258b14", "tr": "Nomor referensi laporan bug Anda adalah {0}."}
+{"id": "9a2d997cea19", "tr": "Anda telah bermain selama {0}."}
+{"id": "cbb3957e9531", "tr": "Karakter Anda dibuat {0} yang lalu."}
+{"id": "d6471ec03679", "tr": "Karakter Anda tidak punya catatan waktu pembuatan."}
+{"id": "b19a6852eb5a", "tr": "Anda menerima satu Passive Respec Point."}
+{"id": "2898c45dbdda", "tr": "Anda menerima {0} Passive Respec Point."}
+{"id": "9faaff935425", "tr": "Anda menerima satu Passive Skill Point."}
+{"id": "8353d70063eb", "tr": "Anda menerima {0} Passive Skill Point."}
+{"id": "3fb767af4fb1", "tr": "Anda menerima {0}."}
+{"id": "b50d8a8d305d", "tr": "Anda tidak dapat melakukan trade di League ini."}
+{"id": "7b3aad957a8c", "tr": "Anda tidak dapat melakukan trade dengan item di kursor."}
+{"id": "5a240a7c8073", "tr": "Pemain itu sedang sibuk."}
+{"id": "6c92927d3987", "tr": "Trade diterima."}
+{"id": "8be47fc9ef36", "tr": "Trade dibatalkan."}
+{"id": "958edee08aa9", "tr": "Pemain itu telah mengabaikan Anda."}
+{"id": "92370fcad7b8", "tr": "Error: Tidak dapat terhubung ke server achievement."}
+{"id": "5e5b7d93eef8", "tr": "Item di kursor dihancurkan."}
+{"id": "6a7c24b3166c", "tr": "Anda tidak dapat menghancurkan item saat trade."}
+{"id": "95ff881d7bc6", "tr": "Anda tidak dapat menghancurkan item quest."}
+{"id": "9c7c5553bcd4", "tr": "Anda tidak dapat menghancurkan item yang memiliki efek microtransaction."}
+{"id": "70c1c04e274e", "tr": "Item ini tidak dapat dihancurkan, tetapi Anda bisa menjualnya ke NPC untuk pengembalian dana."}
+{"id": "fd68e556b62a", "tr": "Anda harus mencapai kota pertama sebelum bisa membuat party publik."}
+{"id": "5d12069c9b8b", "tr": "Tidak dapat mengambil daftar party publik karena: {0}"}
+{"id": "128d27f0df93", "tr": "Passive skill Anda telah dikembalikan."}
+{"id": "6126c82d9934", "tr": "Passive skill Atlas Anda telah dikembalikan."}
+{"id": "c03e2116c394", "tr": "Teleportasi gagal: tidak dapat menempatkan pemain di tujuan."}
+{"id": "e463118f751e", "tr": "Tahan Alt untuk menampilkan item di tanah."}
+{"id": "368403cb2edc", "tr": "Selamat, Anda telah menaklukkan Descent!"}
+{"id": "c2ae4a9becca", "tr": "Anda telah bergabung ke channel chat global {1} {0}."}
+{"id": "59d695e7ea4b", "tr": "Anda telah bergabung ke channel chat trade {1} {0}."}
+{"id": "e2db792fb9c0", "tr": "Paket toko tidak ada."}
+{"id": "a271bec894a2", "tr": "Gagal membeli paket."}
+{"id": "59b959ccc94c", "tr": "Transaksi toko tidak ada."}
+{"id": "45d99e58efbb", "tr": "Server yang Anda tempati dimatikan untuk perawatan. Silakan masuk lagi."}
+{"id": "850d6e0ad98b", "tr": "Nama guild terlalu panjang."}
+{"id": "05b4845c6c18", "tr": "Tag guild terlalu panjang."}
+{"id": "1e83df86d291", "tr": "Akun ini sudah berada di sebuah guild."}
+{"id": "5dca64557ba6", "tr": "Guild yang dimaksud tidak ditemukan."}
+{"id": "224027e9c340", "tr": "Anda harus menjadi officer atau pemimpin guild untuk melakukan aksi ini."}
+{"id": "639377532251", "tr": "Akun bukan anggota guild ini."}
+{"id": "dfb9beeca8e5", "tr": "Guild penuh dan tidak dapat menambah anggota lagi."}
+{"id": "f437d8fb6a97", "tr": "Anda harus menjadi pemimpin guild untuk melakukan aksi ini."}
+{"id": "c9b10002c6e8", "tr": "Anda tidak dapat melakukan ini pada diri sendiri."}
+{"id": "fc5008d43d79", "tr": "Karakter ini sudah diundang ke terlalu banyak guild."}
+{"id": "899276683494", "tr": "Pesan status guild ini terlalu panjang."}
+{"id": "1b3d895cb2ce", "tr": "Poin Anda tidak cukup untuk menyelesaikan transaksi ini."}
+{"id": "cea437378722", "tr": "Anda harus menjadi anggota guild untuk melakukan aksi ini."}
+{"id": "f974ea063883", "tr": "Stash jarak jauh sudah terkunci. Coba lagi sebentar lagi."}
+{"id": "3280fa092ccb", "tr": "Stash jarak jauh memerlukan kunci sebelum operasi ini dapat dilakukan"}
+{"id": "a34cc7a8aca8", "tr": "Anda tidak punya izin untuk melakukan aksi ini pada stash guild ini."}
+{"id": "7ed315d2ef2e", "tr": "Anda tidak diizinkan memiliki slot guild tambahan."}
+{"id": "84e1b80a8861", "tr": "Tag guild minimal 3 karakter."}
+{"id": "1bb088537810", "tr": "Anda tidak dapat mengeluarkan akun ini dari guild karena baru saja memberikan hadiah kredit microtransaction."}
+{"id": "4922b2aa10bb", "tr": "Catatan teman ini terlalu panjang."}
+{"id": "e4c6607ed473", "tr": "Area ini memiliki batas level {0}."}
+{"id": "e36e1d6657dd", "tr": "{0} menang!"}
+{"id": "ff786ee02efb", "tr": "Anda tidak dapat mengirim bisikan sampai level {0}"}
+{"id": "161e13766335", "tr": "Anda tidak dapat berbicara di chat {0} sampai level {1}"}
+{"id": "dc0520dbcc29", "tr": "Harap tunggu sebelum mengirim pesan chat lain."}
+{"id": "a939cc0fcef8", "tr": "Harap tunggu sebelum mengirim pesan lain di chat trade."}
+{"id": "47a8d76e56c1", "tr": "Karakter Anda kini akan memakai {0}."}
+{"id": "4ba60fcaa193", "tr": "Pemain ini tidak punya Hideout di league ini."}
+{"id": "055adb7c49d3", "tr": "Gagal menggunakan item: {0}"}
+{"id": "11f6a1861937", "tr": "Haha! Kau memang petualang yang perkasa. Gunakan apa yang kuberikan dan sebarkan warisanku ke seluruh Wraeclast."}
+{"id": "3213a1c12b4e", "tr": "Peringkat saat ini: (Kill/Death)"}
+{"id": "0d19d0122458", "tr": "Anda kehilangan satu Passive Skill Point."}
+{"id": "3a247b0bb152", "tr": "Anda kehilangan {0} Passive Skill Point."}
+{"id": "e11afc7dd8de", "tr": "Anda kehilangan {0}."}
+{"id": "4008e836ee2f", "tr": "Anda sekarang #{0} di arena."}
+{"id": "89367734effa", "tr": "Crafting gagal: {0}"}
+{"id": "1766acf3f41c", "tr": "{0} kini menonton."}
+{"id": "b3d120d1676d", "tr": "Event race berikutnya dimulai dalam {1}. Untuk ikut, buka layar pemilihan karakter dan klik Join pada league \"{0}\". Informasi tentang event ini tersedia di forum Events/Leagues."}
+{"id": "202704566f86", "tr": "League dimulai dalam {0}."}
+{"id": "bd04c6f004e2", "tr": "League telah dimulai!"}
+{"id": "58e7d083bdee", "tr": "League berakhir dalam {0}."}
+{"id": "600fe4fc14a0", "tr": "League telah selesai!"}
+{"id": "8e321e9b1c5a", "tr": "{0} adalah karakter pertama yang mencapai level {1}!"}
+{"id": "b055b721b822", "tr": "{0} adalah karakter pertama yang memasuki {1}!"}
+{"id": "3e5ad96b5ab7", "tr": "{0} adalah karakter pertama yang solo delve hingga kedalaman {1}!"}
+{"id": "4bf73372ed26", "tr": "{0} adalah karakter pertama yang delve hingga kedalaman {1}!"}
+{"id": "bdec0fce6b06", "tr": "{0} adalah karakter pertama yang menyelesaikan {1} sepenuhnya!"}
+{"id": "bb6657dd3a1e", "tr": "{0} adalah karakter pertama yang {1}!"}
+{"id": "340ed9a4ff9e", "tr": "Realm akan restart dalam {0}."}
+{"id": "6a1a442a5fca", "tr": "Realm akan dimatikan dalam {0}."}
+{"id": "ad81b1cce5b6", "tr": "Memulai restart realm..."}
+{"id": "b18dad451da8", "tr": "Memulai shutdown realm..."}
+{"id": "b827917b529f", "tr": "Kami me-restart realm untuk men-deploy update {0}. Catatan patch ada di forum Patch Notes. Waktu downtime sekitar {2}. {1}"}
+{"id": "73f2e52d62b4", "tr": "Kami mematikan realm untuk perawatan. Waktu downtime sekitar {1}. {0}"}
+{"id": "dd277995ff69", "tr": "Karakter itu tidak online."}
+{"id": "1c7eec76575b", "tr": "{0} tidak online."}
+{"id": "826c64f1a4bd", "tr": "Karakter itu berada di league yang berbeda."}
+{"id": "2e183d4f4277", "tr": "Akun itu belum menerima Anda sebagai teman."}
+{"id": "b6679ca06a57", "tr": "Karakter itu saat ini tidak sedang bermain PvP."}
+{"id": "c0af2050a6ef", "tr": "Anda kini mengantre untuk menonton akun itu."}
+{"id": "ab754556e976", "tr": "Tidak dapat menempatkan objek Hideout lain. Anda dibatasi 750 objek di Hideout dalam satu waktu."}
+{"id": "e91b9a7ed255", "tr": "{0} (Level {1}) telah mati di posisi {2} pada ladder."}
+{"id": "e103ce3e231f", "tr": "Sepertinya memerlukan kunci segitiga."}
+{"id": "1bafc1f4fb22", "tr": "Anda belum membunuh Malachai, atau tidak berada di area saat ia dibunuh."}
+{"id": "fdf03048d02c", "tr": "Anda belum membunuh Merveil, atau tidak berada di area saat ia dibunuh."}
+{"id": "f6b591f835bf", "tr": "Anda harus membunuh Hillock terlebih dahulu."}
+{"id": "95178f99b370", "tr": "Anda belum membunuh Dominus, atau tidak berada di area saat ia dibunuh."}
+{"id": "9932d8a2e2b3", "tr": "Pintu masuk Mines terhalang oleh Deshret's Seal."}
+{"id": "79c782169bc5", "tr": "Pintu terkunci."}
+{"id": "3a09cd7e6854", "tr": "Tower Key belum digunakan untuk membuka pintu."}
+{"id": "3c51b0866448", "tr": "Akar pohon menghalangi jalanmu.\r\nMungkin bisa dibuka\r\npada waktu yang lebih nanti."}
+{"id": "a3427a1e32cb", "tr": "Jalan terhalang."}
+{"id": "8bbfaac51fde", "tr": "Terkunci."}
+{"id": "c79b5d4b1563", "tr": "Sepertinya memerlukan semacam kunci."}
+{"id": "40d0f0bae9f5", "tr": "Dinding ini sepertinya memerlukan tiga benda berbentuk aneh."}
+{"id": "4c0d59175f16", "tr": "Anda harus menemukan cara menurunkan air terlebih dahulu."}
+{"id": "5bf6e87a7891", "tr": "Anda tidak dapat menggunakan crafting bench milik orang lain."}
+{"id": "9f9c4ca6c3d0", "tr": "Anda tidak dapat menggunakan map device milik orang lain."}
+{"id": "3401f30af8a8", "tr": "Anda harus membunuh ketiga penjaga Malachai untuk mengakses Black Core."}
+{"id": "71a76f3ed790", "tr": "Anda harus membunuh ketiga penjaga Malachai dan menyerahkan organnya kepada Piety untuk mengakses Black Core."}
+{"id": "c3f028035d11", "tr": "Anda harus menghadapi Piety terlebih dahulu."}
+{"id": "85eecb45f784", "tr": "Gerbang bergejolak dengan kekuatan para Guardian."}
+{"id": "09cf84641233", "tr": "Anda saat ini tidak dapat mengakses area pemain ini."}
+{"id": "492d1a1ee227", "tr": "Anda tidak dapat pergi ke area ini dari sini."}
+{"id": "0911a8f69f4e", "tr": "Pintu masuk telah runtuh"}
+{"id": "9d47c58c83d9", "tr": "Kredensial Anda telah kedaluwarsa. Silakan restart game."}
+{"id": "fa16db9b98b0", "tr": "Anda telah diabaikan."}
+{"id": "9e89f853129e", "tr": "Chat lokal dinonaktifkan saat menonton PvP."}
+{"id": "a27587efaa71", "tr": "Anda hanya dapat menggunakan perintah ini di dalam Hideout Anda."}
+{"id": "a2e555f98e98", "tr": "Anda tidak punya misi harian yang terbuka."}
+{"id": "94206c51edeb", "tr": "File Grandmaster telah disimpan. Staf Grinding Gear Games akan diberi tahu."}
+{"id": "d081750df02e", "tr": "Anda menyelesaikan objektif race ini. Periksa thread ladder untuk melihat peringkat Anda."}
+{"id": "ea3fecf9e70d", "tr": "Anda sudah menyelesaikan objektif race ini dengan karakter ini."}
+{"id": "bcbcdd47b17d", "tr": "Akun itu bukan teman timbal balik atau sesama guild."}
+{"id": "c7d03e2e7db6", "tr": "Map Device dinonaktifkan di league ini."}
+{"id": "9da397238026", "tr": "Tim PvP ini tidak terdaftar untuk event ini"}
+{"id": "b55fe6a1011e", "tr": "Permintaan ini diteruskan ke database utama. Permintaan ini harus diabaikan tanpa respons."}
+{"id": "2b225b3571e1", "tr": "Turnamen telah selesai."}
+{"id": "b618ab605dde", "tr": "Modifikasi Hideout saat ini dinonaktifkan. Buat instance Hideout baru dan coba lagi."}
+{"id": "7da6793779cb", "tr": "Anda tidak punya izin untuk memodifikasi Guild Hideout."}
+{"id": "e1a5ae781510", "tr": "Menambahkan crafting bench ke stash Hideout."}
+{"id": "735f7f34f74e", "tr": "Karakter khusus PvP tidak boleh melakukan ini."}
+{"id": "32cb2d63c7a5", "tr": "Anda tidak lagi mengantre untuk menonton."}
+{"id": "7befef5ab986", "tr": "Anda dipindahkan ke arena PvP lain untuk menyeimbangkan jumlah pemain."}
+{"id": "310082a68da9", "tr": "Gagal membuka map. Tidak dapat memakai item saat jendela trade terbuka."}
+{"id": "ed8ae74030ec", "tr": "Party Anda tidak cukup besar untuk bermain di pertandingan PvP ini."}
+{"id": "a35d4df04adb", "tr": "Anda telah mengundurkan diri dari turnamen PvP ini."}
+{"id": "adec68989033", "tr": "Menonton dinonaktifkan untuk pertandingan ini."}
+{"id": "64ac021d7705", "tr": "Peti ini terkunci."}
+{"id": "255d05d692c0", "tr": "Map Portal telah dikunci."}
+{"id": "9c8efdc6545e", "tr": "Bawa bendera tim lain ke sini untuk mendapat satu poin."}
+{"id": "3003a6031d2b", "tr": "Kau mendengar suara berkeresek di dekat sini..."}
+{"id": "d37154bd5be2", "tr": "Mode AFK kini AKTIF. Balasan otomatis \"{0}\""}
+{"id": "46cad8dc0595", "tr": "Mode AFK kini NONAKTIF."}
+{"id": "ed592d74258b", "tr": "Mode DND kini AKTIF. Balasan otomatis \"{0}\""}
+{"id": "1787ded04a87", "tr": "Mode DND kini NONAKTIF."}
+{"id": "0dfcb22ed646", "tr": "Balasan otomatis diatur \"{0}\""}
+{"id": "93d24ec2d326", "tr": "Pintu ini tidak dapat dibuka saat ini."}
+{"id": "cab9e006262e", "tr": "Membuat karakter ini akan membuat nama karakter lain kedaluwarsa."}
+{"id": "2c1d9e63a996", "tr": "Nama karakter ini belum kedaluwarsa."}
+{"id": "8567227eabf1", "tr": "Nama karakter ini telah diambil pemain lain karena akun ini tidak aktif. Karakter harus diganti namanya."}
+{"id": "a76f31a64a9c", "tr": "Server game kehilangan kontak dengan realm."}
+{"id": "1c4113293ab4", "tr": "Labyrinth ini sudah dibuka, sehingga tidak bisa lagi diikuti. Kunjungi Aspirants' Plaza baru untuk memulai Labyrinth baru."}
+{"id": "1692b63a304e", "tr": "Anda sudah pernah mengunjungi area tidak stabil ini sebelumnya, dan tidak dapat mengaksesnya lagi."}
+{"id": "027713050bd4", "tr": "Pintu ini terkunci. Anda memerlukan Golden Key untuk membukanya."}
+{"id": "29fb6e8b4bfd", "tr": "Pintu ini terkunci. Anda memerlukan Silver Key untuk membukanya."}
+{"id": "e5d0568a1049", "tr": "Pintu ini terkunci. Anda memerlukan Bronze Key untuk membukanya."}
+{"id": "64805c123f19", "tr": "Anda tidak boleh memiliki lebih dari 255 slot karakter pada satu akun."}
+{"id": "f0adb6d485e3", "tr": "Anda tidak dapat membisik orang di daftar abaikan Anda."}
+{"id": "6bbc6184da8f", "tr": "Akun ini sedang online."}
+{"id": "80a4162ce0e8", "tr": "Peti ini terkunci. Treasure Key diperlukan untuk membukanya."}
+{"id": "46f8bc27c131", "tr": "Teks yang Anda masukkan mengandung kata kasar."}
+{"id": "46209d694c46", "tr": "Anda tidak boleh mengganti class Ascendancy di League ini."}
+{"id": "76cab01e4b75", "tr": "Anda masih di bawah umur dan tidak dapat masuk."}
+{"id": "719e8cfdbfd5", "tr": "Anda sudah bermain selama {0} jam, harap pertimbangkan untuk beristirahat."}
+{"id": "d5c731d9965c", "tr": "Anda telah bermain lebih dari tiga jam dan masih di bawah umur. Anda tidak dapat masuk sampai beristirahat lima jam."}
+{"id": "c1785a1c9c5b", "tr": "League ini saat ini tidak mengizinkan penghapusan karakter."}
+{"id": "f014d5ac2583", "tr": "Anda belum menyelesaikan Map Labyrinth Trials."}
+{"id": "87391566d89c", "tr": "Gagal menyegel Prophecy."}
+{"id": "d8176cfad484", "tr": "Undangan party gagal. Karakter itu sudah berada dalam party."}
+{"id": "2a9ddc2cc721", "tr": "Selesaikan The Lord's Labyrinth untuk mendapat akses ke Map Device. Pergi ke Sarn Encampment dan klik Ascendancy Plaque untuk mengetahui lebih lanjut tentang Labyrinth. Selesaikan Trials of Ascendancy dan kalahkan Emperor Izaro di Labyrinth-nya untuk mendapat akses ke map endgame."}
+{"id": "20ca5b2ef8cc", "tr": "Tidak dapat membuka misi harian: Lokasi portal terhalang. Gunakan Edit Mode untuk memindahkan master ke lokasi baru dan coba lagi."}
+{"id": "5d5ea68f14ca", "tr": "Penawaran tidak lagi ada."}
+{"id": "088ce5a6dc5d", "tr": "Penawaran dalam status tidak valid untuk aksi ini."}
+{"id": "6ac18ea22b99", "tr": "Penawaran tidak dapat diajukan karena berisi item yang tidak dapat di-trade."}
+{"id": "80fa6bdf7b66", "tr": "Anda tidak dapat mengajukan penawaran pada item ini karena sudah memilikinya."}
+{"id": "f192e957dc52", "tr": "Anda tidak dapat mendaftarkan item untuk dijual secara publik sampai memiliki setidaknya satu karakter level 25 di akun Anda."}
+{"id": "018f5d7c4e3b", "tr": "Anda tidak dapat mengajukan penawaran pada item sampai memiliki setidaknya satu karakter level 25 di akun Anda."}
+{"id": "2187d191b277", "tr": "Pemain tidak lagi memiliki item yang terdaftar."}
+{"id": "8b84014e4d56", "tr": "Anda hanya dapat memiliki 10 penawaran aktif sekaligus, selesaikan penawaran aktif untuk membuat yang baru."}
+{"id": "73357103f16b", "tr": "Penjual memiliki terlalu banyak penawaran pada itemnya. Coba lagi nanti."}
+{"id": "1a68b924bd1c", "tr": "Anda sudah punya penawaran yang sedang berjalan untuk item ini."}
+{"id": "cba286b4d539", "tr": "Anda baru saja mengajukan penawaran ke akun ini."}
+{"id": "658e601fd5b1", "tr": "Anda harus minimal level {0} untuk mengikuti event ini."}
+{"id": "55e256825947", "tr": "Anda telah mencapai Level {0}"}
+{"id": "84b98b65e355", "tr": "Event ini berakhir dalam {0}"}
+{"id": "0d923b3220e5", "tr": "Tag guild itu sudah digunakan."}
+{"id": "718a4bb47a64", "tr": "Harap tunggu beberapa detik sebelum menggunakan Chat Global lagi."}
+{"id": "8a381e1189dc", "tr": "Gerbang terkunci, tapi sepertinya kekurangan sebuah mata..."}
+{"id": "345fc0ab1ad1", "tr": "Anda hanya boleh memasuki Labyrinth dengan {0} pemain atau kurang di party Anda."}
+{"id": "71c469cdd48d", "tr": "Anda memerlukan Sign of Purity untuk mengaktifkan ini."}
+{"id": "942e4c144357", "tr": "Anda tidak dapat mengakses konten endgame sampai menyelesaikan campaign."}
+{"id": "a6554de5052c", "tr": "Nama Karakter ini dibatasi."}
+{"id": "e05be737e43a", "tr": "Terputus karena pengguna aktif telah keluar"}
+{"id": "adc7b0acb7b7", "tr": "Terputus karena game dihentikan sementara"}
+{"id": "698f1fcac378", "tr": "Anda memerlukan Sun and Moon Orb untuk mengaktifkan ini."}
+{"id": "fd7b0124d226", "tr": "Obor tidak punya cukup bahan bakar untuk menyala."}
+{"id": "7ff44d0573a1", "tr": "Anda tidak dapat menempatkan lebih dari satu item jenis ini di Hideout Anda."}
+{"id": "3f4a14ccb4ba", "tr": "Anda tidak dapat masuk ke realm beta dan realm Path of Exile reguler secara bersamaan."}
+{"id": "4a7d274835c1", "tr": "Tidak aman untuk membuka portal ke area ini."}
+{"id": "5d756454ff3c", "tr": "Anda memerlukan Black Flag dari Cavern of Anger untuk menggunakan Beacon."}
+{"id": "bc8cfde5eb10", "tr": "Sebuah kuil Azmeri kuno. Mungkin Helena tahu sesuatu tentangnya."}
+{"id": "559dc92e77ab", "tr": "Captured Soul gagal terbentuk di Map Device."}
+{"id": "167fbe76846c", "tr": "Aktivasi gagal. Soul Boss di map ini tidak dapat ditangkap."}
+{"id": "6499c7083210", "tr": "Aktivasi gagal. Anda sudah menangkap Soul Boss map ini."}
+{"id": "ab9a12ba063f", "tr": "Gagal terhubung ke server login. Silakan masuk dan coba lagi."}
+{"id": "979a19e79c1e", "tr": "Pesan yang dimaksud tidak ada."}
+{"id": "c9de086fddb0", "tr": "Pesan terlalu panjang."}
+{"id": "9bce154433ae", "tr": "Anda belum mencapai Level yang cukup tinggi untuk mengakses area ini."}
+{"id": "b9b630655436", "tr": "Masih ada item di dalam penawaran, keluarkan item tersebut untuk menutup penawaran."}
+{"id": "03799c058c64", "tr": "Anda tidak dapat mengajukan penawaran tanpa item currency yang ditawarkan."}
+{"id": "9dee24eded65", "tr": "Tidak dapat masuk karena jaringan XBOX tidak dapat diakses."}
+{"id": "97c6ba54979b", "tr": "Tidak dapat masuk karena tidak ada koneksi Internet."}
+{"id": "9cd2f7e058b6", "tr": "Gagal bergabung ke channel chat yang diminta karena penuh."}
+{"id": "323c4eb12180", "tr": "Server login saat ini terlalu sibuk. Silakan coba lagi nanti."}
+{"id": "e522d3c3ab19", "tr": "Terlalu banyak objek diminta, silakan hubungi dukungan."}
+{"id": "72cdce3723d1", "tr": "Subtab ini sudah ada."}
+{"id": "06beca385dd4", "tr": "Anda telah mencapai jumlah maksimum kolom inventaris yang diizinkan. CHINA ONLY NOT FOR WORLDWIDE REALM"}
+{"id": "66a849d9dc39", "tr": "Anda mencoba membeli upgrade inventaris untuk jumlah slot yang ada yang salah. CHINA ONLY NOT FOR WORLDWIDE REALM"}
+{"id": "f08bf4d88b93", "tr": "Permintaan gagal karena Anda membuat terlalu banyak permintaan dalam waktu singkat."}
+{"id": "9e39efbb122b", "tr": "Sebuah permintaan sedang berlangsung. Silakan coba lagi sebentar lagi."}
+{"id": "584d61526bb7", "tr": "Item tidak ada di stash yang dimaksud."}
+{"id": "6b0ca819c109", "tr": "Karakter Anda kini akan memakai {0} untuk menangkap Beast."}
+{"id": "c403849202d5", "tr": "Pemain itu tidak punya Menagerie."}
+{"id": "ced39e6a78b6", "tr": "Anda tidak diizinkan membeli microtransaction ini di league ini."}
+{"id": "e5005be08410", "tr": "Beast Tertangkap: {0}"}
+{"id": "949dadaa364f", "tr": "Menagerie Anda penuh sehingga Beast yang lebih lama ({0}; {1}) dihapus untuk memberi ruang."}
+{"id": "d5f965651c96", "tr": "{0} pemain tersisa."}
+{"id": "550a6eb17dd3", "tr": "Anda harus memverifikasi akun sebelum bisa chat."}
+{"id": "d4d31625efff", "tr": "Anda tidak dapat memilih channel chat tertentu sampai level {0}."}
+{"id": "f88edaa106a2", "tr": "Anda tidak punya item yang diperlukan untuk membuka lorong ini."}
+{"id": "560ec8d105d6", "tr": "Anda tidak punya bahan peledak."}
+{"id": "5607f94297f5", "tr": "Tidak dapat terhubung ke instance. Subarea itu telah kedaluwarsa karena bukan lagi child instance terbaru untuk area ini."}
+{"id": "f36600ee15e4", "tr": "Tidak dapat terhubung ke instance. Subarea itu sudah tidak ada."}
+{"id": "b771f2d528a1", "tr": "Gagal memuat data map Delve: {0}"}
+{"id": "d97670457d5c", "tr": "Anda tidak dapat bergabung ke Delve yang sedang berlangsung."}
+{"id": "de73bfd1ca65", "tr": "Akun Anda dikunci sampai Anda memberikan kode buka kunci dari email Anda (ketat)."}
+{"id": "e035ce8eb5bc", "tr": "Anda tidak dapat memasang Fossil yang identik ke Resonator yang sama"}
+{"id": "bcdab17b7569", "tr": "Anda tidak dapat memasang item saat ini"}
+{"id": "24306983532f", "tr": "Penawaran sedang menunggu pengajuan sebelumnya diselesaikan. Coba lagi nanti."}
+{"id": "60195e5d71cb", "tr": "Ada sesuatu yang lain yang menahan Essence ini tetap terpenjara."}
+{"id": "be7d88815a51", "tr": "Anda tidak punya cukup bahan untuk aksi ini."}
+{"id": "65a651dae5f6", "tr": "Tidak dapat masuk karena \"PlayStation Network\" tidak dapat dijangkau."}
+{"id": "7badf2129d7c", "tr": "Tidak dapat masuk karena memori kami habis."}
+{"id": "183595898f8c", "tr": "Tidak dapat masuk karena Anda belum masuk akun."}
+{"id": "ac94ec486796", "tr": "Tidak dapat masuk karena Anda belum mendaftar."}
+{"id": "73673e6db3d5", "tr": "Tidak dapat masuk karena batasan usia."}
+{"id": "6fc7a02617cc", "tr": "Tidak dapat masuk karena Anda telah keluar."}
+{"id": "cae0afc75d45", "tr": "Tidak dapat masuk karena versi baru file pembaruan perangkat lunak sistem tersedia."}
+{"id": "d29d84ea2ece", "tr": "Tidak dapat masuk karena versi baru file pembaruan perangkat lunak sistem yang diwajibkan tersedia untuk aplikasi ini."}
+{"id": "b680e2be5735", "tr": "Tidak dapat masuk karena versi baru paket patch tersedia."}
+{"id": "e6b07e40ae99", "tr": "Tidak dapat masuk karena versi baru paket patch yang diunduh tersedia."}
+{"id": "0ed69378e8b2", "tr": "Tidak dapat masuk karena tidak dapat memeriksa apakah file pembaruan versi baru tersedia.  Silakan coba lagi."}
+{"id": "071c2d02f3fe", "tr": "Anda harus berada di Hideout untuk mengekspor template Hideout."}
+{"id": "c0960dc343c2", "tr": "Template Hideout berhasil diimpor."}
+{"id": "5636c1f4a902", "tr": "Gagal mengimpor template Hideout."}
+{"id": "5320bd756f2f", "tr": "Anda harus berada di Hideout Anda untuk mengimpor template Hideout."}
+{"id": "624a102e640b", "tr": "Anda harus terlebih dahulu mengatur Hideout Anda ke {0} untuk mengimpor template Hideout ini."}
+{"id": "d7529e1dc1db", "tr": "Penawaran Anda tidak sesuai dengan harga pasti item ini."}
+{"id": "26cd2f5f44dd", "tr": "Anda punya terlalu banyak trade selesai di Trade Market untuk membuat penawaran ini."}
+{"id": "1d265a9d4a42", "tr": "Gagal mengambil kembali satu atau lebih doodad Hideout. Silakan buat instance Hideout baru dan coba lagi."}
+{"id": "ddf898f55532", "tr": "Gagal memuat daftar doodad Hideout."}
+{"id": "0791ad8b7748", "tr": "Peringatan: {0} doodad tidak dapat diimpor."}
+{"id": "bba700ba5c8e", "tr": "Peringatan: {0} doodad tidak dapat diimpor karena Anda tidak punya cadangan."}
+{"id": "3a8fa76507cc", "tr": "Peringatan: {0} doodad tidak dapat diimpor karena lokasi yang ditentukan terhalang."}
+{"id": "589f1e089fc3", "tr": "Semua doodad Hideout telah diambil kembali."}
+{"id": "01e980521ea4", "tr": "Anda harus berada dalam party dengan pemilik area untuk mengakses area ini."}
+{"id": "f19671e69881", "tr": "Pemilik area harus hadir untuk mengakses area ini."}
+{"id": "4c8ed13e89ba", "tr": "Gagal mengambil data Bestiary."}
+{"id": "a69c8c9282cd", "tr": "Gagal menyimpan monster yang ditangkap: {0}"}
+{"id": "1a247ba86fe0", "tr": "Token penukaran tidak valid"}
+{"id": "303383e8c9b2", "tr": "Anda tidak dapat men-trade currency atau item unique ke pemain lain sampai Anda memverifikasi akun."}
+{"id": "4452c80c7573", "tr": "Anda tidak dapat mendaftarkan item untuk dijual secara publik sampai Anda memverifikasi akun."}
+{"id": "a408add86f88", "tr": "Anda tidak dapat mengajukan penawaran pada item sampai Anda memverifikasi akun."}
+{"id": "2b003169c420", "tr": "Area ini telah membusuk."}
+{"id": "0df8719d437b", "tr": "Anda telah menempatkan terlalu banyak memory, hapus sebagian sebelum mencoba menempatkan lebih banyak."}
+{"id": "4c1c44adf31b", "tr": "Anda tidak dapat menempatkan memory di Memory Nexus atau Memory Expanse milik orang lain."}
+{"id": "d71d80001780", "tr": "Terputus karena tidak ada koneksi Internet."}
+{"id": "6c041fdfa414", "tr": "Terputus karena \"PlayStation services\" tidak dapat dijangkau."}
+{"id": "2d402d07dbfe", "tr": "Terputus karena jaringan XBOX tidak dapat diakses."}
+{"id": "50e459802245", "tr": "Tidak dapat masuk karena kontrol orang tua."}
+{"id": "2cafff0ad604", "tr": "Anda telah mencapai jumlah maksimum Memory Modifier pada Synthesis Map Anda."}
+{"id": "0b25918d601d", "tr": "Anda punya Betrayal Job lain yang sedang berlangsung. Selesaikan encounter lainnya atau buat pilihan yang tersisa untuk membuka pintu masuk ini."}
+{"id": "4457698c05f4", "tr": "Memory yang dipilih dan Memory di sebelahnya tidak dapat menerapkan Memory Modifier lagi."}
+{"id": "5d91ecddf9fc", "tr": "Gagal mengotorisasi dengan server autentikasi Kakao."}
+{"id": "873dc395bcaa", "tr": "Anda harus masuk ke akun Kakao Anda lagi."}
+{"id": "aeca0be0c613", "tr": "Aktivasi gagal. {0} tidak dapat digunakan dengan Map."}
+{"id": "0f2ce85495e5", "tr": "Aktivasi gagal. {0} harus digunakan bersama Map Fragment lain dari set yang sama."}
+{"id": "57bf1c1cb260", "tr": "Aktivasi gagal. {0} harus digunakan dengan sebuah Map, atau bersama Map Fragment lain dari set yang sama."}
+{"id": "d5b9579bf43c", "tr": "Aktivasi gagal. Anda tidak dapat menggunakan beberapa Map Fragment dengan tipe yang sama."}
+{"id": "14a1a9e4ba92", "tr": "Metode masuk ini telah dinonaktifkan untuk akun ini. Silakan masuk lewat http://poe.game.daum.net"}
+{"id": "936e8bb1d061", "tr": "Metode masuk ini telah dinonaktifkan untuk akun ini."}
+{"id": "86002d2aeb41", "tr": "Gerbang login ini tidak tersedia untuk metode login ini."}
+{"id": "88c89ba3c0cb", "tr": "Isi pesan tidak dapat diterima."}
+{"id": "8a529323388f", "tr": "Isi pesan tidak dapat diterima. Gunakan hanya karakter ASCII standar di channel ini."}
+{"id": "c368f14cbe33", "tr": "Anda baru saja mati dan tidak dapat melakukan aksi selama {0}."}
+{"id": "74f213cab027", "tr": "Anda kini dapat melakukan aksi."}
+{"id": "dd2058ee4f5e", "tr": "Anda tidak dapat bermigrasi dari league ini saat ini."}
+{"id": "eb6131dabea8", "tr": "Microtransaction tidak ditemukan."}
+{"id": "4ea027daaa84", "tr": "Microtransaction tidak dapat dihapus."}
+{"id": "f69432aa2c8c", "tr": "Microtransaction tidak bernilai."}
+{"id": "6d90a97437fa", "tr": "Tidak dapat menyelesaikan aksi saat ini."}
+{"id": "e93a579926ac", "tr": "Anda harus membunuh ketiga penjaga Eater of Souls untuk mengakses Black Core."}
+{"id": "5a92b6848cba", "tr": "Tidak dapat menggabungkan Microtransaction berbatas waktu."}
+{"id": "8219fe91e2a9", "tr": "Tidak dapat melakukan salvage pada Microtransaction berbatas waktu"}
+{"id": "c0a06618b404", "tr": "Anda tidak dapat melakukan operasi ini pada item di inventaris league"}
+{"id": "57cafd002830", "tr": "Sampel Metamorph hanya dapat digabungkan oleh pemilik instance."}
+{"id": "345135d8c2d3", "tr": "Anda telah mencapai batas pembelian untuk item ini."}
+{"id": "eda3c2fde90b", "tr": "Anda tidak dapat menghancurkan item Harvest Infrastructure."}
+{"id": "cd2d2fcd9237", "tr": "Anda harus melepas semua item Harvest Infrastructure dari karakter Anda sebelum melakukan aksi ini."}
+{"id": "0744ed88d251", "tr": "Encounter hanya dapat dimulai dari sebuah Map"}
+{"id": "f254757dec64", "tr": "Tag guild yang ingin Anda atur mengandung frasa terlarang. Silakan coba lagi dengan tag lain."}
+{"id": "8fefbd79c8d9", "tr": "Nama guild yang ingin Anda atur mengandung frasa terlarang. Silakan coba lagi dengan nama lain."}
+{"id": "2fffae726ae4", "tr": "Nama tab stash yang ingin Anda atur mengandung frasa terlarang. Silakan coba lagi dengan nama lain."}
+{"id": "a59ed3d32fe4", "tr": "Error: tidak dapat bergabung ke area Heist yang sedang Lockdown"}
+{"id": "81a1945c12c7", "tr": "Anda harus menggunakan Rogue's Marker untuk mengakses Rogues' Harbour."}
+{"id": "2c08a4d76212", "tr": "Error: Anda bukan pemilik Heist ini"}
+{"id": "ebfd670082a1", "tr": "Anda menerima satu Atlas Passive Respec Point."}
+{"id": "98dce5708626", "tr": "Anda menerima {0} Atlas Passive Respec Point."}
+{"id": "ab6b491b97e2", "tr": "Aktivasi gagal. Anda belum mengumpulkan cukup boss dari Atlas Region ini."}
+{"id": "aaee160f1a92", "tr": "Aktivasi gagal. Anda belum membuka Citadel untuk Atlas Region ini."}
+{"id": "04641d507874", "tr": "Tab Stash Anda dengan Affinity {0} tidak punya cukup ruang untuk item ini."}
+{"id": "64af4931a6c1", "tr": "Gagal menambahkan Maven ke Map karena: {0}"}
+{"id": "bb275f595be8", "tr": "Aktivasi gagal. Blood-Soaked Effigy hanya dapat digunakan di Ritual League."}
+{"id": "834efb60dc57", "tr": "Aktivasi gagal. Anda tidak memiliki status quest yang diperlukan."}
+{"id": "42b6b9953257", "tr": "Map Device Anda penuh."}
+{"id": "abf8bba2ba5f", "tr": "Akun belum diverifikasi."}
+{"id": "44274128c6ec", "tr": "Anda tidak dapat bergabung ke trial yang sudah dimulai."}
+{"id": "9b339501535a", "tr": "Pemenang, pemenang, makan malam Rhoa!\n Tier {0} Rhoa Dinner telah ditambahkan ke Hideout Decoration Anda."}
+{"id": "631bfba16f79", "tr": "Pemenang, pemenang, makan malam Rhoa!\n Hadiah Hideout Decoration berikutnya dalam {0} kemenangan."}
+{"id": "1a69506c1065", "tr": "Pemenang, pemenang, makan malam Rhoa!"}
+{"id": "d7d42e72e1c8", "tr": "{0} memenangkan pertandingan!"}
+{"id": "be0cdb2ab498", "tr": "{0} dan {1} memenangkan pertandingan!"}
+{"id": "a9401425a31f", "tr": "Trade Note Anda mengandung karakter terlarang, silakan coba lagi."}
+{"id": "1f03cfd063bc", "tr": "Hanya pemain pemilik instance yang dapat berinteraksi dengan bahan peledak atau detonator."}
+{"id": "e953e7b6a9aa", "tr": "Aksi ini dinonaktifkan sementara."}
+{"id": "5a48a52ea637", "tr": "Anda tidak dapat mengakses Guild Hideout pemain itu karena Anda bukan anggota Guild mereka."}
+{"id": "a33384ef72f3", "tr": "Gagal mengatur Detail Pengiriman:"}
+{"id": "bb342cc7a686", "tr": "Menambahkan {0}x {1} ke Expedition Locker Anda"}
+{"id": "44c0d5b97282", "tr": "Stash guild dinonaktifkan sementara."}
+{"id": "292de26d35e1", "tr": "Server ITC melaporkan error."}
+{"id": "05f9452a15cf", "tr": "Operasi dibatalkan."}
+{"id": "4a1da12818a6", "tr": "Beberapa map tidak dapat dikonversi karena kurang ruang, atau tidak ada konversi valid."}
+{"id": "7882f7c97416", "tr": "Anda tidak dapat menjadikan stash kosong sebagai aktif."}
+{"id": "0622f88f80be", "tr": "Tidak dapat menemukan stash aktif kosong dengan tipe ini untuk diganti. Pastikan Anda sudah memuat satu dan coba lagi."}
+{"id": "fe436df5f255", "tr": "Koneksi gagal, silakan coba lagi nanti."}
+{"id": "3172d45fe01b", "tr": "Anda telah membunuh 1 monster."}
+{"id": "80e2c30fb312", "tr": "Anda telah membunuh monster dalam jumlah yang tak terhitung."}
+{"id": "81e2a2ac6277", "tr": "Tindakan Anda telah melanggar ketentuan layanan dan memengaruhi operasi normal game secara negatif. Anda dilarang menggunakan trade market selama {0}."}
+{"id": "483f6dcb7f3a", "tr": "Sistem sedang dalam perawatan, silakan coba lagi nanti."}
+{"id": "8173d918c609", "tr": "Gagal mengirim bisikan ke {0} karena: {1}"}
+{"id": "ec95f897bcee", "tr": "Anda tidak punya izin untuk mengekspor Hideout ini."}
+{"id": "7f772c9f1593", "tr": "Anda tidak dapat men-trade currency atau item unique ke pemain lain sampai akun Anda ditinjau. Proses ini bisa memakan waktu hingga 24 jam."}
+{"id": "e99575b3cfc8", "tr": "Anda tidak dapat mendaftarkan item untuk dijual secara publik sampai akun Anda ditinjau. Proses ini bisa memakan waktu hingga 24 jam."}
+{"id": "30dd00e52499", "tr": "Anda tidak dapat menggunakan Mirrored Tablet ini."}
+{"id": "936abd4fce08", "tr": "Error: tidak dapat bergabung ke area Sanctum tanpa Resolve"}
+{"id": "8daf637e036e", "tr": "Terima kasih atas masukan Anda! Nomor referensi Anda adalah {0}"}
+{"id": "3c3232dc8b6e", "tr": "Tidak dapat mengatur Item Allocation Mode di league Ruthless."}
+{"id": "8392ebd3dde3", "tr": "Relic tidak dapat diubah selagi Anda memiliki Sanctum yang aktif."}
+{"id": "e8f3bb496de8", "tr": "{0} melempar Kepala!"}
+{"id": "f5e1185cdaa1", "tr": "{0} melempar Ekor!"}
+{"id": "a4ecc5bd51da", "tr": "Arena PvP terlalu dekat dengan waypoint Anda, PvP dinonaktifkan."}
+{"id": "9962f349c733", "tr": "Pertandingan berakhir, {0} menang!"}
+{"id": "c934fdc13483", "tr": "Pertandingan berakhir seri."}
+{"id": "166e47f8b0ce", "tr": "Pertandingan dibatalkan."}
+{"id": "71d7de9451e8", "tr": "{0} dikalahkan!"}
+{"id": "97213b375d34", "tr": "Operasi ini mengharuskan akun dalam keadaan offline."}
+{"id": "d1c44a42a13b", "tr": "Akun ini sedang berpindah antar instance. Coba lagi sebentar lagi."}
+{"id": "99a2eeedfb02", "tr": "Sanctum ini sudah dibuka, sehingga tidak bisa lagi diikuti."}
+{"id": "4aa5c2d8ff6a", "tr": "Permintaan tidak valid."}
+{"id": "e627a6fe56d1", "tr": "Order tidak ada."}
+{"id": "bfe43e535921", "tr": "Order sudah ditutup."}
+{"id": "ccb1d654211b", "tr": "Order harus ditutup terlebih dahulu."}
+{"id": "1836071ae605", "tr": "Pasar ditutup."}
+{"id": "63633898f97c", "tr": "Transaksi tertunda sedang berlangsung."}
+{"id": "25e42a7c0a83", "tr": "Transaksi tertunda dibatalkan."}
+{"id": "77fba1881926", "tr": "Tidak ada transaksi tertunda yang ditemukan."}
+{"id": "647c95440d23", "tr": "Anda punya terlalu banyak order."}
+{"id": "479fa6849711", "tr": "Anda harus menunggu sebelum menanyakan lebih banyak trade."}
+{"id": "9a90df6863cb", "tr": "Kueri trade gagal."}
+{"id": "ee678ba2edce", "tr": "Gagal membuat order."}
+{"id": "2320856a3e6e", "tr": "Tidak dapat menemukan item yang ingin Anda jual."}
+{"id": "f7df3e192165", "tr": "Instance ini akan ditutup dalam beberapa menit. Silakan pindah ke area lain agar tidak terputus."}
+{"id": "1ff765151e1c", "tr": "Anda tidak dapat menyimpan jumlah emas sebanyak ini."}
+{"id": "a63ceb9f41de", "tr": "Akun ini tidak diotorisasi untuk mengakses server ini."}
+{"id": "5ad05e03a8bb", "tr": "{0} (Level 100) dikirim ke Void!"}
+{"id": "61db44f30a33", "tr": "Akun ini harus dimigrasikan dari Garena ke Hotcool terlebih dahulu."}
+{"id": "dcf98acf9dfb", "tr": "Anda harus mengangkat anggota guild lain menjadi Leader sebelum bisa meninggalkan guild Anda."}
+{"id": "e7db8bd17571", "tr": "Anda tidak punya hideout."}
+{"id": "ce4742bc4b1f", "tr": "Belum diimplementasikan."}
+{"id": "447c43b1f180", "tr": "Permintaan buruk."}
+{"id": "eda657930422", "tr": "Tidak diotorisasi."}
+{"id": "ab2b91017947", "tr": "Dilarang."}
+{"id": "5c496fce89d8", "tr": "Access token kedaluwarsa."}
+{"id": "d8285ebca22d", "tr": "Tidak ada hak untuk melakukan operasi ini."}
+{"id": "dd5daf4d5812", "tr": "ContextId yang dimaksud sudah terdaftar."}
+{"id": "59f786d1d110", "tr": "Layanan Tidak Tersedia."}
+{"id": "147a588a70a4", "tr": "Sudah menjadi anggota Player Session."}
+{"id": "d7f54f7b7555", "tr": "Player Session tidak ada."}
+{"id": "6c7016832f9b", "tr": "Pengguna yang diblokir ada."}
+{"id": "ed04ea954179", "tr": "Tidak diizinkan bergabung ke sesi."}
+{"id": "71083728cde3", "tr": "Anggota belum bergabung ke sesi."}
+{"id": "454bb9ca1b30", "tr": "Diblokir."}
+{"id": "763448b5f7b3", "tr": "\tSesi penuh."}
+{"id": "37169b5f915d", "tr": "Aktivasi gagal. Untuk menantang boss yang dilepaskan, Anda harus sudah mengalahkan versi reguler boss ini sekali sebelumnya."}
+{"id": "ddc855b8ed33", "tr": "Mekanisme ini terkunci, Anda memerlukan kunci untuk membukanya."}
+{"id": "638062e5e037", "tr": "Aktivasi gagal. Extra Content tidak dapat ditambahkan ke Map ini."}
+{"id": "fc4d40f9400a", "tr": "Waktu Berlalu: {0}"}
+{"id": "5354750ec7b1", "tr": "Split Ini: {0}"}
+{"id": "dd9153451507", "tr": "Jumlah maksimum Warrior dan Field Item tercapai. Silakan jual yang ada untuk membeli yang baru."}
+{"id": "783e9b9da774", "tr": "Jumlah maksimum Equipment Item tercapai. Silakan jual yang ada untuk membeli yang baru."}
+{"id": "88f7000648dc", "tr": "{0} adalah karakter pertama yang mencapai Peringkat {1} di Trial of the Ancestors!"}
+{"id": "4f316165655f", "tr": "Tidak dapat memasuki Halls of the Dead selagi Trial of the Ancestors sedang berlangsung."}
+{"id": "4b96540bebaa", "tr": "Anda harus lari! Ingatan fundamental tempat ini sedang larut!"}
+{"id": "55fe1fe1a5e8", "tr": "Tempat ini tak lagi bisa menopang kehidupan. Aku hanya bisa berharap kau sudah melarikan diri."}
+{"id": "2c93532e3f2b", "tr": "Seperti yang kutakutkan, ini bukan map yang stabil. Anda sudah menghabiskan seperempat waktu di sini."}
+{"id": "436717e451c9", "tr": "Integritas area telah retak setengahnya."}
+{"id": "34ab1c3606d5", "tr": "Waktu hampir habis. Tinggal seperempat!"}
+{"id": "99cc6bdda24c", "tr": "Bahaya telah berlalu. Tempat ini aman sekarang... atau seaman yang bisa Atlas berikan."}
+{"id": "ea925d379a5b", "tr": "Zana sayangku, kau tak boleh berlama-lama di tempat ini. Ini lebih mimpi daripada nyata. Akan kutanamkan peringatan yang kubisa."}
+{"id": "d32233846555", "tr": "Aktivasi gagal. {0} tidak dapat diterapkan pada Map dengan tier ini."}
+{"id": "4ec2ab42bdf4", "tr": "Karakter ini tidak dapat digunakan dalam Couch Co-Op"}
+{"id": "3791adedbb7d", "tr": "Anda menerima satu Weapon Set Passive Skill Point."}
+{"id": "faeee51c03d5", "tr": "Anda menerima {0} Weapon Set Passive Skill Point."}
+{"id": "391dd1bf416e", "tr": "Selamat, Anda telah menamatkan demo! Terima kasih telah bermain!"}
+{"id": "80f230ddcb1b", "tr": "Anda akan dikembalikan ke layar judul dalam 20 detik..."}
+{"id": "23157fd2e7fd", "tr": "Sepertinya memerlukan semacam jantung."}
+{"id": "119aff878ee4", "tr": "Sepertinya memerlukan semacam belati."}
+{"id": "7546aef7df9b", "tr": "Anda tidak dapat bergabung kembali ke area ini setelah mati."}
+{"id": "c34c1b62417b", "tr": "Anda tidak dapat bergabung kembali ke area ini setelah keluar."}
+{"id": "b3882cbb300d", "tr": "Gagal mendapatkan informasi login"}
+{"id": "a5cef0ffee66", "tr": "Pintu tidak terbuka dari sisi ini."}
+{"id": "153e5f50cc1c", "tr": "Dihapus dari Inventaris:\r\n{0}"}
+{"id": "b959a75c600b", "tr": "Tidak dapat melakukan disenchant pada item ini karena sedang dipakai."}
+{"id": "569cf477ec6e", "tr": "Permintaan ditolak karena batasan lintas platform Anda."}
+{"id": "9312cdc929b5", "tr": "Permintaan ditolak karena batasan lintas platform pihak lain."}
+{"id": "389f404c204e", "tr": "Permintaan masuk diabaikan karena batasan lintas platform Anda."}
+{"id": "e9eab0c8e7ba", "tr": "Gagal menggabungkan akun."}
+{"id": "86e023931bbf", "tr": "Gagal memisahkan akun."}
+{"id": "f70383c0416b", "tr": "Nama akun ini tidak tersedia."}
+{"id": "a62c609776af", "tr": "Portal tidak cukup untuk masuk."}
+{"id": "f2ec48a60441", "tr": "Trial Anda dalam status tidak valid. Silakan restart instance untuk mencegah error lebih lanjut."}
+{"id": "a330b7b687be", "tr": "Akun Anda dikunci karena sedang menunggu penghapusan. Masuk ke situs web untuk mencegah akun Anda dihapus."}
+{"id": "f38be68d165e", "tr": "Kode verifikasi Anda adalah {0}, telah disalin ke clipboard Anda"}
+{"id": "028500038233", "tr": "{0} telah menerima {1}."}
+{"id": "d29f11ab6e00", "tr": "{0} telah kehilangan {1}."}
+{"id": "f714917ec9d0", "tr": "Login sedang di-upgrade. Silakan coba lagi nanti."}
+{"id": "b3a7f3a34bed", "tr": "Akun penjual telah diblokir."}
+{"id": "c555000065b1", "tr": "Item sudah dibeli oleh pemain lain."}
+{"id": "2fa8b7de06f0", "tr": "Item tidak lagi dijual."}
+{"id": "34c3fd84979d", "tr": "Anda dikeluarkan dari Hideout karena ada terlalu banyak pemain di dalamnya, dan orang lain perlu bergabung."}
+{"id": "488fae859b5e", "tr": "Pemain lain telah mengamankan item itu, tapi belum membelinya."}
+{"id": "41edf6d81bd1", "tr": "Anda baru saja mengamankan item lain dari penjual ini dan harus menunggu sebelum mengamankan lebih banyak item yang mereka jual."}
+{"id": "e409d4052113", "tr": "Sesi trade Hideout sedang aktif untuk akun ini."}
+{"id": "befcc4194956", "tr": "Sesi trade Hideout offline."}
+{"id": "dd38cd9fda47", "tr": "Operasi tidak dapat dilakukan karena instance ini bukan pemilik sesi trade Hideout."}
+{"id": "7bd6cbae21fa", "tr": "Instance Hideout ini tidak lagi mengizinkan trade. Silakan masuk kembali ke Hideout untuk membuat instance baru."}
+{"id": "01205105632d", "tr": "Akhir pekan gratis telah berakhir, terima kasih telah bermain! Beli akses untuk melanjutkan bermain dari tempat Anda berhenti."}
+{"id": "b42ffcb0a88a", "tr": "Toko masih dimuat; silakan coba lagi."}
+{"id": "d2733e1c8bb0", "tr": "Anda harus online di league yang sama dengan penjual untuk mengamankan dan membeli item."}
+{"id": "e1bb66f27c7e", "tr": "Anda tidak dapat mengamankan item yang Anda jual sendiri."}
+{"id": "78e5b063eeeb", "tr": "Anda tidak dapat mengamankan item saat mati."}
+{"id": "286fe6b67b70", "tr": "Anda harus berada di kota atau area Hideout untuk mengamankan item."}
+{"id": "5c882fce548a", "tr": "Akun Anda telah dibekukan."}
+{"id": "22aa127c412f", "tr": "Akun ini sudah diberi masa hukuman yang lebih lama."}
+{"id": "c5fc5459cb18", "tr": "Respons kosong."}
+{"id": "aab41a9a04e8", "tr": "Gagal mengurai respons."}
+{"id": "1f17605f1fbc", "tr": "Kode status tak terduga."}
+{"id": "783217db6b19", "tr": "Tidak dapat memasuki Act area ini karena ada batas progres di League ini."}
+{"id": "4fe6db0740a4", "tr": "Anda tidak berada di League yang benar untuk mengakses area ini."}
+{"id": "ed3505398d11", "tr": "{0} telah menjadi Martyr of the First Edict. Semua dapat mengklaim secuil kekuatan mereka."}
+{"id": "4ff6ecbc5071", "tr": "Flag league yang dimaksud sudah berada dalam status yang diperlukan."}
+{"id": "504c3dfffab3", "tr": "Anda tidak dapat memulai trade dengan pemain lain di Hideout ini karena Anda tiba lewat Trade Market."}
+{"id": "155299d4e8a2", "tr": "Gagal mengirim undangan karena party Anda sudah penuh."}
+{"id": "e66103f69022", "tr": "Gagal bergabung ke party karena terlalu penuh."}
+{"id": "38d236e2ddef", "tr": "Alas kosong. Plakatnya bertuliskan: \"High Templar Voll\"."}
+{"id": "fb463af380d3", "tr": "Alas kosong. Plakatnya bertuliskan: \"High Templar Maxarius\"."}
+{"id": "1e99627dd57a", "tr": "Alas kosong. Plakatnya bertuliskan: \"High Templar Speratus\"."}
+{"id": "22f37be6a6ce", "tr": "Alas kosong. Plakatnya bertuliskan: \"High Templar Gallio\"."}
+{"id": "b1ec2fff0f38", "tr": "Hideout tidak ada."}
+{"id": "9d4da31791a6", "tr": "Hideout sudah diajukan."}
+{"id": "1989b8d5072e", "tr": "Tidak ada Hideout valid yang diajukan pemain."}
+{"id": "384df66aa694", "tr": "Anda harus menunggu {0} sebelum mengajukan Hideout lain."}
+{"id": "7b140c984601", "tr": "Hadiah yang dipilih dinonaktifkan sementara; silakan pilih yang lain."}
+{"id": "67a691984b34", "tr": "Set Modifier yang dipilih dinonaktifkan sementara; silakan pilih yang lain."}
+{"id": "f76bd2e19810", "tr": "Anda telah memicu terlalu banyak nama tidak valid. Silakan coba lagi setelah 24 jam."}
+{"id": "f0da5244b1c9", "tr": "Status league yang dimaksud sudah dikunci oleh akun lain."}
+{"id": "4e9aa4f0b09c", "tr": "Status league yang dimaksud saat ini tidak terkunci."}
+{"id": "dbcaf5ece12a", "tr": "Operasi tidak dapat dilakukan karena akun tidak memiliki kunci pada status league yang dimaksud."}
+{"id": "0f249b5d778a", "tr": "Faksi Anda sudah menguasai Castle ini."}
+{"id": "9f1d251a2414", "tr": "Castle tidak dikuasai faksi mana pun."}
+{"id": "dd6016a40308", "tr": "Castle saat ini tidak sedang dikepung."}
+{"id": "31dd590816da", "tr": "Tidak dapat mengganti faksi — Castle yang Anda kuasai sedang diserang."}
+{"id": "426e8f47683e", "tr": "Faksi Anda tidak menguasai Castle ini."}
+{"id": "19731104894f", "tr": "Castle tidak punya ruang untuk Commander tambahan."}
+{"id": "5babae99b24a", "tr": "Atur pratinjau"}
+{"id": "4d9313126c36", "tr": "Pratinjau Hadiah"}
+{"id": "814b2df90577", "tr": "Tidak ada entri"}
+{"id": "01e438a74298", "tr": "Hadiah Promo"}
+{"id": "d9fdae55f9a3", "tr": "Peluang"}
+{"id": "db3f81436889", "tr": "Tukarkan"}
+{"id": "2696892d83be", "tr": "Konfirmasi penukaran"}
+{"id": "13ccdde8586c", "tr": "Penukaran berhasil"}
+{"id": "4cf1b54b003a", "tr": "Tips"}
+{"id": "a92d00a88253", "tr": "Penukaran gagal: error internal"}
+{"id": "e2784a80243c", "tr": "Tempering"}
+{"id": "2983eb8e9576", "tr": "Pilih Perlengkapan"}
+{"id": "4d1063ea8bc5", "tr": "Kelola Pasukan"}
+{"id": "43bb2411a26b", "tr": "Interaksi\r\nTahan: Kembali ke {0}"}
+{"id": "099591bb706e", "tr": "Interaksi\r\nTahan: Kembali ke area terakhir"}
+{"id": "a5b5ceaedfaa", "tr": "Interaksi\r\nTahan: Kembali ke Hideout"}
+{"id": "1ff37e4023bb", "tr": "Officer's Camp"}
+{"id": "7c5705d2e84a", "tr": "Pillaged Town Square"}
+{"id": "cb19e30c60ca", "tr": "Disturbed Crypt"}
+{"id": "63c8291c6504", "tr": "Warden's Hall"}
+{"id": "c840f1d1d975", "tr": "Caravan Dregs"}
+{"id": "84998c721de9", "tr": "Final Recourse"}
+{"id": "1807d2f9efe9", "tr": "Proving Ground"}
+{"id": "d8d6a6aae345", "tr": "Ornate Chamber"}
+{"id": "6924ddf1abc4", "tr": "Skinning Field"}
+{"id": "fe51e9e1a7f0", "tr": "Ritual Site"}
+{"id": "aa3354c76e13", "tr": "Circle of Ceremony"}
+{"id": "9f76ffdb1cc7", "tr": "Necromancer's Pit"}
+{"id": "b950260dda08", "tr": "House of War"}
+{"id": "c177698283ee", "tr": "Kinfolk Arena"}
+{"id": "f10f2ac9cb6e", "tr": "Lighthouse of the Order"}
+{"id": "75ea8e2e35ae", "tr": "Twilight Quarry"}
+{"id": "d9614ace49a8", "tr": "Overgrown Estate"}
+{"id": "846101319a86", "tr": "Neglected Temple"}
+{"id": "3ecc939dba09", "tr": "Beli <argb(255,198,171,88)>{{fireworks}} untuk mendapatkan <argb(255,198,171,88)>{{{0}}} gratis."}
+{"id": "da2eeb8ae927", "tr": "Beli Mystery Box"}
+{"id": "c4abca8791c2", "tr": "Peluang mendapatkan dari <argb(255,198,171,88)>{{{0}}}"}
+{"id": "f61b4cfe27ad", "tr": "Semua Item yang Mungkin"}
+{"id": "4c46f3a3d848", "tr": "- Progres Koleksi -"}
+{"id": "166ddc1aa979", "tr": "- Semua Terkumpul -"}
+{"id": "416e3652312e", "tr": "Buka x1"}
+{"id": "cbf57dc89d34", "tr": "Buka x10"}
+{"id": "e13fd8382b7f", "tr": "Buka Semua"}
+{"id": "3337b7fd28ce", "tr": "Membuka..."}
+{"id": "e2adacf2e44b", "tr": "MAX OFF"}
+{"id": "bd69cdf85a79", "tr": "Beberapa penawaran berakhir dalam {0} jam"}
+{"id": "14ebed3949af", "tr": "Beberapa penawaran berakhir dalam {0} hari"}
+{"id": "12d76f97d990", "tr": "Beberapa penawaran berakhir dalam {0} menit"}
+{"id": "e1614685a980", "tr": "Beberapa penawaran berakhir dalam {0} detik"}
+{"id": "55af4899d389", "tr": "Lihat di Mystery Box"}
+{"id": "359cb4b1aa94", "tr": "Panggil Varric"}
+{"id": "ea8f0d02371e", "tr": "Gabung"}
+{"id": "336c56621b97", "tr": "Kembali ke cadangan"}
+{"id": "886ec73cac89", "tr": "Treasure Hutch"}
+{"id": "7cef1e74cbe0", "tr": "Crypt's Bounty"}
+{"id": "e0a4ebad5a0f", "tr": "Bandit's Spoils"}
+{"id": "59814b6dbf55", "tr": "Gate Treasury"}
+{"id": "050f8c92ea87", "tr": "Serpent's Hoard"}
+{"id": "9c6d1d29f25b", "tr": "Reservoir Vault"}
+{"id": "bae26b925ee5", "tr": "Azak Stockpile"}
+{"id": "a816a75c7b66", "tr": "Ritual Trinkets"}
+{"id": "5f98a1cb0de9", "tr": "Cultist's Storeroom"}
+{"id": "3897d94e3743", "tr": "Lost Men Offerings"}
+{"id": "c2fbfc1e72ef", "tr": "Karui Treasury"}
+{"id": "94ffc9254dbe", "tr": "Kinfolk Collection"}
+{"id": "56a0323a9f0b", "tr": "Watchtower Stores"}
+{"id": "2a55691bfdf0", "tr": "Quarry's Bounty"}
+{"id": "60b91deea41a", "tr": "Estate's Coffers"}
+{"id": "edaed90daebc", "tr": "Temple Vault"}
+{"id": "fcca44462e67", "tr": "<white>{Battlefield}\r\n\r\n<default>{Battlefield adalah tempat Anda menyiapkan Pasukan sebelum Misi dimulai.\r\nPasukan yang tersedia ditampilkan di sisi Anda pada Battlefield.\r\n\r\nUntuk menempatkan Pasukan, seret dari cadangan ke posisi kosong.\r\nSetiap Pasukan punya nilai Power. Bandingkan total Power Pasukan Anda dengan musuh sebelum memulai pertempuran.\r\n\r\nSetelah siap, klik Start Battle untuk memulai Misi.\r\nPasukan Anda lalu akan bertarung bersama Anda melawan Pasukan musuh.\r\n\r\nUntuk menyelesaikan Misi, Anda harus mengalahkan Pasukan musuh dan Komandannya.}"}
+{"id": "7e5aa6d7429d", "tr": "Buat portal kembali ke kota."}
+{"id": "1e9b9be077c0", "tr": "Ikat aksi untuk kembali ke kota"}
+{"id": "ac0e278e0818", "tr": "Buat Town Portal"}
+{"id": "a73bb73588ac", "tr": "Batalkan Pertempuran"}
+{"id": "b16a5e86352b", "tr": "Ingin kembali ke kota?"}
+{"id": "18138e4ad7b4", "tr": "Geledah Mayat"}
+{"id": "83adbfdf2b66", "tr": "War Provisions"}
+{"id": "591a7960ab87", "tr": "Lumerius's Loot"}
+{"id": "80c3edb36428", "tr": "The Beast's Loot"}
+{"id": "850f429fbf46", "tr": "Catapult"}
+{"id": "c48c24a4d978", "tr": "Senjata pengepungan. Diperlukan untuk memasuki benteng yang lebih besar."}
+{"id": "eecf677f3289", "tr": "Gnawing Alcove"}
+{"id": "ce879cdc151b", "tr": "Sanguar Tomb"}
+{"id": "4851343b9a70", "tr": "Pasukan Anda tidak punya cukup Power<<conquerors_army_power>> untuk memulai pertempuran\r\nSaat ini: {0}\r\nDiperlukan: {1}"}
+{"id": "52f6ad7de4a8", "tr": "Misi ini memerlukan senjata pengepungan untuk memulai pertempuran"}
+{"id": "786622e94672", "tr": "Tampilkan Nama Item dalam Bahasa Inggris"}
+{"id": "c485528cee89", "tr": "Selalu tampilkan nama dalam bahasa Inggris pada popup item."}
+{"id": "b0681134a0af", "tr": "Pilih Unit"}
+{"id": "b379702eecf4", "tr": "Anda tidak punya cukup Supplies<<conquerors_supplies>> untuk memulai pertempuran\r\nSaat ini: {0}\r\nDiperlukan: {1}"}
+{"id": "0f6e7c8ecdac", "tr": "Bergabung ke Faksi Ini?"}
+{"id": "608904052ae4", "tr": "The Still Hollow"}
+{"id": "87caf10a57a5", "tr": "Beckon Warlord"}
+{"id": "f26a294b0892", "tr": "Bebaskan Tahanan"}
+{"id": "fecf78962361", "tr": "Prospero's Coins"}
+{"id": "fc7c910646f1", "tr": "Upgrade"}
+{"id": "7f315438bc01", "tr": "Rekrut Pasukan"}
+{"id": "c6e68e263575", "tr": "Klik kanan untuk melihat tampilannya"}
+{"id": "610315765b4e", "tr": "Conquerors of Wraeclast"}
+{"id": "c046d7f45ddd", "tr": "Perintah {0}"}
+{"id": "d91095710f97", "tr": "Periksa Pengaruh Faksi"}
+{"id": "5c82c429fddd", "tr": "Yakin ingin meninggalkan faksi Anda saat ini?"}
+{"id": "d71c50281182", "tr": "Jumlah Map Diselesaikan"}
+{"id": "de3018780d48", "tr": "Jumlah Map Unique Diselesaikan"}
+{"id": "d81f9e202010", "tr": "Jumlah Hideout Pemain Diselesaikan"}
+{"id": "1b031bb98aa1", "tr": "Jumlah Tower Diselesaikan"}
+{"id": "f785c63908ef", "tr": "Jumlah Corrupted Biome Disucikan"}
+{"id": "35107e5f7cf4", "tr": "Jumlah Map Air Diselesaikan"}
+{"id": "70493bccad3d", "tr": "Jumlah Map Gurun Diselesaikan"}
+{"id": "059cba21f232", "tr": "Jumlah Map Rawa Diselesaikan"}
+{"id": "6e29e11baffa", "tr": "Jumlah Map Gunung Diselesaikan"}
+{"id": "2de6692f1138", "tr": "Jumlah Map Hutan Diselesaikan"}
+{"id": "c6a25aa576d8", "tr": "Jumlah Map Kota Diselesaikan"}
+{"id": "982494f68156", "tr": "Total Supplies yang diperoleh"}
+{"id": "a8457e227d14", "tr": "Total Pasukan yang Direkrut"}
+{"id": "3ab1935b6504", "tr": "Total Pasukan yang Gugur dalam Pertempuran"}
+{"id": "2cb6230e5c6e", "tr": "Total Misi yang Diselesaikan"}
+{"id": "a0afd30c4567", "tr": "Total Castle Lord yang Dikalahkan"}
+{"id": "9a5c78383786", "tr": "Total Map Hunting Grounds yang Diselesaikan"}
+{"id": "9ff4fbcbd8c9", "tr": "Total Castle yang Direbut"}
+{"id": "f1c5355efc65", "tr": "Jumlah Castle Terbanyak yang Dikuasai Sekaligus"}
+{"id": "fd46274da158", "tr": "Total Supplies yang Dihabiskan untuk Upaya Perang"}
+{"id": "031df5f4d494", "tr": "Total Emas yang Dihabiskan untuk Upaya Perang"}
+{"id": "0629466fda73", "tr": "Akhiri Command Mode"}
+{"id": "59ff32086188", "tr": "Pilih Waystone"}
+{"id": "411a4617e7e8", "tr": "Lepas Waystone"}
+{"id": "1d1f04ad758b", "tr": "Waystone"}
+{"id": "80857c9c5b2a", "tr": "Komandan Anda akan menjalankan Waystone yang dipilih"}
+{"id": "c15e8283af5d", "tr": "Pilih Tablet"}
+{"id": "e75fe50d9415", "tr": "Tablet"}
+{"id": "509cfee60e73", "tr": "Komandan Anda akan memakai Tablet yang dipilih"}
+{"id": "cc0ed8446c4e", "tr": "Lepas Tablet"}
+{"id": "c9842987c767", "tr": "Bloodbound Guardians"}
+{"id": "92e9d7317be1", "tr": "Masukkan tiga Signet Ring untuk mengakses Throne Room"}
+{"id": "e7416a927ac6", "tr": "Golden Crown"}
+{"id": "f4a029993d9b", "tr": "Kalahkan ketiga Castle Warlord untuk mengakses area ini"}
+{"id": "bca017f6bb45", "tr": "Sewa Pasukan x100"}
+{"id": "a752e754cef8", "tr": "Sewa Pasukan (MAX)"}
+{"id": "f6f08c36e7ac", "tr": "The Ill-fated"}
+{"id": "bc1f258182e3", "tr": "Tidak semua tuan layak mendapat kesetiaan"}
+{"id": "5ef993030e8f", "tr": "Those in need"}
+{"id": "0edcc5d7560a", "tr": "Belas kasih bisa mengubah musuh menjadi sahabat"}
+{"id": "25b5c7fc3659", "tr": "The Oathsworn"}
+{"id": "7afaf9ba8ce4", "tr": "Biarkan sang pembela beristirahat dengan kehormatan utuh"}
+{"id": "0991ea8d393c", "tr": "Pact of Blood"}
+{"id": "11699cfecca4", "tr": "Yang tertidur dalam kematian bisa terbangun dalam darah"}
+{"id": "7c1ce91bfa49", "tr": "The Winter Henge"}
+{"id": "ce67be20be17", "tr": "Lolongan buas menembus udara yang beku"}
+{"id": "92ae57e03e79", "tr": "Pyre of the Condemned"}
+{"id": "1836c7d33dd1", "tr": "Ia akan terbakar, seperti yang harus dialami mereka semua"}
+{"id": "7364ac311181", "tr": "The Imperilled Merchant"}
+{"id": "afa71c80c904", "tr": "Rhoa-nya terbunuh, rhex-nya entah di mana"}
+{"id": "c2926777d255", "tr": "Pit of the Mangler"}
+{"id": "afd1dd388cc4", "tr": "Sisa-sisa yang lemah menghiasi yang perkasa"}
+{"id": "1cc06e44ecc6", "tr": "Swarm of Lelag Leng"}
+{"id": "b5aa7ef23e57", "tr": "Ribuan mulut berbagi satu kelaparan"}
+{"id": "339d8d0fd2f4", "tr": "The Beast Driver"}
+{"id": "2bbe81887725", "tr": "Dipekerjakan atau dibunuh"}
+{"id": "6843f3392cb3", "tr": "Yang tak sanggup ditanggung daging, dijaga oleh darah"}
+{"id": "72ec6313357d", "tr": "The Lurking Queen"}
+{"id": "53fb6d750492", "tr": "Ia selalu makan lebih dulu"}
+{"id": "87dd92761fe4", "tr": "Jungle Ritual"}
+{"id": "1e6d1ec3e25f", "tr": "Bisikan sang Raja menyebar luas"}
+{"id": "03981dc68241", "tr": "Paquate's Mechanism"}
+{"id": "0296544aa477", "tr": "Corruption menganugerahi semudah ia menghancurkan"}
+{"id": "fcae4a16f0ac", "tr": "Daging layu, tapi darah mengingat"}
+{"id": "fda623c557d5", "tr": "Kehancuran terdampar di pantai"}
+{"id": "c5982e266105", "tr": "Kabut berkhianat dari atas dan bawah"}
+{"id": "9ab5a8edcc66", "tr": "Imperial Torture Chamber"}
+{"id": "a4024251ff28", "tr": "Ia menuntut apa yang hanya bisa diberikan thaumaturgy"}
+{"id": "1d3764b868eb", "tr": "Bahkan dalam tidur, dahaga tetap bertahan"}
+{"id": "35a4fbb877ed", "tr": "Keabadian adalah janji yang tertulis dalam darah"}
+{"id": "6ab83b03438b", "tr": "Tinjau Undangan"}
+{"id": "bff57680e393", "tr": "Tukar Guild"}
+{"id": "9e53537a650d", "tr": "Menukar guild akan membuat Anda keluar dari guild saat ini."}
+{"id": "204d000e8c46", "tr": "Guild Leader tidak dapat bergabung ke guild lain sampai anggota lain diangkat menjadi Guild Leader."}
+{"id": "bea7eae669d8", "tr": "Upgrade x100"}
+{"id": "a25b1f87c022", "tr": "Upgrade (MAX)"}
+{"id": "6ead96542239", "tr": "Tampilkan Nama Skill dalam Bahasa Inggris"}
+{"id": "706dab46efaa", "tr": "Tampilkan nama skill dalam bahasa Inggris di panel Skill, dan popup skill."}
+{"id": "a353afc8fa8d", "tr": "Throne"}
+{"id": "a1608c00e6c7", "tr": "Selesaikan Misi Besieged Village untuk mengakses area ini."}
+{"id": "743e6fb89a3b", "tr": "<<xbox_button_x>> Buka Panel Samping"}
+{"id": "83c41a49685b", "tr": "Pilih untuk Menampilkan Aksi"}
+{"id": "f99f6d34ab3b", "tr": "Pilih untuk Memerintah {0}"}
+{"id": "49217242fd76", "tr": "Pilih target untuk Komandan Anda"}
+{"id": "24e513ab548b", "tr": "<<xbox_button_a>> Tetapkan Waystone untuk Komandan Anda"}
+{"id": "e84a99e93e1d", "tr": "Letter to Dominus telah terungkap."}
+{"id": "ef99bc9ce7d5", "tr": "Tempatkan Komandan"}
+{"id": "c9bfa75d861d", "tr": "Ganti Komandan yang Ditempatkan"}
+{"id": "840e1b364a32", "tr": "Kirim"}
+{"id": "ff07201ae2e7", "tr": "Dikirim"}
+{"id": "2879af0c443e", "tr": "Pertahankan Castle"}
+{"id": "0379cb736f63", "tr": "Tinggalkan salah satu Komandan Anda untuk melindungi Castle ini."}
+{"id": "fa159b4bc22f", "tr": "Pilih Komandan"}
+{"id": "eb55f47b49ea", "tr": "Tarik Kembali"}
+{"id": "8b1d35d33a10", "tr": "Ubah Urutan"}
+{"id": "739932f861f6", "tr": "Tampilkan Castle Saya Saja"}
+{"id": "af376f9fde43", "tr": "Tampilkan Semua Castle"}
+{"id": "64694afb48f8", "tr": "Beli Cepat"}
+{"id": "927765b59c84", "tr": "Sevira's Pact"}
+{"id": "b44bfc448f15", "tr": "Throne Room"}
+{"id": "e900ea33088c", "tr": "Glittering Gallery"}
+{"id": "413de6dd5ed3", "tr": "Assembly Hall"}
+{"id": "08fd927194b9", "tr": "Gemling Control Sceptre"}
+{"id": "a13fe4dbed77", "tr": "Jumlah Map Rumput Diselesaikan"}
+{"id": "0c86b04476ce", "tr": "Kalahkan Komandan musuh"}
+{"id": "322b02a75f6c", "tr": "Kalahkan Pasukan musuh"}
+{"id": "a27590ed7e21", "tr": "Anda harus punya cukup supplies untuk mengirim komandan ini"}
+{"id": "ae38e612ea65", "tr": "Komandan yang Ditempatkan: {0}"}
+{"id": "182640a0aea1", "tr": "Ingat untuk memakai flask (<b>{1-2} di keyboard)."}
+{"id": "8c8a3755b7b8", "tr": "Boss Checkpoint dan Waypoint akan mengisi ulang flask Anda serta memulihkan life, energy shield, dan mana."}
+{"id": "07c66e177c1e", "tr": "Mati di sebuah area akan mengembalikan Anda ke checkpoint terakhir, dan semua musuh muncul kembali."}
+{"id": "ae9c30414e30", "tr": "Flask Charge didapat saat bertarung dengan membunuh musuh. Musuh Magic, Rare, dan Unique memberi Charge yang semakin banyak."}
+{"id": "6420e284a138", "tr": "Instance di-reset setelah kosong selama 8-15 menit, menghancurkan semua Portal yang terhubung."}
+{"id": "78a0e866db4a", "tr": "Semakin banyak modifier pada sebuah item, semakin banyak <currencyitem>{Gold} yang didapat saat menjualnya."}
+{"id": "a62978c85510", "tr": "Pemain dalam party yang sama akan masuk ke area yang sama."}
+{"id": "1621456d3a2c", "tr": "Tekan <b>{Spacebar} untuk Dodge Roll."}
+{"id": "0f4b6c85a486", "tr": "Anda bisa menetapkan skill ke weapon set tertentu di Panel Skill (G)."}
+{"id": "98cf1b558983", "tr": "Tahan <b>{Shift} untuk menyerang dari lokasi Anda saat ini."}
+{"id": "853f4684bff7", "tr": "Waypoint dapat dipakai untuk berpindah cepat antar beberapa area."}
+{"id": "fa9f4985a067", "tr": "Flask di sabuk Anda terisi ulang saat Anda membunuh Monster, dan lebih banyak dari Monster yang lebih kuat."}
+{"id": "30defc98086e", "tr": "Untuk memakai <currencyitem>{scroll} atau <currencyitem>{orb}, <b>{klik kanan} lalu <b>{klik kiri} item targetnya."}
+{"id": "e89767f240b7", "tr": "Tahan <b>{Shift} dan klik tumpukan item untuk memisahkannya."}
+{"id": "6e25b75bae53", "tr": "Jangan pernah memberi tahu siapa pun kata sandi Anda."}
+{"id": "7ce1b99a1abf", "tr": "<gemitem>{Skill Gem} dapat dinaikkan level dengan Uncut Skill Gem."}
+{"id": "7260f86c92e0", "tr": "Ingat untuk kembali ke <b>{Well} untuk mengisi ulang flask dan memulihkan Life dan Mana Anda."}
+{"id": "97f4d5473685", "tr": "Bermain dalam party dengan pemain lain membuat musuh lebih kuat dan memberi lebih banyak hadiah."}
+{"id": "529ed5172b5f", "tr": "Anda bisa mengubah key binding di menu <b>{Options}."}
+{"id": "f92e0115b5b8", "tr": "Anda bisa menggeser peta overlay dengan <b>{tombol panah}."}
+{"id": "14d86287a268", "tr": "Gunakan roda mouse untuk zoom in dan out."}
+{"id": "9527ed49bb5e", "tr": "Hooded One bisa membantu Anda dengan mengidentifikasi item Anda."}
+{"id": "65fc093d37c1", "tr": "Monster yang memberikan cold damage dapat membekukan Anda."}
+{"id": "f766152ffc51", "tr": "Lightning damage dapat menyetrum Anda, sehingga damage yang diterima meningkat."}
+{"id": "74a4d6971115", "tr": "Fire damage dapat membakar target, membuat mereka terbakar dan menerima damage tambahan."}
+{"id": "bdfd49b1823c", "tr": "Menahan tombol highlight (default: <b>{Alt}) akan menampilkan item di tanah, dan menekan <b>{Z} akan mengaktifkan/menonaktifkan tampilan item permanen."}
+{"id": "687da59e4e23", "tr": "Mengaktifkan <b>{Waypoint} baru adalah cara menyimpan hasil penjelajahan Anda di Wraeclast."}
+{"id": "d1447a6e6b81", "tr": "Lacak quest Anda saat ini di peta dunia dengan menekan <b>{U}."}
+{"id": "7f418ebe147c", "tr": "Tahan <b>{Alt} saat melihat item di inventaris untuk membandingkannya dengan item yang sedang dipakai."}
+{"id": "b42b539f0004", "tr": "Tahan <b>{Ctrl} dan klik transisi area serta ikon waypoint untuk memaksa membuat instance baru dari area tersebut."}
+{"id": "6882e78de30d", "tr": "Dodge Roll bisa dilakukan di hampir semua aksi lainnya."}
+{"id": "4a4312f95f4a", "tr": "Setelah <b>{Stunned} atau <b>{Frozen}, Anda dan musuh menjadi lebih tahan terhadap <b>{Stunned} atau <b>{Frozen} berikutnya."}
+{"id": "2011a0272b29", "tr": "Beberapa item dapat memberi skill tertentu saat dipegang."}
+{"id": "1b1931a44dc0", "tr": "Merusak musuh berulang kali dapat membuat mereka <b>{Stunned}."}
+{"id": "ef260acc3e0d", "tr": "Culling strike akan langsung membunuh musuh <b>{Normal}, <b>{Magic}, <b>{Rare} dan <b>{Unique} di bawah masing-masing 35%, 20%, 10% dan 5% Maximum Life."}
+{"id": "265d983472e1", "tr": "Vendor akan punya item baru saat Anda naik level, pastikan memeriksanya."}
+{"id": "020934d57d64", "tr": "Banyak boss Unique dapat memberi buff permanen saat dikalahkan."}
+{"id": "c6f85945b160", "tr": "Musuh yang lebih besar dapat mendorong Anda jika Anda menghalangi jalan mereka."}
+{"id": "87a6ef5840f2", "tr": "Setelah Anda mengatur Item Filter, Anda bisa menekan <b>{Z} untuk melihat semua item."}
+{"id": "34ee4267dffd", "tr": "Banyak serangan melee akan menutup jarak ke musuh di dekat jika Anda belum cukup dekat."}
+{"id": "351649ed844d", "tr": "Energy Shield mulai terisi ulang setelah 4 detik tanpa menerima damage."}
+{"id": "54d666072bcc", "tr": "Skill Herald adalah jenis reservasi Spirit yang memberi berbagai bonus pada skill Attack."}
+{"id": "0221f27a7c37", "tr": "<b>{Klik kanan} sebuah <gemitem>{Skill Gem} untuk membuka panel Skill Gem."}
+{"id": "901b76b228d9", "tr": "<gemitem>{Uncut Skill Gem} dapat dipakai untuk meng-upgrade <gemitem>{Skill Gem} yang sudah terpasang atau membuat yang baru."}
+{"id": "12ca7372f1d4", "tr": "Syarat Attribute untuk <gemitem>{Support Gem} Anda terpisah dari <gemitem>{Skill Gem} dan <b>{Equipment} Anda."}
+{"id": "728911ecb14c", "tr": "Item dapat di-<b>{Disenchant} di beberapa Vendor di Kota, dan memberi Currency Shard sebagai gantinya."}
+{"id": "977c017a4c0b", "tr": "Anda bisa mengatur key binding lewat tab <b>{Input} di <b>{menu opsi}."}
+{"id": "70df12577a5f", "tr": "Gold berguna di toko dan juga untuk respec karakter Anda."}
+{"id": "d9e32f90a488", "tr": "<b>{Klik kanan} sebuah Uncut Skill Gem untuk membuatnya di panel Skill Gem."}
+{"id": "8992be4f14ae", "tr": "Gunakan skill point Anda di Passive Skill Tree untuk meningkatkan peluang bertahan hidup karakter Anda."}
+{"id": "8d5cd20f4e1a", "tr": "Anda bisa mengalokasikan reservasi Spirit lewat menu <b>{Skills} untuk mengaktifkan Aura dan memunculkan Minion."}
+{"id": "6649f9387f17", "tr": "Reservasi Spirit dapat dialokasikan per weapon set lewat panel <b>{Advanced Info} untuk skillgem yang terpasang."}
+{"id": "40221e60dcac", "tr": "Tetapkan kosmetik skill yang Anda beli dari menu <b>{Skills} dengan <b>{Ctrl + Klik Kiri Shift} pada skill yang bisa ditetapkan."}
+{"id": "9235accb5d9e", "tr": "Bicaralah dengan <b>{Ange} di <b>{Kingsmarch} atau hideout Anda untuk trade item."}
+{"id": "fe854417533c", "tr": "Tahan Spacebar setelah Dodge Roll untuk Sprint!"}
+{"id": "fe2216832b9b", "tr": "Hanya satu salinan <b>{Skill Gem} yang sama yang dapat dipasang pada satu waktu."}
+{"id": "a2e32281bd99", "tr": "Item <b>{Desecrated} dapat di-Reveal di <b>{Well of Souls} pada Act Dua."}
+{"id": "d24074278872", "tr": "<b>{Rogue Exile} yang dikalahkan di dekat <b>{Abyss} akan dihidupkan kembali dengan modifier yang kuat!"}
+{"id": "382bc47b9ab7", "tr": "Klik kanan angka weapon set untuk memakai senjata yang sama di kedua weapon set."}
+{"id": "db749e002634", "tr": "Elemental Resistance sangat penting untuk bertahan hidup. Jangan diabaikan!"}
+{"id": "49f9864a15bb", "tr": "Setiap wujud hewan memberi manfaat pasif, yang dirinci di keyword-nya."}
+{"id": "668d5c6a2cc1", "tr": "Karakter yang ingin memadukan Attack dan Spell akan sangat terbantu oleh Weapon Set Passive Skill Point."}
+{"id": "e61b27af7fcd", "tr": "Berubah wujud menjadi hewan memerlukan <b>{Talisman}, tapi bisa dilakukan oleh class karakter mana pun."}
+{"id": "66ce0a818f39", "tr": "Memotong <gemitem>{Skill Gem} level 3 atau lebih tinggi akan membuka kemampuan berubah wujud menjadi Wyvern menggunakan Talisman."}
+{"id": "0188398c37ee", "tr": "Pilih <b>{Rebind Menu} di radial menu untuk menetapkan skill dan aksi ke slot tombol."}
+{"id": "38e562a507e2", "tr": "Tekan <bigger>{<<xbox_button_b>>} untuk Dodge Roll."}
+{"id": "c6c56cbf039e", "tr": "Buka <b>{Skill Options} untuk menetapkan skill agar memakai weapon set tertentu di tab <b>{Skills} pada <bigger>{<<xbox_button_view>>} <b>{menu Karakter}. \r\n\r\n"}
+{"id": "8082f4f4cde0", "tr": "Tekan dan tahan <bigger>{<<xbox_button_x>>} pada skill di Menu <b>{Skill Binds} untuk menetapkan metode target alternatif di <b>{Skill Options}"}
+{"id": "884b7e09d618", "tr": "Untuk memakai <currencyitem>{scroll} atau <currencyitem>{orb}, tekan <bigger>{<<xbox_button_x>>} padanya lalu <bigger>{<<xbox_button_a>>} pada item target."}
+{"id": "7e81af76721d", "tr": "Tekan dan tahan <bigger>{<<xbox_button_a>>} pada tumpukan item untuk memisahkannya."}
+{"id": "170044a56fdf", "tr": "Jangan pernah memberikan kredensial akun Anda kepada siapa pun atau memberi tahu kata sandi Anda."}
+{"id": "004d51caf127", "tr": "Gunakan <bigger>{<<itemvisual:UncutSkillGem>>} <currencyitem>{Uncut Skill Gem} untuk membuat atau menaikkan level <gemitem>{Skill Gem}"}
+{"id": "f8f44f5f0a62", "tr": "Ingat untuk memakai <b>{Well} untuk mengisi ulang flask dan memulihkan Charm, Life dan Mana Anda."}
+{"id": "09816d66f1b5", "tr": "Bermain co-op dan party membuat musuh lebih tangguh, tapi memberi hadiah lebih besar."}
+{"id": "4f8c002313c4", "tr": "Tekan dan tahan <bigger>{<<xbox_button_view>>} lalu pilih <b>{Skill Binds} untuk menyesuaikan Aksi dan Skill Anda."}
+{"id": "0bac72d39bf3", "tr": "Menekan <bigger>{<<xbox_button_x>>} pada skillgem baru di inventaris akan memasang dan mengikat skill dalam satu aksi."}
+{"id": "da8caa2341a1", "tr": "Tekan dan tahan <bigger>{<<xbox_button_a>>} untuk menetapkan <b>{Split Set Points} untuk setiap weapon set saat menggunakan passive point."}
+{"id": "8098372d1d2a", "tr": "Monster yang memberikan <cold>{cold} damage dapat <b>{freeze} Anda."}
+{"id": "d0a1acf9eb58", "tr": "<lightning>{Lightning} damage dapat <b>{shock} Anda, sehingga damage yang diterima meningkat."}
+{"id": "62d3124e867c", "tr": "<fire>{Fire} damage dapat <b>{ignite} target, membuat mereka terbakar dan menerima damage tambahan."}
+{"id": "646ff4cbb991", "tr": "Gunakan <bigger>{<<xbox_rstick>>} untuk menargetkan item jatuhan dalam jangkauan."}
+{"id": "861d9c5be2ec", "tr": "Lacak quest Anda saat ini di tab <b>{Quests} dalam <bigger>{<<xbox_button_view>>} <b>{menu Karakter}."}
+{"id": "913d4f55440a", "tr": "Gunakan <bigger>{<<xbox_button_rstick>>} di inventaris untuk membandingkan item yang bisa dipakai, atau tekan <bigger>{<<xbox_button_a>>} untuk mengambil dan arahkan item ke slot perlengkapan."}
+{"id": "5bb8bf405a7b", "tr": "Tekan dan tahan <bigger>{<<xbox_button_a>>} pada transisi area atau ikon waypoint yang dipilih untuk  membuka pengelola instance area."}
+{"id": "13b063ba6c1f", "tr": "Hindari serangan dengan aksi <b>{Dodge Roll}, yang dapat menginterupsi sebagian besar aksi aktif."}
+{"id": "cc036f40de7b", "tr": "<b>{Culling Strike} akan langsung membunuh musuh <whiteitem>{Normal}, <magicitem>{Magic}, <rareitem>{Rare} dan <uniqueitem>{Unique} di bawah masing-masing 35%, 20%, 10% dan 5% Maximum Life."}
+{"id": "29a1a879638e", "tr": "Setelah Anda mengatur Item Filter. Tekan <bigger>{<<xbox_button_rstick>>} untuk menampilkan info item terfilter di tanah."}
+{"id": "42023fef77b0", "tr": "Tekan <bigger>{<<xbox_button_view>>} untuk membuka <b>{menu Karakter} dan gunakan <bigger>{<<xbox_button_lb>>} atau <bigger>{<<xbox_button_rb>>} untuk berpindah antar tab."}
+{"id": "a10e047b3cab", "tr": "Gunakan <bigger>{<<itemvisual:UncutSkillGem>>} <gemitem>{Uncut Skill Gem} untuk meng-upgrade <gemitem>{Skill Gem} yang sudah terpasang atau membuat yang baru."}
+{"id": "f0d5d0173ebb", "tr": "Tekan dan tahan <bigger>{<<xbox_button_view>>} untuk membuka radial menu agar langsung mengakses <b>{menu rebind} dan tab <b>{menu Karakter}."}
+{"id": "b02649f6e20a", "tr": "Tekan <bigger>{<<xbox_button_x>>} pada <b>{Uncut Gem} di inventaris untuk membuatnya lewat panel <b>{Skill Gem Crafting}."}
+{"id": "ed3861322442", "tr": "Tekan dan tahan <bigger>{<<xbox_button_view>>} untuk mengakses tab <b>{Passives} dan <b>{Skills} langsung lewat radial menu."}
+{"id": "b766f440073b", "tr": "Anda bisa mengalokasikan reservasi <b>{Spirit} lewat <b>{Bind Screen} untuk mengaktifkan Aura dan memunculkan Minion."}
+{"id": "4cb3862ebc35", "tr": "Reservasi <b>{Spirit} dapat dialokasikan per weapon set lewat panel reservasi Bind Screen."}
+{"id": "e676f2a2a64f", "tr": "Anda bisa mengatur mode target lewat <b>{menu rebind} antara <b>{Automatic}, <b>{Melee} dan <b>{Ranged}."}
+{"id": "de2a38558d37", "tr": "Mode target <b>{Automatic} berganti antara target <b>{Melee} dan <b>{Ranged} tergantung skill yang dipakai."}
+{"id": "61313f3eb111", "tr": "Atur mode target Anda ke <b>{Melee} atau <b>{Ranged} untuk memaksa semua weapon set dan skill menargetkan dengan cara ini."}
+{"id": "27cb4aa26304", "tr": "Preferensi <b>{Melee} atau <b>{Ranged} dapat diubah lewat menu <b>{Options} dan juga memengaruhi mode target <b>{Automatic}."}
+{"id": "5a04e5e392fe", "tr": "Tekan dan tahan <b>{Map Button} dan gunakan <bigger>{<<xbox_rstick>>} untuk menggeser peta penuh."}
+{"id": "55fdc276488e", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyIdentification>>} <currencyitem>{Scroll of Wisdom} untuk mengidentifikasi item <magicitem>{Magic}, <rareitem>{Rare} dan <uniqueitem>{Unique}."}
+{"id": "e8497299abbd", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyWeaponQuality>>} <currencyitem>{Blacksmith's Whetstone} untuk meningkatkan base physical damage senjata bela diri."}
+{"id": "6ec59b40c531", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyArmourQuality>>} <currencyitem>{Armourer's Scrap} untuk meningkatkan kualitas defensif dasar armour."}
+{"id": "6dfe6b3bc53f", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyUpgradeToMagic>>} <currencyitem>{Orb of Transmutation} untuk meng-upgrade item <whiteitem>{Normal} menjadi item <magicitem>{Magic} dengan 1 modifier."}
+{"id": "965c1396462b", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyAddModToMagic>>} <currencyitem>{Orb of Augmentation} untuk menambah modifier acak baru pada item <magicitem>{Magic}."}
+{"id": "6e07a3168349", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyUpgradeToRare>>} <currencyitem>{Orb of Alchemy} untuk meng-upgrade item <whiteitem>{Normal} menjadi item <rareitem>{Rare} dengan 4 modifier."}
+{"id": "3990f63dd5b3", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyAddModToRare>>} <currencyitem>{Exalted Orb} untuk menambah modifier acak baru pada item <rareitem>{Rare}."}
+{"id": "45bc4d6b9ecb", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyUpgradeMagicToRare>>} <currencyitem>{Regal Orb} untuk meng-upgrade item <magicitem>{Magic} menjadi item <rareitem>{Rare} dengan 1 modifier tambahan."}
+{"id": "6beffee7c9f0", "tr": "Gunakan <bigger>{<<itemvisual:CurrencyRerollRare>>} <currencyitem>{Chaos Orb} pada item <rareitem>{Rare} untuk mengganti satu modifier yang ada dengan modifier acak baru."}
+{"id": "f7f73350ed6a", "tr": "Tetapkan kosmetik skill yang Anda beli dari tab <b>{Skills} pada <bigger>{<<xbox_button_view>>} <b>{menu Karakter}."}
+{"id": "7abdcae2e3dd", "tr": "Tetapkan <b>{Stash Affinities} ke sebuah tab lewat <b>{Edit Tab Settings} agar item sesuai kategori otomatis masuk cepat ke tab yang dipilih."}
+{"id": "e53ff5059a9d", "tr": "<b>{Create Folders} di stash Anda lewat <b>{Edit Tab Settings} untuk membantu mengaturnya, atau arahkan kursor ke tab dan tekan <bigger>{<<xbox_button_y>>} untuk mengurutkannya dengan cepat."}
+{"id": "e1f34314b06b", "tr": "Skill dapat diikat ke beberapa slot di Menu <b>{Skill Binds} untuk memungkinkan beberapa pengaturan target"}
+{"id": "df7b2d1ec461", "tr": "Pilih senjata yang sedang dipakai dan tahan <bigger>{<<xbox_button_y>>} untuk memakai senjata yang sama di kedua weapon set."}
+{"id": "45dab10bfeb1", "tr": "Target <bigger>{<<xbox_button_rstick>>} <b>{Softlocked} akan mempertahankan kunci targetnya selama serangan berkelanjutan dipertahankan."}
+{"id": "8d4ecca26d5b", "tr": "Tekan dan tahan <bigger>{<<xbox_button_a>>} pada transisi area untuk membuka Instance Manager tujuan."}
+{"id": "0ec5ec7ac512", "tr": "Tekan dan tahan <bigger>{<<xbox_button_a>>} pada node Waypoint di Teleport Menu untuk membuka Instance Baru."}
+{"id": "ef592027ba6c", "tr": "Anda bisa melewati <b>{Stash Affinities} dengan menggunakan <bigger>{<<xbox_button_rt>>+<<xbox_button_y>>} saat menyimpan item dari inventaris ke stash."}
+{"id": "821bdf939464", "tr": "Tekan dan tahan <bigger>{<<xbox_button_a>>} saat berinteraksi dengan Stash untuk membuka Stash Tab Settings."}
+{"id": "21b1ff1722da", "tr": "Tetapkan <b>{Stash Affinities} ke sebuah Stash Tab agar jenis item tertentu dari affinity yang dipilih masuk ke sana."}
+{"id": "8e7393eb7b01", "tr": "<b>{Stash Affinities} hanya dapat diikat ke satu Stash Tab, menetapkannya lagi akan menghapusnya dari Tab sebelumnya."}
+{"id": "4c4267b85925", "tr": "Teman Kini Online"}
+{"id": "b1f04de41c2f", "tr": "Teman Kini Offline"}
+{"id": "ed1d61ab8cd5", "tr": "Area Teman Berubah"}
+{"id": "941fc0db9409", "tr": "Level Teman Berubah"}
+{"id": "4ec54463015c", "tr": "Status Teman Berubah"}
+{"id": "762dd2d0a4da", "tr": "Bergabung ke Party"}
+{"id": "d3d27600b296", "tr": "Keluar dari Party"}
+{"id": "49be36329fd0", "tr": "Anggota Party Diundang"}
+{"id": "88f5dce07ac1", "tr": "Anggota Party Bergabung"}
+{"id": "07fe5bba227b", "tr": "Anggota Party Keluar"}
+{"id": "dfcb2388f8a9", "tr": "Anggota Party Dipromosikan"}
+{"id": "44e066a4e6c8", "tr": "Anggota Party Kini Online"}
+{"id": "d3991f9e3e8e", "tr": "Anggota Party Kini Offline"}
+{"id": "3cde54b1834b", "tr": "Undangan Guild"}
+{"id": "8885c8608d9b", "tr": "Bergabung ke Guild"}
+{"id": "515bbdc97130", "tr": "Keluar dari Guild"}
+{"id": "9ab76024ea72", "tr": "Peringkat Guild Berubah"}
+{"id": "c4d57c06fb0d", "tr": "Anggota Guild Diundang"}
+{"id": "6ca6aebddc17", "tr": "Anggota Guild Bergabung"}
+{"id": "1dd8fd0fd70e", "tr": "Anggota Guild Keluar"}
+{"id": "bd00a4adf37f", "tr": "Peringkat Anggota Guild Berubah"}
+{"id": "fb014d7ab9d5", "tr": "Hadiah Diterima"}
+{"id": "d99f022a024e", "tr": "Permintaan Trade"}
+{"id": "9c335f141831", "tr": "Achievement Selesai"}
+{"id": "d7d89a64c729", "tr": "Item Achievement Selesai"}
+{"id": "f783eba5a0a7", "tr": "Item Achievement yang Dilacak Gagal"}
+{"id": "1639265b2839", "tr": "Event League"}
+{"id": "f6712eef1748", "tr": "Notifikasi Market"}
+{"id": "cd670e31acb2", "tr": "Resep Bestiary"}
+{"id": "81f3b3c1f9d9", "tr": "Notifikasi Hadiah"}
+{"id": "e05b1df17181", "tr": "Notifikasi Dalam Game Harvest"}
+{"id": "ed7f223fd17a", "tr": "Pesan Server"}
+{"id": "534421625645", "tr": "Naik Level"}
+{"id": "c5c4aa8d47fd", "tr": "Terima Permintaan Teman Saat Offline"}
+{"id": "dcd21636d485", "tr": "Terima Undangan Party Saat Offline"}
+{"id": "8255dcaeb68e", "tr": "Terima Undangan Guild Saat Offline"}
+{"id": "4e9d01188c70", "tr": "Terima Permintaan Trade Saat Offline"}
+{"id": "1688c88f0f93", "tr": "Terima Pembaruan Event Saat Offline"}
+{"id": "93863fa0c500", "tr": "Nexus of Corruption\nDisucikan"}
+{"id": "45852d67f4e8", "tr": "Ruangan Selesai"}
+{"id": "878059754623", "tr": "Trial Selesai"}
+{"id": "2eeb2ee405a6", "tr": "Map Boss Tersedia"}
+{"id": "f53594875b81", "tr": "Abyssal Overrun"}
+{"id": "4d6a0b7c7488", "tr": "Grand Mirror Terungkap"}
+{"id": "bc237c5fa1e6", "tr": "2 Ascendancy Point Didapat"}
+{"id": "60543a7bf2f4", "tr": "Expedition Selesai"}
+{"id": "e2e59d6dc591", "tr": "Logbook Selesai"}
+{"id": "0634621dcad6", "tr": "Doryani's Science Point Didapat"}
+{"id": "6aa65c9cdf0c", "tr": "Hilda's Hunting Point Didapat"}
+{"id": "6788d228c1a0", "tr": "Jado's Spycraft Point Didapat"}
+{"id": "719634f6de18", "tr": "Breach Hive"}
+{"id": "b9913c5699df", "tr": "Simulacrum Terbuka"}
+{"id": "2d519866da2f", "tr": "Map Tersembunyi Terungkap"}
+{"id": "bad3900d16a8", "tr": "Citadel Map Terungkap"}
+{"id": "e28bd79cffde", "tr": "Ancient Modifier Ditemukan"}
+{"id": "f4ab975f8a79", "tr": "The Ezomyte Megaliths Terungkap"}
+{"id": "25e70fc0e0f7", "tr": "Atlas Berkembang"}
+{"id": "6799e162cc47", "tr": "Precursor Fortress Selesai"}
+{"id": "193f38ab932d", "tr": "Pertempuran Selesai"}
+{"id": "9de556864e41", "tr": "Pasukan Dikalahkan"}
+{"id": "7ce499b0a0b1", "tr": "Komandan Dikalahkan"}
+{"id": "d7c2495fec0c", "tr": "Misi Selesai"}
+{"id": "13d825ecc9de", "tr": "Castle Direbut"}
+{"id": "f9fd060e028e", "tr": "Citadel Map Ditingkatkan"}
+{"id": "b1fc35f95549", "tr": "Warlord Dipanggil"}
+{"id": "5e7f625ed832", "tr": "Map di Sekitar Ditingkatkan"}
+{"id": "2de43d83e34c", "tr": "Warlord Dikalahkan"}
+{"id": "82274288adf8", "tr": "Sebuah map di dekat sini telah dikuasai"}
+{"id": "281c9f17af32", "tr": "Sebuah map yang bersebelahan telah dikuasai"}
+{"id": "ba3b81c8359d", "tr": "Kutukan Raven Trickster menyebar"}
+{"id": "a9dca900915b", "tr": "Buka passive skill tree untuk menggunakannya"}
+{"id": "0c973369c099", "tr": "Dibangun di map terdekat"}
+{"id": "ba9f7647e71a", "tr": "Kegilaannya mengalir melalui Anda - Cari Raven Trickster"}
+{"id": "0bc46dcf13c9", "tr": "Lihat di Peta Dunia"}
+{"id": "61aeeb9fc4e5", "tr": "Semua Atlas Skill Point Diberikan"}
+{"id": "ba6ce9132990", "tr": "Pasukan Musuh Dikalahkan. Ambil jarahan Anda"}
+{"id": "890fb324c1a9", "tr": "Pasukan Musuh Dikalahkan. Tembus pertahanan mereka"}
+{"id": "f44f9123a751", "tr": "Komandan Musuh Dikalahkan. Ambil jarahan Anda"}
+{"id": "6d4475484bcd", "tr": "Anda telah menyelesaikan misi"}
+{"id": "7cdf5241ac34", "tr": "Castle ini milik Anda. Ambil jarahan Anda"}
+{"id": "337d99d59855", "tr": "Citadel Boss mendekati Pinnacle of Power"}
+{"id": "846e3b6d58da", "tr": "Kalahkan Warlord di Castle mereka"}
+{"id": "9bb243203ea2", "tr": "Citadel Boss mengumpulkan Fragments of Precursor Power"}
+{"id": "e40691bcfb60", "tr": "Modifier Fragments of Precursor Power diterapkan"}
+{"id": "bdaf0a956685", "tr": "Hunting Grounds di sekitar terbuka"}
+{"id": "0bb18642b70b", "tr": "Penggunaan"}
+{"id": "808cc6b761a2", "tr": "Projectile"}
+{"id": "6f674a452b4a", "tr": "Area dan Durasi"}
+{"id": "9c906a724f0c", "tr": "Critical Hit"}
+{"id": "12a3a4f498b2", "tr": "Accuracy"}
+{"id": "04694d9ecd66", "tr": "Efek On Hit"}
+{"id": "e08e8a65fa8c", "tr": "Efek On Kill"}
+{"id": "8887934ad61c", "tr": "Modifier Minion"}
+{"id": "67c268a15ea9", "tr": "Totem"}
+{"id": "d711a74808fb", "tr": "Trap"}
+{"id": "77e22229c395", "tr": "Buff/Debuff [BuffMagnitude|Magnitudes]"}
+{"id": "0a893ece8e46", "tr": "Lain-lain"}
+{"id": "efd08f87d04b", "tr": "Stat Khusus Skill"}
+{"id": "cadfb5be2a34", "tr": "Memancing"}
+{"id": "ce31992fe336", "tr": "Energy Shield"}
+{"id": "fe1e1fc9352b", "tr": "Spirit"}
+{"id": "bce8cf990550", "tr": "Evasion"}
+{"id": "c3b592c0810a", "tr": "Suppression"}
+{"id": "faf2450908d8", "tr": "Deflection"}
+{"id": "82dd2cdf36f9", "tr": "Block"}
+{"id": "ba5422e1fca0", "tr": "Runic Ward"}
+{"id": "7ae2a0cd241e", "tr": "Thorns"}
+{"id": "78682f380743", "tr": "Stun Protection"}
+{"id": "d87a07b4df5f", "tr": "Ailment Protection"}
+{"id": "cb65b4c8db7d", "tr": "Damage Redirection"}
+{"id": "cfc370a20b05", "tr": "Charge"}
+{"id": "bfb2ad56243c", "tr": "Infusion"}
+{"id": "378c951a1b0e", "tr": "Perbandingan Skill"}
+{"id": "a7bdcbfcecec", "tr": "/played menampilkan berapa lama Anda telah memainkan karakter ini"}
+{"id": "5b2c9874617b", "tr": "/age menampilkan berapa lama yang lalu karakter ini dibuat"}
+{"id": "5d68e7b8aa6e", "tr": "/remaining menampilkan jumlah monster yang tersisa di area"}
+{"id": "f2d9970b1c30", "tr": "/deaths menampilkan berapa kali Anda mati"}
+{"id": "5c64d3f06cc1", "tr": "/ladder menampilkan sepuluh karakter teratas di ladder saat ini"}
+{"id": "ce84eaf7f195", "tr": "/destroy menghancurkan item di kursor Anda (hati-hati!)"}
+{"id": "7fecb358d2e5", "tr": "/whois menampilkan informasi tentang sebuah karakter berdasarkan nama"}
+{"id": "7a717573e4eb", "tr": "/itemlevel menampilkan level item di kursor Anda"}
+{"id": "07b783588f80", "tr": "/bug melaporkan bug dan memberi Anda nomor referensi laporan"}
+{"id": "01187e61b049", "tr": "/ignore mengabaikan sebuah akun berdasarkan nama karakter"}
+{"id": "04e05ff14d03", "tr": "/unignore berhenti mengabaikan sebuah akun berdasarkan nama karakter"}
+{"id": "73c5ddef48b6", "tr": "/clear_ignore_list menghapus semua akun dari daftar abaikan Anda"}
+{"id": "277538abb8f1", "tr": "/invite mengundang seseorang ke party Anda berdasarkan nama"}
+{"id": "75bd91e7ed43", "tr": "/friend menambahkan teman ke daftar Anda berdasarkan nama"}
+{"id": "707c238e2cc9", "tr": "/autoreply [message] Membalas bisikan secara otomatis dengan pesan kustom."}
+{"id": "588c6b641033", "tr": "/afk [message] Membalas bisikan secara otomatis bahwa Anda sedang AFK. Melakukan aksi apa pun, termasuk chat, akan membatalkan mode AFK."}
+{"id": "681b5474a7d0", "tr": "/dnd [message] Membalas bisikan secara otomatis bahwa Anda sedang DND dan mengabaikan semua pesan masuk."}
+{"id": "672fd4165de7", "tr": "/global [X] berpindah ke channel chat global X."}
+{"id": "97fc7fbf82d2", "tr": "/trade [X] berpindah ke channel chat trade X."}
+{"id": "9bb118f4db79", "tr": "/recheck_achievements Memaksa pemeriksaan ulang achievement tertentu"}
+{"id": "803b2813e0f6", "tr": "/hideout memindahkan Anda ke Hideout pribadi Anda."}
+{"id": "1505c3063cf3", "tr": "/guild memindahkan Anda ke Hideout Guild Anda."}
+{"id": "bf5a8be0da9d", "tr": "/reset_xp Mereset perhitungan experience per jam Anda."}
+{"id": "efd951fe0987", "tr": "/save_hideout Menyimpan tata letak Hideout saat ini ke sebuah file yang nanti bisa dimuat atau dibagikan."}
+{"id": "b4928df2aec1", "tr": "/itemfilter memungkinkan Anda menentukan filter berdasarkan nama untuk langsung beralih memakainya"}
+{"id": "b29b40c9b5a3", "tr": "/kills menampilkan berapa kill pemberi experience yang telah Anda kumpulkan"}
+{"id": "3ec832f05368", "tr": "/feedback mengirim masukan ke tim developer"}
+{"id": "767c57a8db73", "tr": "/leave Keluar dari party saat ini"}
+{"id": "b2eced8c506a", "tr": "/emote [X] Membuat karakter Anda memainkan animasi emote X. Mengosongkan X akan menampilkan daftar emote yang tersedia untuk Anda."}
+{"id": "e6b42c1d1e77", "tr": "Pakai Life Flask"}
+{"id": "1dd1cc7e7ae8", "tr": "Pakai Mana Flask"}
+{"id": "e2ad368fa313", "tr": "Dodge Roll/Sprint"}
+{"id": "505c682317f2", "tr": "Tampilkan/Sembunyikan peta"}
+{"id": "aecc8f9ba0ab", "tr": "Town Portal"}
+{"id": "053161d270d1", "tr": "Pakai Flask 1"}
+{"id": "86d40d3e22d1", "tr": "Pakai Flask 2"}
+{"id": "0a12fde35feb", "tr": "Pakai Flask 3"}
+{"id": "d92b922fa48e", "tr": "Pakai Flask 4"}
+{"id": "0dd67c9693c6", "tr": "Tunggangi Minion"}
+{"id": "97b1f442198e", "tr": "Aktifkan Skill Set Sekunder"}
+{"id": "39f4bff6bea1", "tr": "Aktifkan Focus Fire"}
+{"id": "90347f212b11", "tr": "Kontekstual 1"}
+{"id": "283194339a90", "tr": "Kontekstual 2"}
+{"id": "b272657de21a", "tr": "Kontekstual 3"}
+{"id": "31eaf73059e5", "tr": "Isi Ulang Crossbow"}
+{"id": "c0162592226d", "tr": "Ganti Zoom Kamera"}
+{"id": "d641f5f02c33", "tr": "Ganti Quest"}
+{"id": "eca7da66e02e", "tr": "Dodge Roll"}
+{"id": "78d461f838ea", "tr": "Memakai Skill yang diikat ke slot ini."}
+{"id": "2d3f272b92ec", "tr": "Minum dari life flask yang sedang dipakai."}
+{"id": "d3fa666e8c9f", "tr": "Minum dari mana flask yang sedang dipakai."}
+{"id": "da6e976cb1a1", "tr": "Lakukan Dodge Roll cepat.\r\nBisa dipakai untuk langsung keluar dari animation lock.\r\n<yellow>{Tekan-tahan untuk mulai sprint setelah roll.}"}
+{"id": "751b30454b1c", "tr": "Beralih antara Corner Map dan Map Overlay.\r\n\r\nTekan dan tahan <b>{Map Button} dan gunakan <<xbox_rstick>> untuk menggeser peta penuh."}
+{"id": "d441727c273c", "tr": "Buat Portal ke Kota."}
+{"id": "d14da930b7a9", "tr": "Pakai Flask yang terpasang di slot 1."}
+{"id": "e3c35e87f5b3", "tr": "Pakai Flask yang terpasang di slot 2."}
+{"id": "6495b4f7256d", "tr": "Pakai Flask yang terpasang di slot 3."}
+{"id": "78e769e9fd18", "tr": "Pakai Flask yang terpasang di slot 4."}
+{"id": "ba3bd117e7ab", "tr": "Gunakan untuk mulai menunggangi Minion yang bisa ditunggangi di dekat Anda."}
+{"id": "53e8f4cb6aaf", "tr": "Memungkinkan interaksi kontekstual dengan lingkungan.\r\n<yellow>{- Dapat diikat pada Bind Slot yang sama dengan Skill lain\r\n- Hanya dapat dikaitkan dengan satu Bind Slot pada satu waktu}"}
+{"id": "c020b51dd9d0", "tr": "Berganti antar Weapon Set yang memiliki Senjata terpasang."}
+{"id": "011e6ed73689", "tr": "Tekan-tahan untuk memakai Skill di Skill Set Sekunder Anda.\r\n<yellow>{- Aksi ini akan memakai Bind Slot di kedua Skill Set}"}
+{"id": "e51767b38104", "tr": "Menggerakkan minion Anda, atau memberi isyarat kepada minion\r\nmusuh mana yang harus mereka targetkan."}
+{"id": "863b240526a4", "tr": "Gunakan untuk berinteraksi dengan Chat Anda."}
+{"id": "2e4114797378", "tr": "Beralih antara mode Dynamic dan Focus Fire.\r\n\r\nDynamic (default)\r\n- Pemilihan target berdasarkan mode target Anda saat ini\r\n\r\nFocus Fire\r\n- Musuh target harus diubah secara manual menggunakan {0}"}
+{"id": "472284d153a3", "tr": "Pengikatan tombol diperlukan untuk berinteraksi dengan sebagian konten dalam game."}
+{"id": "ed05158bf35a", "tr": "Pengikatan tombol kedua diperlukan untuk berinteraksi dengan sebagian konten dalam game."}
+{"id": "38d50ba96d33", "tr": "Pengikatan tombol ketiga diperlukan untuk berinteraksi dengan sebagian konten dalam game."}
+{"id": "f5333f7d29a6", "tr": "Aktif (default)\r\n- Semua label akan terlihat\r\n\r\nNonaktif\r\n- Label objek yang di-highlight akan ditampilkan\r\n- Semua label lain akan disembunyikan\r\n- Item tidak dapat dipilih"}
+{"id": "1c0efed5eee2", "tr": "Berganti antar tipe amunisi crossbow sesuai urutan menu skill."}
+{"id": "dc73757d3b3a", "tr": "Mengisi ulang tipe amunisi crossbow yang aktif."}
+{"id": "0e78b8308489", "tr": "Mengubah level zoom kamera masuk/keluar."}
+{"id": "586681bcb5b4", "tr": "Ganti quest yang ditampilkan di HUD."}
+{"id": "1525ec0f57e8", "tr": "Lakukan Dodge Roll cepat tanpa sprint."}
+{"id": "6de04cf2f1d1", "tr": "<tutorialgesture>{Bersiaplah untuk bertempur!}\r\nJarah Weapon Rack"}
+{"id": "659c3d205a52", "tr": "<tutorialgesture>{[Tap]} untuk mengambil item atau\r\ngunakan tombol Interaksi"}
+{"id": "50d3fec98028", "tr": "<tutorialgesture>{[Tap]} untuk mengambil <gem>{Skill Gem}"}
+{"id": "688712880e79", "tr": "<gem>{Skill gem} <tutorialgesture>{harus dipasang \r\nuntuk memanfaatkan kekuatannya}\r\n<tutorialgesture>{[Tap]} untuk membuka Menu Karakter Anda"}
+{"id": "028800195b65", "tr": "Buka Tab Skills"}
+{"id": "e56fe71faeff", "tr": "<tutorialgesture>{Skill baru didapat!}\r\nTutup Menu Karakter"}
+{"id": "0c3dbc7c58f3", "tr": "Ambil <gem>{Support Gem}"}
+{"id": "6f7e0c9c5b40", "tr": "<gem>{Support gem} <tutorialgesture>{digunakan untuk memperkuat \r\n} <gem>{Skill gem} Anda\r\nBuka Menu Karakter Anda"}
+{"id": "e686bf811862", "tr": "Letakkan <gem>{Support Gem} ke\r\nsocket support dengan warna yang sama"}
+{"id": "156355c396bf", "tr": "<tutorialgesture>{Skill Anda telah diperkuat!}\r\nTutup Menu Karakter"}
+{"id": "140bda63ef20", "tr": "<tutorialgesture>{Anda menerima damage!}\r\n<tutorialgesture>{[Tap]} Life Flask atau\r\nLife Orb Anda untuk memulihkan"}
+{"id": "2696d9b455bf", "tr": "<tutorialgesture>{Pertarungan dimulai!}\r\n<tutorialgesture>{[Tap]} untuk menyerang"}
+{"id": "fb816b06bc86", "tr": "<tutorialgesture>{Selamat datang di Atlas of Worlds!}\r\nUntuk memulai, kami akan memperkenalkan \r\nbeberapa kontrol"}
+{"id": "a191e471474e", "tr": "<tutorialgesture>{[Pinch]} untuk memperbesar Atlas"}
+{"id": "3dd8bad3cde3", "tr": "<tutorialgesture>{[Tap]} untuk memilih map"}
+{"id": "e38f55f758f4", "tr": "<tutorialgesture>{Map Device hanya membuat enam Portal ke sebuah Area}\r\nArtinya hanya ada enam Pintu Masuk sebelum Area ditutup permanen. Berhati-hatilah!"}
+{"id": "d412831017e2", "tr": "<tutorialgesture>{Perkenalan Character Passive Skill Tree!}\r\nSkill point digunakan untuk memperkuat karakter Anda"}
+{"id": "1d8c193d39ca", "tr": "<tutorialgesture>{[Tap]} Passive Skill untuk melihat Stat-nya"}
+{"id": "e0ea80d1d3d6", "tr": "<tutorialgesture>{[Tap]} tombol Assign Mode\r\nuntuk mulai Mengalokasikan"}
+{"id": "d489c015c32c", "tr": "<tutorialgesture>{[Tap]} untuk memilih Passive Skill\r\nyang akan dialokasikan"}
+{"id": "3a65467e07c2", "tr": "<tutorialgesture>{Karakter Anda bertambah kuat!}\r\nSkill point didapat dari naik level, \r\ndan menyelesaikan quest tertentu."}
+{"id": "0cb9de82a33a", "tr": "<tutorialgesture>{Portal Scroll digunakan untuk membuat Checkpoint}\r\n<tutorialgesture>{[Tap]} tombol Portal untuk membuat portal \r\nkembali ke kota.\r\n<tutorialgesture>{Pengingat:} Anda hanya punya enam Portal sebelum Map Device harus Diaktifkan Ulang!"}
+{"id": "94ae36c3f642", "tr": "<tutorialgesture>{Virtue Gem Crafting}\r\nGem Artisan dapat mengolah Uncut Gem untuk melepaskan Skill di dalamnya"}
+{"id": "ee1db07b4442", "tr": "<tutorialgesture>{[Tap]} tombol Engrave \r\nuntuk membuat <gem>{Skill Gem} baru"}
+{"id": "7c82cff65e9b", "tr": "<tutorialgesture>{Skill ini membutuhkan Uncut Skill Gem\r\ndengan Item Level lebih tinggi}\r\nPilih skill baru untuk Engrave"}
+{"id": "de25c483ffff", "tr": "<tutorialgesture>{Tutorial Selesai!}\r\nSaat siap memasang <gem>{Skill Gem} hasil crafting \r\nbuka menu Skills dan seret ke slot"}
+{"id": "b6563f9d335f", "tr": "<tutorialgesture>{Karakter Anda punya dua Weapon Set}\r\nWeapon Set berganti otomatis sesuai syarat Skill saat dipakai, tapi mengganti senjata butuh waktu!"}
+{"id": "e3c440cc6e70", "tr": "<tutorialgesture>{Anda menemukan Item yang belum diidentifikasi}\r\nItem harus diidentifikasi sebelum\r\ndapat dipakai"}
+{"id": "14b718392d33", "tr": "<tutorialgesture>{Item telah diidentifikasi}\r\nDi setiap Kota, ada Vendor yang akan mengidentifikasi semua Item Anda secara gratis!"}
+{"id": "3a5d4d9a80a6", "tr": "<tutorialgesture>{[Tap]} untuk memakai Well\r\nWell memulihkan Life, Mana, dan Flask Charge"}
+{"id": "7d26b1a8aac4", "tr": "<tutorialgesture>{[Drag and Drop]} <gem>{Skill Gem}\r\nke socket skill gem"}
+{"id": "583781ae0500", "tr": "<tutorialgesture>{[Tap]} atau <tutorialgesture>{[Tap-Hold]} untuk\r\nmenampilkan informasi item"}
+{"id": "a3e2b2b2ec6d", "tr": "<tutorialgesture>{[Drag and Drop]} <gem>{Skill gem}\r\nuntuk mengambil item"}
+{"id": "20c3f9ec02e0", "tr": "<tutorialgesture>{[Drag]} untuk melihat sekeliling"}
+{"id": "9afb0a080003", "tr": "<tutorialgesture>{[Tap-Hold]} tombol Konfirmasi untuk menerapkan perubahan\r\n<tutorialgesture>{[Tap]} Passive Skill lagi untuk membatalkan pilihan\r\ndan memilih opsi lain"}
+{"id": "b77a4f51f9e8", "tr": "<tutorialgesture>{Minimap dapat dipakai untuk membantu bernavigasi di Area}\r\nPerbesar peta dengan <tutorialgesture>{[Tapping]} Minimap"}
+{"id": "2f6f94dca570", "tr": "<tutorialgesture>{[Drag]} Joystick untuk menggerakkan Peta\r\nTutup Map Overlay dengan <tutorialgesture>{[Tapping]} Joystick"}
+{"id": "2281f40c251c", "tr": "<tutorialgesture>{[Drag]} Uncut Skill Gem\r\nke slot crafting"}
+{"id": "59e214f7b143", "tr": "<tutorialgesture>{[Swipe]} Archetype\r\nuntuk melihat Skill yang tersedia\r\n<tutorialgesture>{[Tap]} ikon Skill untuk melihat\r\ndetail Virtue"}
+{"id": "ed7dccc0391c", "tr": "<tutorialgesture>{[Drag]} <gem>{Skill Gem} kembali ke Inventaris Anda"}
+{"id": "9a15d0c1daa3", "tr": "<tutorialgesture>{[Drag]} dan gunakan Scroll of Wisdom\r\npada Item yang belum diidentifikasi"}
+{"id": "cd479fb1dba8", "tr": "Silakan kirim nomor laporan bug dan deskripsi singkat bug yang Anda alami di bagian \"Console Bug Reports\" pada forum Path of Exile di pathofexile.com."}
+{"id": "3253e08c4676", "tr": "Menu Opsi"}
+{"id": "ee9946c82d4a", "tr": "Karakter"}
+{"id": "2e6fbbc8a9fb", "tr": "Menu Sosial"}
+{"id": "eca701b5e1d8", "tr": "Quest"}
+{"id": "7b88af5df56a", "tr": "Passive"}
+{"id": "0fc452006570", "tr": "<rgb(113,178,95)>{Microtransactions}"}
+{"id": "e8b353025428", "tr": "Anda tidak dapat menaikkan level gem {0} ini karena tidak memenuhi syaratnya."}
+{"id": "e59a742235e1", "tr": "Alokasikan"}
+{"id": "8ac0a187f919", "tr": "Batalkan Alokasi"}
+{"id": "5dfe08d5f0fd", "tr": "Str"}
+{"id": "af343b6f6e3a", "tr": "Dex"}
+{"id": "5c89edcac281", "tr": "Int"}
+{"id": "a4e378fcd50a", "tr": "Blockage"}
+{"id": "bcfcf54e5d7b", "tr": "Menampilkan waktu lokal saat ini di bawah Minimap Anda."}
+{"id": "1a640ecc35dc", "tr": "<<xbox_button_a>> untuk menyimpan perubahan Anda"}
+{"id": "ab8857d94da7", "tr": "Tekan <<xbox_button_a>> untuk mengembalikan semua pengaturan ke default"}
+{"id": "457b426e8530", "tr": "<<xbox_button_a>> untuk pratinjau sebelum membeli"}
+{"id": "2b0da99c584b", "tr": "<<xbox_button_a>> untuk membuka halaman web yang memungkinkan Anda memberi poin ke guild Anda."}
+{"id": "fb012664bbe5", "tr": "Saldo yang ditampilkan di layar ini adalah saldo guild Anda. Pilih \"Give Points\" untuk menyumbangkan poin ke guild. Pemimpin guild lalu memakai poin ini untuk melakukan pembelian bagi guild."}
+{"id": "bf2a3680cabd", "tr": "Halaman Utama"}
+{"id": "eadbfb634b8f", "tr": "Undangan Guild"}
+{"id": "641e1951da38", "tr": "<<xbox_button_a>> untuk mengirim undangan guild"}
+{"id": "f399c302ae5a", "tr": "Tambah Teman Baru"}
+{"id": "c1e71be6f780", "tr": "<<xbox_button_a>> untuk mengirim undangan pertemanan"}
+{"id": "022959663670", "tr": "Undangan Party"}
+{"id": "795e18532b7c", "tr": "<<xbox_button_a>> untuk mengirim undangan party"}
+{"id": "a8f12bfad8fa", "tr": "Masukkan nama untuk Guild Anda"}
+{"id": "ee210e5be572", "tr": "<<xbox_button_a>> untuk meninggalkan guild"}
+{"id": "0d3080c3992d", "tr": "<<xbox_button_b>> untuk membatalkan undangan guild ke {0}"}
+{"id": "374350d560ba", "tr": "<<xbox_button_a>> untuk mengganti nama party menjadi \"{0}\""}
+{"id": "00da3cd20588", "tr": "Jadikan Party Privat"}
+{"id": "9e41ffacd512", "tr": "<<xbox_button_a>> untuk menjadikan party privat"}
+{"id": "774c0619694f", "tr": "<<xbox_button_a>> untuk membuat party publik bernama \"{0}\""}
+{"id": "557d898903e3", "tr": "Jadikan Party Publik"}
+{"id": "178bec341c39", "tr": "<<xbox_button_a>> untuk menjadikan party publik dengan nama \"{0}\""}
+{"id": "4e7c7d241e62", "tr": "Item Allocation Mode"}
+{"id": "452bc22fd64e", "tr": "{0} untuk pergi ke {1}"}
+{"id": "e157c890eb6c", "tr": "Masuki Instance"}
+{"id": "a8296e726af3", "tr": "Instance Baru"}
+{"id": "dfa7fa52bae1", "tr": "Tidak Ada Pemain"}
+{"id": "e09271eeb7ec", "tr": "Dibuat:"}
+{"id": "6699b71a1702", "tr": "Periksa setiap Item untuk mengaktifkan terima"}
+{"id": "e80036af4171", "tr": "Ikat [Flask|Flasks] ke tombol untuk diminum saat bertarung guna memulihkan Life atau Mana. Isi ulang di [Wells|Wells] atau dengan membunuh monster."}
+{"id": "9bacc715d416", "tr": "Sebuah Soul yang tertangkap. Berikan kepada Sin atau Gunakan untuk membuka Pantheon Power sekunder."}
+{"id": "2dab2db538c6", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat satu Passive Skill Point."}
+{"id": "08c680ccdf0e", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Passive Respec Point."}
+{"id": "b892d374f0cd", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat satu Passive Skill Point dan dua Passive Respec Point."}
+{"id": "e2b6b58033df", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Passive Skill Point."}
+{"id": "3c6e5efe36a5", "tr": "Sebuah Book of Regression. Gunakan untuk menurunkan level karakter Anda sebanyak satu."}
+{"id": "fbde003047d3", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat satu Atlas Passive Skill Point dan dua Atlas Passive Respec Point."}
+{"id": "7b73df3126c7", "tr": "Gunakan item ini pada Map Device di Hideout Anda untuk memasang Maven's Beacon."}
+{"id": "5b4688c4df2b", "tr": "Perangkat yang memungkinkan Anda mengendalikan Sentinel. Tekan <<xbox_button_a>> untuk Memasang."}
+{"id": "b6071d491477", "tr": "Gunakan untuk menerima berkah Candlemass."}
+{"id": "35925b9c6b28", "tr": "Bawa item ini ke Trial of the Sekhemas. Gunakan untuk mendengarkan Balbala."}
+{"id": "ca7d97612fad", "tr": "Gunakan untuk menghancurkannya, membatalkan kutukan sang Crone."}
+{"id": "291f36aa4d73", "tr": "Gunakan untuk meminum Vagrant's Brew dan memulihkan sedikit Life"}
+{"id": "f63ec783e48c", "tr": "Sebuah Book of Specialisation. Gunakan untuk mendapat dua [WeaponSetPassiveSkillPoints|Weapon Set Passive Skill Points]."}
+{"id": "bedf21c8e4a7", "tr": "Gunakan untuk memecahkan tengkorak dan melepaskan energi di dalamnya."}
+{"id": "22d502752db1", "tr": "Gunakan untuk meminum Venom Draught."}
+{"id": "c069b00ec80f", "tr": "Gunakan untuk menghancurkan The Flame Core dan melepaskan jiwa-jiwa yang tertangkap."}
+{"id": "a7ad15079b8f", "tr": "Gunakan untuk meminumnya."}
+{"id": "c2e9c0ff3c4b", "tr": "Gunakan untuk menghancurkan Burning Heart."}
+{"id": "969414345e29", "tr": "Pilih league dengan <<xbox_lstick>> untuk berpindah antar banner di bawah, lalu tekan <<xbox_button_a>>."}
+{"id": "299fcd1dc696", "tr": "Gunakan {0} untuk berpindah antar Exile lalu tekan {1} untuk memilih salah satu."}
+{"id": "94af34c3fb53", "tr": "Masukkan nama {0} Anda. Ganti class dengan menekan <<xbox_button_b>> untuk kembali ke layar pemilihan."}
+{"id": "5d87901facce", "tr": "<<xbox_button_view>> Untuk Menampilkan Opsi"}
+{"id": "b9045b4328dd", "tr": "Tidak dapat menerima tawaran Cadiro karena sudah ada item yang dipilih di inventaris Anda."}
+{"id": "df6902c58511", "tr": "Masukkan kata kunci di sini..."}
+{"id": "7f9f4ac0c97c", "tr": "Tips:\n<default>{- Pisahkan kata kunci dengan spasi. Hanya item yang memiliki semua kata kunci yang akan di-highlight.\nMencari Fire Resistance akan menemukan item yang mengandung \"Fire\" dan \"Resistance\", termasuk item yang mengandung \"added Fire Damage\" dan \"Cold Resistance\"\n\n- Gunakan tanda kutip untuk mencari frasa tertentu: mis. \"Fire Resistance\"\nIni hanya akan menampilkan item yang mengandung frasa \"Fire Resistance\" secara utuh.\nAnda dapat mencari beberapa frasa dengan memisahkannya dengan spasi: mis. \"Lightning resistance\" \"Fire damage\".\n\n- Anda dapat mencari rarity dan properti item tertentu: Magic Rare Unique Corrupted\n\n- Filter berdasarkan item level dengan ilvl:X\nKetik \"Level: 2\" (dengan tanda kutip) untuk menemukan semua item level 2 dan level 20-29.\n\n- Gunakan ~ untuk memfilter item yang memiliki harga.\n\n- Regular expression didukung.}"}
+{"id": "4e53a1028086", "tr": "Tekan <<xbox_button_rstick>> untuk menyesuaikan"}
+{"id": "b4134f0b4178", "tr": "Tinggalkan Antrean <<xbox_button_y>>"}
+{"id": "a157c646ce08", "tr": "Bergabung <<xbox_button_a>>"}
+{"id": "15a613094269", "tr": "Sebuah item sudah dipilih."}
+{"id": "9c6a0ee80785", "tr": "Pilih Skill Gem, lalu pasang ke socket dengan <<xbox_button_x>>."}
+{"id": "a4123274596b", "tr": "Anda mendapat Skill Point saat naik level.\nTekan <<xbox_button_view>> untuk membuka passive skill tree."}
+{"id": "774bce08fce2", "tr": "{0} untuk Bergerak     {1} untuk Membidik"}
+{"id": "66aec287d273", "tr": "Skill Gem harus dipasang di socket dengan warna yang sesuai untuk memberi Anda skill. Anda bisa melepasnya dari socket kapan saja."}
+{"id": "12c73455633a", "tr": "Anda bisa melepas gem dari item dengan <<xbox_button_y>>"}
+{"id": "4ace86144925", "tr": "Anda bisa menekan <<xbox_button_dpad_down>> untuk menampilkan/menyembunyikan overlay map."}
+{"id": "ac18986223d6", "tr": "Aktifkan Waypoint, lalu tekan <<xbox_button_a>> di dekat Waypoint untuk membuka World Panel."}
+{"id": "2f8b2c0fbf84", "tr": "Pilih untuk pergi ke Hideout Anda"}
+{"id": "0aeead9c3f97", "tr": "Letakkan ke Jewel Socket yang sudah dialokasikan di Passive Skill Tree."}
+{"id": "cbb0d72d4ff1", "tr": "Letakkan ke Abyssal Socket pada Item atau ke Jewel Socket yang sudah dialokasikan di Passive Skill Tree."}
+{"id": "e679fefd7441", "tr": "Letakkan ke Jewel Socket Small, Medium atau Large yang sudah dialokasikan di Passive Skill Tree. Passive tambahan tidak berinteraksi dengan radius jewel. <<xbox_button_a>> untuk melepas dari Socket."}
+{"id": "e2f63ce11465", "tr": "Letakkan ke Jewel Socket Medium atau Large yang sudah dialokasikan di Passive Skill Tree. Passive tambahan tidak berinteraksi dengan radius jewel."}
+{"id": "5177eb9687c5", "tr": "Letakkan ke Jewel Socket Large yang sudah dialokasikan di Passive Skill Tree. Passive tambahan tidak berinteraksi dengan radius jewel."}
+{"id": "390ca5bd4a33", "tr": "Nama karakter \"{0}\" telah kedaluwarsa. Masukkan nama baru untuk karakter Anda lalu pilih Rename."}
+{"id": "8329910e8a16", "tr": "Memberi Izaro Fire Damage tambahan selagi aktif\nMemberi Izaro peluang Ignite selagi aktif\nMemberi Izaro pengurangan Fire Damage selagi aktif\nDiaktifkan kembali secara berkala\nGunakan untuk menonaktifkan"}
+{"id": "6563e554c1cf", "tr": "Memberi Izaro Cold Damage tambahan selagi aktif\nMemberi Izaro peluang Freeze selagi aktif\nMemberi Izaro pengurangan Cold Damage selagi aktif\nDiaktifkan kembali secara berkala\nGunakan untuk menonaktifkan"}
+{"id": "6117e32f4202", "tr": "Memberi Izaro Lightning Damage tambahan selagi aktif\n Memberi Izaro peluang Shock selagi aktif\nMemberi Izaro pengurangan Lightning Damage selagi aktif\nDiaktifkan kembali secara berkala\nGunakan untuk menonaktifkan"}
+{"id": "3b4b425a1d28", "tr": "Gunakan untuk menambahkan prophecy ini ke karakter Anda."}
+{"id": "68926d14436d", "tr": "Gunakan untuk menambahkan ini ke bestiary Anda."}
+{"id": "0d54bf904148", "tr": "Seal Prophecy"}
+{"id": "dce855c671b8", "tr": "Seek Prophecy"}
+{"id": "76f3d98cbf10", "tr": "Anda bisa menahan <<xbox_button_lt>> untuk menyerang tanpa bergerak"}
+{"id": "cd29b84c17a1", "tr": "Tekan <<xbox_button_lt>> untuk langsung memindahkan item antara stash dan inventaris Anda. Tekan <<xbox_button_rstick>> untuk melihat informasi lebih lanjut tentang item."}
+{"id": "ca65468e5eca", "tr": "Anda bisa menekan <<xbox_button_x>> pada gem yang terpasang untuk melepasnya dari item Anda."}
+{"id": "32d4af7c7969", "tr": "Drought-Maddened Rhoa mengamuk saat diganggu\n<<xbox_button_a>> untuk mengganggu"}
+{"id": "925608664194", "tr": "Skullbeak mengamuk saat diganggu\nTekan <<xbox_button_a>> untuk mengganggu"}
+{"id": "775e320cc747", "tr": "Tekan <<xbox_button_a>> untuk memilih, lalu tekan <<xbox_button_a>> pada sebuah map di Atlas untuk meng-upgrade-nya sebanyak lima tier."}
+{"id": "c499acf46a37", "tr": "Tekan <<xbox_button_a>> untuk memilih, lalu tekan <<xbox_button_a>> pada sebuah map di Atlas untuk meng-upgrade-nya ke tier 16."}
+{"id": "c48e969ba592", "tr": "Terakhir online: {0} tahun"}
+{"id": "9f58856bd896", "tr": "Terakhir online: 1 tahun"}
+{"id": "214bab936c1a", "tr": "Terakhir online: {0} bulan"}
+{"id": "209ed61569c5", "tr": "Terakhir online: 1 bulan"}
+{"id": "0bc5bc69da8f", "tr": "Terakhir online: {0} minggu"}
+{"id": "0ccaa2b757a4", "tr": "Terakhir online: 1 minggu"}
+{"id": "1f5ede6a7c89", "tr": "Terakhir online: {0} hari"}
+{"id": "8efecf17e4b1", "tr": "Terakhir online: 1 hari"}
+{"id": "f173551a4e5e", "tr": "Terakhir online: {0} jam"}
+{"id": "f42b90b54df3", "tr": "Terakhir online: 1 jam"}
+{"id": "1dc748395b33", "tr": "Terakhir online: {0} mnt"}
+{"id": "23ce472e88d6", "tr": "Terakhir online: 1 mnt"}
+{"id": "b4ddb65c1189", "tr": "Terakhir online: {0} dtk"}
+{"id": "9b875c11246a", "tr": "Terakhir online: 1 dtk"}
+{"id": "cc3cc16dbff7", "tr": "Trade Market"}
+{"id": "854894c8b45b", "tr": "Anda harus berada di Kota atau Hideout untuk memakai sistem trade market."}
+{"id": "279939d5ade1", "tr": "Skill ini kini terpasang dan dapat digunakan dengan {0}.\n(Ini dapat diubah dengan \nmenekan <<xbox_button_rstick>>)."}
+{"id": "17c71c4276e1", "tr": "<bigger>{<<xbox_button_x>>}Upgrade Essence di Stash\r\n<bigger>{<<xbox_button_b>>}Akhiri Mode Upgrade"}
+{"id": "8b53975de445", "tr": "Event ini dimulai dalam {0}!"}
+{"id": "e496357a50c5", "tr": "Event ini berakhir dalam {0}!"}
+{"id": "60321b329fe4", "tr": "Event ini telah dimulai!"}
+{"id": "671afbc92b55", "tr": "Profil aktif saat ini tidak memiliki keanggotaan XBOX Game Pass Essential yang aktif."}
+{"id": "863ce247a843", "tr": "Tekan untuk Bermain"}
+{"id": "4ebd928b7120", "tr": "Ambil"}
+{"id": "8d105cf44d39", "tr": "Bandingkan"}
+{"id": "5d816ffd7808", "tr": "Bandingkan / Aksi Lainnya"}
+{"id": "5c876aefe927", "tr": "Gulir Stat"}
+{"id": "cf702cbcf399", "tr": "Pilih Skill"}
+{"id": "7cfcd2aaf2a5", "tr": "Pilih Binding"}
+{"id": "b48af34312b8", "tr": "Navigasi Skill"}
+{"id": "2083fd4311ca", "tr": "Navigasi Prophecy"}
+{"id": "999cd535e2dd", "tr": "Tukar Skill Set"}
+{"id": "a8ca410e2652", "tr": "Atur Skill Bind"}
+{"id": "bf18ffef4991", "tr": "Ganti Waypoint"}
+{"id": "ff6ae4239fec", "tr": "Ganti Quest"}
+{"id": "257a52e69671", "tr": "Tampilkan/Sembunyikan Legenda"}
+{"id": "a2d695cea1cd", "tr": "Tampilkan/Sembunyikan Inventaris"}
+{"id": "75912a3824e0", "tr": "Tampilkan/Sembunyikan Panel Stash"}
+{"id": "79d9bd3c7a8b", "tr": "Tampilkan/Sembunyikan Inventaris MTX"}
+{"id": "e17c8ad0dc2e", "tr": "Refund"}
+{"id": "bfe00d8d124f", "tr": "Ascendancy Graph"}
+{"id": "362bcdb709cf", "tr": "Terapkan Perubahan"}
+{"id": "24adaef74f44", "tr": "Batalkan Perubahan"}
+{"id": "dd14cf19a573", "tr": "Letakkan Jewel"}
+{"id": "322a3e7d703d", "tr": "Lepas Jewel"}
+{"id": "ecf499c1f920", "tr": "Pindah ke Area"}
+{"id": "e09212c7d3ea", "tr": "Skill"}
+{"id": "1d4d43cc6f3a", "tr": "Pakai"}
+{"id": "718795b9edec", "tr": "Ambil Item"}
+{"id": "c77db0f39a77", "tr": "Pisahkan"}
+{"id": "159432a8256e", "tr": "Ubah Ukuran Tumpukan"}
+{"id": "19cf3f1d95fa", "tr": "Pasang Offhand"}
+{"id": "11442128172c", "tr": "Lepas"}
+{"id": "278d4e355c7a", "tr": "Kelola Socket"}
+{"id": "8bd8e3812855", "tr": "Pasang Gem"}
+{"id": "cdb5bf4e4154", "tr": "Lepas Socket"}
+{"id": "0d8a7046c8d3", "tr": "Simpan"}
+{"id": "437c2d12dded", "tr": "Ambil Gem"}
+{"id": "5729fa9e9675", "tr": "Ambil Jewel"}
+{"id": "c85fa04ba84b", "tr": "Beli Item"}
+{"id": "c5aa4bfdf1d3", "tr": "Jual Item"}
+{"id": "f6f32fdba2f6", "tr": "Terima Trade"}
+{"id": "0faa8a0a7a02", "tr": "Batalkan Trade"}
+{"id": "589c5e40f185", "tr": "Identifikasi 1x<<itemvisual:CurrencyIdentification>>"}
+{"id": "4a6b0e68667d", "tr": "Gunakan pada Objek"}
+{"id": "9f8c215082ed", "tr": "Pindah Cepat"}
+{"id": "425dd6705ed4", "tr": "Navigasi Mod"}
+{"id": "bd9aeb3b8ca7", "tr": "Buka Atlas"}
+{"id": "dfbff44915d9", "tr": "Navigasi Toko"}
+{"id": "1bf19bc48044", "tr": "Tukar Panel"}
+{"id": "400c8f2327f8", "tr": "Tutup Peta Labyrinth"}
+{"id": "50c69807da77", "tr": "Tampilkan/Sembunyikan Info Peta"}
+{"id": "be763e9aba2a", "tr": "Stat"}
+{"id": "40e3ddcdc339", "tr": "Pasang / Pakai"}
+{"id": "e88fbee1f266", "tr": "Navigasi Pantheon"}
+{"id": "2de50178370a", "tr": "Aktifkan Power"}
+{"id": "ca0d7f3fb00f", "tr": "Aktifkan Map"}
+{"id": "0a9178a11ae4", "tr": "Anda belum menyelesaikan trial yang diperlukan untuk mengaktifkan labyrinth ini"}
+{"id": "7c96031ae883", "tr": "Pakai Remnant of Corruption"}
+{"id": "53deafc65598", "tr": "Interaksi"}
+{"id": "5efbce6b6892", "tr": "Pakai Currency"}
+{"id": "3228bb5ab6c4", "tr": "Tekan {0} untuk memakai Life flask"}
+{"id": "20cf93c60261", "tr": "Tekan {0} untuk memakai Mana flask"}
+{"id": "529f7243e63f", "tr": "Ambil Kartu"}
+{"id": "ae00115ff4a5", "tr": "Mengalami Koneksi Jaringan Lambat"}
+{"id": "f0a1ba2f5c25", "tr": "Anda akan menghancurkan \"{0}\" dan menerapkan tampilannya ke \"{1}\". Anda dapat memulihkan item asli nanti dengan menahan <<xbox_button_b>> pada item baru."}
+{"id": "f9bb773f5f9a", "tr": "Anda tidak punya microtransaction untuk ditampilkan. Anda bisa membelinya di toko kami."}
+{"id": "ce0586f296d7", "tr": "Anda tidak punya dekorasi Hideout untuk ditampilkan. Anda bisa membelinya di toko kami."}
+{"id": "ca4312820433", "tr": "Pilih untuk pergi ke Aspirants' Plaza"}
+{"id": "a20bc5358e1b", "tr": "Pantheon"}
+{"id": "e9cd73b6cdd5", "tr": "Tekan <<xbox_button_view>> untuk melihat inventaris Anda."}
+{"id": "81318e0fcf7d", "tr": "{0} {1} untuk berganti Panel"}
+{"id": "1ca664b5dd17", "tr": "Pilih Support Gem, lalu pasang ke socket dengan <<xbox_button_x>>."}
+{"id": "8a31d9a6ab30", "tr": "Tekan <<xbox_button_view>> untuk menutup inventaris Anda."}
+{"id": "01bbe9020e8e", "tr": "Tekan <<xbox_button_a>> untuk berbicara dengan karakter non-pemain."}
+{"id": "dcde94ea4c5a", "tr": "Tekan {0} untuk mengambil item."}
+{"id": "c8551743f5fe", "tr": "{0} untuk menyerang."}
+{"id": "e8b6f025a0d0", "tr": "Musuh menjatuhkan item."}
+{"id": "e1aa25c806b3", "tr": "Skill Gem"}
+{"id": "2334785fa3f3", "tr": "Banyak objek menyembunyikan harta. Tekan <<xbox_button_a>> untuk memeriksanya."}
+{"id": "cc57b88dd422", "tr": "Tekan <<xbox_button_a>> pada skill gem untuk menahannya di kursor."}
+{"id": "e4e33baa1979", "tr": "Support gem mengubah kekuatan, perilaku, dan biaya mana skill gem yang terhubung dengannya.\n\nTekan <<xbox_button_a>> pada support gem untuk menahannya di kursor."}
+{"id": "3e5f6930f16a", "tr": "Anda menerima damage.\r\nTekan {0} untuk memakai Life flask."}
+{"id": "4a8cbe69b4b9", "tr": "Banyak support gem mengubah biaya mana skill yang mereka dukung."}
+{"id": "7fb49e67cedc", "tr": "Pindahkan Item Antar Perangkat"}
+{"id": "2b8b490ef405", "tr": "Tekan <<xbox_button_menu>> untuk Melewati Tutorial"}
+{"id": "aecb203f2cbe", "tr": "Gem Naik Level!"}
+{"id": "f68b748288ad", "tr": "Gem Siap Naik Level"}
+{"id": "868e3236b078", "tr": "Level {0} Tercapai!"}
+{"id": "2996006b5e95", "tr": "Tekan <<xbox_button_view>> untuk mengalokasikan \r\npassive skill point baru."}
+{"id": "3f4df85f3f51", "tr": "Tidak dapat bergabung ke grup karena pembatasan.  Silakan periksa profil jaringan XBOX Anda."}
+{"id": "2809ed25bf66", "tr": "Keluar dari grup karena pembatasan.  Silakan periksa profil jaringan XBOX Anda."}
+{"id": "851f0f0662e1", "tr": "Tidak dapat bergabung ke grup karena jaringan XBOX sementara tidak tersedia."}
+{"id": "dfa61ee73ffc", "tr": "Keluar dari grup karena jaringan XBOX sementara tidak tersedia."}
+{"id": "5c714ec49d7d", "tr": "Auto-level: Aktif"}
+{"id": "8abe6c4314e5", "tr": "Auto-level: Nonaktif"}
+{"id": "b1f927635576", "tr": "Aktifkan/Nonaktifkan Auto-level"}
+{"id": "cbd7fe848465", "tr": "Lvl"}
+{"id": "dc1cc0b62472", "tr": "Anda telah bergabung ke sebuah grup!"}
+{"id": "8cea51d4ce19", "tr": "Yakin ingin membuat item ini?"}
+{"id": "1b9031b2a887", "tr": "Gagal Membuka Labyrinth"}
+{"id": "f5b3ef84abb5", "tr": "Anda belum menyelesaikan trial yang diperlukan, belum memenuhi syarat level minimum, atau tidak mampu membayar biaya untuk membuka Labyrinth ini"}
+{"id": "d5fecddedadf", "tr": "Bergabung ke grup..."}
+{"id": "7a7ca79c055d", "tr": "Anda telah keluar dari grup!"}
+{"id": "d2fcd1ae4d34", "tr": "{0} telah bergabung ke grup Anda!"}
+{"id": "ea2f2d0507cd", "tr": "{0} telah keluar dari grup Anda!"}
+{"id": "8517f3f33237", "tr": "Tekan <<xbox_button_dpad_down>> untuk menampilkan/menyembunyikan overlay map."}
+{"id": "fff020828cf5", "tr": "Lepas gem dari item Anda dengan menekan <<xbox_button_x>> saat gem dipilih."}
+{"id": "6c1069a48680", "tr": "Pasang gem dengan klik kiri. Gem hanya cocok pada socket yang warnanya sama dengan warna gem."}
+{"id": "60e183bf3eb5", "tr": "Tekan <<xbox_button_x>> untuk memasang senjata."}
+{"id": "0f68e191793a", "tr": "Serang monster dengan <<xbox_button_rt>>."}
+{"id": "a9a90037e1d4", "tr": "{0} untuk membuka Peti"}
+{"id": "518c9115e85e", "tr": "Ambil gem dengan menekan <<xbox_button_a>>."}
+{"id": "559ef130c317", "tr": "Buka peti dengan menekan <<xbox_button_a>>."}
+{"id": "ce6f2617e41b", "tr": "Tahan gem di kursor dengan memilih gem lalu menekan <<xbox_button_a>>."}
+{"id": "3fc991a41ef7", "tr": "Letakkan gem di socket yang cocok dengan memilih socket lalu menekan <<xbox_button_a>>. Socket harus sesuai dengan warna gem."}
+{"id": "d52d60f03742", "tr": "Pilih passive yang menyala, lalu tekan <<xbox_button_a>> untuk mengalokasikan skill point."}
+{"id": "a8c49fea815c", "tr": "Tekan {0} untuk mengonfirmasi pilihan Anda."}
+{"id": "21b579e781bb", "tr": "Letakkan Item"}
+{"id": "9884f52872ed", "tr": "Pembelian Dekorasi"}
+{"id": "df8139c00d85", "tr": "Beli {0} seharga {1} favour?"}
+{"id": "bff7d33ace0e", "tr": "Menu Solo Self Found\n<<xbox_button_lb>> Migrasi Karakter\n<<xbox_button_rb>> Migrasi Semua"}
+{"id": "076bdd96da87", "tr": "Dengan masuk, Anda menyetujui Terms of Use.\r\nTekan <<xbox_button_rb>> untuk menampilkan."}
+{"id": "e9058ac2e7ec", "tr": "Art/Videos/Tutorial_Skill+SupportGems_Xbox.bk2"}
+{"id": "63254f74bfdc", "tr": "Art/Videos/Tutorial_SpellTotem_Xbox.bk2"}
+{"id": "cd9686b424e5", "tr": "Art/Videos/Tutorial_CastOnCrit_Xbox.bk2"}
+{"id": "f30426d06a6a", "tr": "<<xbox_button_menu>> Halaman Bantuan {0} Terbuka"}
+{"id": "3281dc67ab8a", "tr": "Premium stash tab dapat diberi label dan kode warna agar mudah digunakan, dan memungkinkan Anda mendaftarkan item untuk dijual."}
+{"id": "f05c29d884b5", "tr": "Art/Videos/Tutorial_SealProphecy_Xbox.bk2"}
+{"id": "e27c6f8992a3", "tr": "Art/Videos/Tutorial_StrongBox_Xbox.bk2"}
+{"id": "c8226b238547", "tr": "Saat stash atau jendela vendor terbuka, Anda bisa menekan <<xbox_button_x>> untuk dengan cepat memindahkan item ke dalam atau keluar dari inventaris."}
+{"id": "64d00ccb2d04", "tr": "Menahan <<xbox_button_lstick>> saat mengarahkan kursor ke item di inventaris akan menampilkannya dibandingkan dengan yang Anda pakai. Ini juga menampilkan informasi tambahan jika item memakai istilah game yang rumit atau tidak umum."}
+{"id": "810767a563ac", "tr": "Jika Anda buntu, jangan ragu meminta bantuan di forum kami."}
+{"id": "3fa36af7225f", "tr": "Art/Videos/Tutorial_StashSearch_Xbox.BK2"}
+{"id": "350baf20bd05", "tr": "Challenge league juga hadir dengan serangkaian tantangan khusus (makanya disebut begitu!). Jika Anda menyelesaikan cukup banyak, Anda bisa mendapatkan microtransaction dan dekorasi Hideout eksklusif yang hanya tersedia dari league tersebut.\r\n\r\nSaat challenge league berakhir, semua item, karakter, progres Atlas, dan hampir semua hal lain yang bisa Anda bayangkan, dipindahkan ke league induknya, yaitu league permanen Standard dan Hardcore. Setelah semuanya dipindahkan ke Standard atau Hardcore, Anda bisa melanjutkan bermain dengan karakter tersebut dari tempat Anda berhenti.\r\n\r\nHari pertama league baru selalu sangat seru, dan ramai oleh pemain. Sebagian besar pemain Path of Exile bermain di challenge league sementara ini. Jika Anda belum pernah mencobanya, kami sarankan bergabung dengan kami di league berikutnya!"}
+{"id": "04bfe0990fb4", "tr": "Art/Videos/Tutorial_DivCards_Xbox.bk2"}
+{"id": "8cfecfebd640", "tr": "Anda bisa melihat map mana yang telah Anda selesaikan di Atlas Anda (tekan <<xbox_button_view>> saat berada di Hideout atau Templar Laboratory setelah atlas terbuka). Anda juga bisa memengaruhi properti setiap map dengan menerapkan sextant pada ikon Atlas. Sextant bertahan untuk jumlah map terbatas dan memengaruhi setiap map dalam radiusnya. Saat berada di dalam map, musuh bisa menjatuhkan map dengan tier lebih rendah yang pernah Anda selesaikan, serta map dengan tier lebih tinggi yang terhubung dengan map tempat Anda berada. Boss map punya peluang sangat tinggi untuk menjatuhkan map. \r\n\r\nMap juga punya objektif bonus; biasanya menyelesaikan map dengan rarity tertentu. Menyelesaikan objektif bonus ini meningkatkan peluang menemukan map dengan tier lebih tinggi. Namun, semakin tinggi tier map, semakin sulit memperoleh map dengan tier yang lebih tinggi lagi."}
+{"id": "facae641305a", "tr": "Art/Videos/Tutorial_MapOpen_Xbox.bk2"}
+{"id": "d2424b3578a0", "tr": "Art/Videos/Tutorial_Atlas_Xbox.bk2"}
+{"id": "5ec198eb0f2d", "tr": "Tim dukungan pelanggan Path of Exile tersedia 24 jam sehari, 7 hari seminggu. Jika Anda mengalami pelecehan atau perundungan saat bermain Path of Exile, Anda dapat melaporkan pemain yang melakukannya dan tim dukungan akan menyelidikinya.\r\n\r\nJika Anda punya pertanyaan atau masalah, coba cari di forum Path of Exile untuk melihat apakah orang lain pernah mengalami hal serupa yang sudah terselesaikan sebelum menghubungi dukungan. Jika Anda tidak menemukan solusi, silakan kirim email ke support@grindinggear.com.\r\n\r\nJika Anda mengalami masalah pembayaran, microtransaction, atau akun, silakan kirim email ke support@grindinggear.com. Seseorang akan menghubungi Anda secepat mungkin. Kami berusaha merespons dengan sangat cepat, tapi yakinlah jika ada keterlambatan kami berusaha merespons secepat yang kami bisa.\r\n\r\nJika Anda mengalami masalah teknis, silakan cari di bagian Technical Support pada forum Path of Exile untuk solusi yang mungkin."}
+{"id": "1a3fb49afb00", "tr": "<<xbox_button_x>>Ubah Kata Pencarian"}
+{"id": "ef79f8bb41c0", "tr": "Art/Videos/Tutorial_Ascend_Xbox.bk2"}
+{"id": "fd52e4dc9800", "tr": "Art/Videos/Tutorial_MasterCrafting_Xbox.bk2"}
+{"id": "f87a5588a8a2", "tr": "Ubah Hideout"}
+{"id": "b37f8c34262d", "tr": "Keluar dari Mode Edit"}
+{"id": "a9315d38e717", "tr": "Pilih Doodad"}
+{"id": "e848ac52ef47", "tr": "Buka Stash Hideout"}
+{"id": "e19db9669642", "tr": "Ganti Variasi"}
+{"id": "ae95a38b7b07", "tr": "Art/Videos/Tutorial_HarbingerCinematicLoop.bk2"}
+{"id": "08c929efe464", "tr": "Anda menerima permintaan trade dari\n<valuedefault>{{{0}}}\nTekan <<xbox_button_menu>> untuk menerima"}
+{"id": "9f7af2956c18", "tr": "Susun Ulang Tab"}
+{"id": "242d8e2c345d", "tr": "Jika Anda ingin menjalankan area yang sama berkali-kali berturut-turut, Anda perlu membuat instance baru. Anda bisa melakukannya dengan menekan <<xbox_button_y>> pada penanda waypoint saat berada di waypoint, atau pintu masuk area. Ini membuka Instance Manager, yang menampilkan semua instance area itu yang saat ini bisa Anda akses, berapa lama lagi sebelum ditutup, server mana yang terhubung, dan pemain mana di tiap instance."}
+{"id": "2e5972fcaa2a", "tr": "Sembunyikan yang Tak Bisa Dipakai <<xbox_button_rstick>>"}
+{"id": "fdefd7a6bba8", "tr": "Pilih untuk pergi ke Menagerie Anda"}
+{"id": "5a6cff3f8cc3", "tr": "Gunakan skill Capture Monster saat menargetkan Beast untuk melempar Net."}
+{"id": "79a2cff6e6db", "tr": "Net dapat ditemukan dari monster yang terbunuh, atau dibeli dari Einhar di Kota. Ada berbagai jenis net untuk ditemukan dan dibeli, dengan efektivitas dan harga yang meningkat. Beast tertangguh dan terlangka akan sulit ditangkap tanpa net tier tinggi.\r\n\r\nBeast yang tertangkap dibawa Einhar ke Menagerie. Menagerie Anda dibagikan ke semua karakter di league yang sama pada akun yang sama, seperti Hideout. Pemain lain bisa memasuki Menagerie Anda jika Anda mengizinkan, dan Anda bisa memasuki milik mereka.\r\n\r\nMenagerie punya arena kecil dengan pelat batu, disebut Blood Altar. Di Blood Altar Anda bisa melakukan 'Beastcrafting'. Ini mengharuskan Anda memilih resep yang beast-nya Anda miliki. Setelah dipilih, beast tersebut akan menyerang Anda di arena. Berhasil mengalahkan beast tersebut akan menyelesaikan crafting, sedangkan kematian membuat beast tersebut kabur (dan, jika Anda di league Hardcore, karakter Anda dipindahkan ke Standard). \r\n\r\nAnda bisa men-trade beast dengan pemain lain dengan membeli Bestiary Orb dari Einhar lalu memakainya pada beast tertangkap di Menagerie Anda. Beast akan lenyap ke dalam Orb, yang lalu bisa di-trade dengan pemain lain. Memakai Orb berisi beast tertangkap akan menambahkannya ke Menagerie Anda.\r\n\r\nResep bisa ditemukan dengan menangkap beast, jadi pastikan menangkap beragam beast!\r\n\r\nSetiap beast yang tertangkap, dan setiap resep yang terbuka, juga dicatat di Bestiary Anda - dokumen yang bisa ditemukan di tab Challenges Anda dengan menekan <<xbox_button_view>>."}
+{"id": "acd53bf1ae77", "tr": "Art/Videos/Tutorial_BestiaryCraft_Xbox.BK2"}
+{"id": "3a051a8ea67a", "tr": "Tekan <<xbox_button_rstick>> untuk mengikat skill Capture Monster ke skillbar Anda"}
+{"id": "d0352595d108", "tr": "Pilih untuk pergi ke Mine Encampment Anda"}
+{"id": "546612dd0059", "tr": "Pilih untuk Membuka Atlas"}
+{"id": "49080a2806dc", "tr": "Dengan Azurite yang Anda temukan di tambang, Anda bisa membuat dan meng-upgrade flare dan dynamite. Ini hanya bisa dipakai di dalam Azurite Mine, dan harus diikat ke tombol seperti skill.\r\n\r\nFlare adalah sumber cahaya portabel yang bisa dilempar ke lokasi tertentu dan bertahan sebentar. Anda tak akan jauh menembus tambang hanya dengan melempar flare -- Anda butuh bantuan Crawler untuk itu -- tapi Anda bisa memakainya untuk menjelajahi area dekat jalur yang sudah diterangi demi harta berharga.\r\n\r\nDynamite tidak memberi cahaya, tapi bisa dipakai untuk melukai musuh dan membuka jalur baru. Anda akan menemui Fractured Wall di sepanjang tambang yang bisa dihancurkan dengan sebatang dynamite yang ditempatkan dengan baik.  Kedua item ini bisa di-upgrade di Generator, meningkatkan efektivitasnya serta jumlah masing-masing yang bisa Anda bawa. Layak membawa beberapa di karakter Anda saat ingin berburu harta dalam kegelapan."}
+{"id": "b251beb92e13", "tr": "Kembali ke Mine Encampment"}
+{"id": "df764b4c2118", "tr": "Kembali ke {0}"}
+{"id": "be0028449be8", "tr": "Delve\n<smaller>{<default>{Jelajahi Azurite Mine dengan Delve ke encounter yang bersebelahan dengan yang telah Anda selesaikan. Delve yang lebih panjang memerlukan lebih banyak Voltaxic Sulphite untuk memulai.}}"}
+{"id": "1f4c63535cdb", "tr": "<smaller>{{<default>{{Selesaikan Solo Delve pada kedalaman yang semakin dalam untuk mengumpulkan streak ini. Setelah mencapai {0}, Anda bisa mencetak skor di Solo Ladder lagi. Anggota party lain yang bergabung ke Delve Anda akan mereset streak ini.}}}}"}
+{"id": "0fdfa32c524b", "tr": "Cari\n<smaller>{<default>{Anda bisa memakai pencarian untuk men-highlight encounter Delve di dalam map yang terlihat saat ini yang cocok dengan kata kunci yang Anda tentukan. \nAnda bisa memakai 'depth:x' untuk menggeser map ke node aktif pada kedalaman itu.}}"}
+{"id": "c26a9992a536", "tr": "Login Pertama Kali"}
+{"id": "757bc16e748b", "tr": "Tidak ada akun Path of Exile yang terhubung dengan akun Microsoft Anda. Ingin membuatnya?"}
+{"id": "b3dd3f515f04", "tr": "Pilih untuk pergi ke Memory Nexus Anda"}
+{"id": "600a282cf53e", "tr": "Memory yang Ditempatkan"}
+{"id": "d473cd05a160", "tr": "Meng-highlight item di tab saat ini yang cocok dengan kata kunci yang Anda tentukan. Unique hanya bisa dicari lewat nama. \n\nTips:\n<default>{- Ketik beberapa kata kunci dengan memisahkannya dengan spasi\n- Gabungkan teks yang dipisah spasi menjadi satu kata kunci dengan mengapitnya dengan tanda kutip. mis. \"Tabula Rasa\"\n\n- Regular expression didukung.}"}
+{"id": "f5414d01f891", "tr": "Tips:\n<default>{- Cari item level dengan mengetik ilvl:X\n- Cari tier waystone dengan mengetik tier:X\n- Regular expression didukung.\n}"}
+{"id": "4dd606a0c465", "tr": "Gunakan <<xbox_button_x>> pada Microtransaction berlebih untuk Salvage, meningkatkan hadiah Anda."}
+{"id": "c1b4af578e45", "tr": "Pilih untuk pergi ke Tane's Laboratory"}
+{"id": "cc856cb3e839", "tr": "Munculkan Vial dengan <<xbox_button_rt>>+<<xbox_button_lt>>+<<xbox_button_dpad_up>>."}
+{"id": "9ff481e09cd5", "tr": "berisi 20 pack tambahan monster {0}"}
+{"id": "09fcb6deb185", "tr": "berisi 30 pack tambahan monster {0}"}
+{"id": "e825668a605e", "tr": "berisi 40 pack tambahan monster {0}"}
+{"id": "88b34f4f8c83", "tr": "Gunakan Watchstone."}
+{"id": "45cb6f703915", "tr": "Berinteraksi dengan Watchstone Altar atau buka panel Atlas."}
+{"id": "49e73ca9885b", "tr": "Ambil Jewel"}
+{"id": "ff5491661b90", "tr": "Favoured Maps\n\nSlot Favoured Map dapat dibuka dengan menyelesaikan objektif tertentu atau mengalahkan encounter tertentu\nFavoured Map punya peluang lebih tinggi untuk Drop\n\r\n<default>{Pilih sebuah slot lalu pilih Map di Atlas Anda untuk menjadikannya Favoured Map}"}
+{"id": "21fb1bfbeb65", "tr": "Akhiri Encounter Delirium"}
+{"id": "385fbb9f1720", "tr": "Favoured"}
+{"id": "f7c5c6e961e1", "tr": "Ubah Favoured"}
+{"id": "12b0fc31953a", "tr": "Hapus Favoured"}
+{"id": "15a61c4f2757", "tr": "Map {0}"}
+{"id": "194222313937", "tr": "Ganti Favoured <white>{{{0}}} dengan <white>{{{1}}}?\n<<xbox_button_a>> Konfirmasi\n<<xbox_button_b>> Batal"}
+{"id": "c7dde3606135", "tr": "Jadikan <white>{{{0}}} sebagai Favoured?\n<<xbox_button_a>> Konfirmasi\n<<xbox_button_b>> Batal"}
+{"id": "20bac1521ef3", "tr": "Cari Item yang Ditawarkan"}
+{"id": "fb9e34041b27", "tr": "Tautkan ke Chat"}
+{"id": "3bc3b5788214", "tr": "Pesan Anda terlalu panjang. Silakan persingkat pesan dan/atau hapus item yang ditautkan."}
+{"id": "2ee30cf2c290", "tr": "Ubah Pesan"}
+{"id": "1a9f2deb72bd", "tr": "Hapus Item terakhir"}
+{"id": "65aa7879bba3", "tr": "Navigasi Item Tertaut"}
+{"id": "572bf26f79d1", "tr": "Hapus Pesan"}
+{"id": "bfa17b92231f", "tr": "Tekan {0} untuk mengubah pesan..."}
+{"id": "a32ccdabc648", "tr": "<<xbox_button_a>> Kirim"}
+{"id": "ac5c35aa7c67", "tr": "Pesan Anda telah mencapai jumlah maksimum item terlampir. Tekan <<xbox_button_lstick>>+<<xbox_button_menu>> untuk membuka chat"}
+{"id": "8e6ff774cf41", "tr": "Atur Ukuran"}
+{"id": "58f5fb41ec73", "tr": "Item ditambahkan ke pesan. Pesan Anda kini memiliki {0} item terlampir. Tekan <<xbox_button_lstick>>+<<xbox_button_menu>> untuk membuka chat"}
+{"id": "c38bd737b736", "tr": "Item ditambahkan ke pesan. Pesan Anda kini memiliki {0} item terlampir. Tekan <<xbox_button_lstick>>+<<xbox_button_menu>> untuk membuka chat"}
+{"id": "e27375a700f6", "tr": "<<xbox_button_a>> untuk memilih, lalu <<xbox_button_a>> untuk menanam di Sacred Grove. Dapat di-Harvest dengan memakai {0} Collector di dekatnya."}
+{"id": "1353dfcc7dd2", "tr": "Tekan <<xbox_button_a>> lalu <<xbox_button_y>> untuk mengembalikan ke inventaris Anda. Ini akan menghilangkan semua progres pertumbuhan saat ini. Dapat di-Harvest dengan memakai {0} Collector di dekatnya."}
+{"id": "edc96456875f", "tr": "Fungsi chat dinonaktifkan karena pembatasan akun"}
+{"id": "359b65a3df7e", "tr": "Batalkan Koneksi"}
+{"id": "c37475df1815", "tr": "Pilih untuk pergi ke Sacred Grove"}
+{"id": "2d49b0b632c4", "tr": "Tekan <<xbox_button_a>> lalu <<xbox_button_y>> untuk mengembalikan Pylon ini ke inventaris Anda.\nIni akan memutus semua koneksi."}
+{"id": "08fccb8c9d4c", "tr": "Tekan <<xbox_button_a>> lalu <<xbox_button_y>> untuk mengembalikan Storage Tank ini ke inventaris Anda.\nIni akan memutus semua koneksi."}
+{"id": "f3efc83dee99", "tr": "Tekan <<xbox_button_a>> lalu <<xbox_button_y>> untuk mengembalikan Collector ini ke inventaris Anda.\nIni akan memutus semua koneksi."}
+{"id": "7e9708105285", "tr": "Tekan <<xbox_button_a>> lalu <<xbox_button_y>> untuk mengembalikan Disperser ini ke inventaris Anda.\nIni akan memutus semua koneksi."}
+{"id": "486bddb74196", "tr": "Tekan <<xbox_button_a>> lalu <<xbox_button_y>> untuk mengembalikan Horticrafting Station ini ke inventaris Anda.\nIni akan memutus semua koneksi."}
+{"id": "7c77829bb962", "tr": "Simpan Opsi Crafting"}
+{"id": "8bfd2e45d2a1", "tr": "Hancurkan Opsi Crafting"}
+{"id": "d4dcb75ebcad", "tr": "Ulangi Penempatan"}
+{"id": "6324832bfd76", "tr": "x{0} Collector Sebagian Siap"}
+{"id": "6d429c6158c4", "tr": "x1 Collector Sebagian Siap"}
+{"id": "48c62060de16", "tr": "x{0} Collector Sepenuhnya Siap"}
+{"id": "5bce3a912dd0", "tr": "x1 Collector Sepenuhnya Siap"}
+{"id": "19d30201ff71", "tr": "<red>{Kursor dan ruang crafting harus kosong}"}
+{"id": "b808df65811f", "tr": "Atur Penempatan"}
+{"id": "7f62792c4077", "tr": "Interaksi Harvest <red>{Nonaktif}"}
+{"id": "378174766bc3", "tr": "Interaksi Harvest <green>{Aktif}"}
+{"id": "c1d0ea2eeda1", "tr": "Tekan tombol Y pada transisi area atau waypoint untuk membuat instance area baru"}
+{"id": "b679eb38994b", "tr": "Tekan <<xbox_button_menu>> untuk menampilkan panel undangan Guild"}
+{"id": "9b954468e343", "tr": "Pesan Terbaru"}
+{"id": "fc811cb0096b", "tr": "Bisikan Terbaru"}
+{"id": "696a36dcb5ca", "tr": "<bigger>{<title>{Ritual Favours}}\r\nBunuh monster selama Ritual untuk mendapat Tribute.\r\nTribute dapat dibelanjakan untuk hadiah setelah Ritual selesai.\r\n\r\nBeberapa hadiah baru terungkap setelah menyelesaikan beberapa Ritual.\r\nHadiah Ritual berubah antar area kecuali ditunda."}
+{"id": "7df73fa32b97", "tr": "Bayar 10% dari biaya asli item untuk menunda item itu. \r\n\r\nItem ini akan muncul kembali di area berikutnya, dengan diskon 6% dari biaya aslinya. \r\nItem yang lebih berharga bisa butuh waktu lebih lama untuk muncul kembali."}
+{"id": "bf1a99fbb6ee", "tr": "Gunakan Ritual Vessel"}
+{"id": "612845c5f904", "tr": "Buka Region Passive Tree"}
+{"id": "0ff946e83070", "tr": "Buka Quick Select"}
+{"id": "8fa85088e638", "tr": "Tampilkan/Sembunyikan Maven's Beacon"}
+{"id": "79067cbbf05b", "tr": "Anda bisa melewati Tab Affinity dengan menggunakan <bigger>{<<xbox_button_rt>>+<<xbox_button_y>>}"}
+{"id": "849242bfe057", "tr": "Ciutkan Grup Quest"}
+{"id": "7435d2e07288", "tr": "Tidak dapat membuka browser web karena pembatasan akun. Silakan periksa profil jaringan XBOX Anda."}
+{"id": "70b031755b88", "tr": "Memerlukan Scroll of Wisdom"}
+{"id": "d4aa68a01651", "tr": "Tampilkan/Sembunyikan Tampilan Modifier"}
+{"id": "7eb5e071c366", "tr": "Ganti Kategori"}
+{"id": "76349da75255", "tr": "Lihat Temple Chronicle"}
+{"id": "15da916dd8c6", "tr": "Tekan <<xbox_button_a>> untuk melihat Temple of Atzoatl.\r\nDapat dipakai di Map Device pribadi untuk membuka portal ke Temple of Atzoatl di masa kini."}
+{"id": "7d036d83b64f", "tr": "Tempatkan setidaknya 1 bahan peledak sebelum meledakkan"}
+{"id": "c25a53ddc4f4", "tr": "Jumlah maksimum yang terjangkau"}
+{"id": "afe8a9d8ce76", "tr": "Affinity {0}\r\nSaat aktif, menekan <<xbox_button_y>> pada item yang relevan selagi Stash Anda\r\nterbuka akan menempatkan item ke {0} Anda."}
+{"id": "9ebd591098fe", "tr": "Info Penyegaran Vendor"}
+{"id": "c887d4d00fb9", "tr": "Pilih untuk pergi ke Guild Hideout Anda"}
+{"id": "3ab23e2d3bed", "tr": "Letakkan Weapon, Off-hand, Armour, atau Jewellery apa pun ke dalam Crucible. Bunuh monster Scourge untuk menyerap corruption. Transformasi item untuk menambah Beneficial Modifier dan Detrimental Modifier.\r\n\nLetakkan Map non-Unique ke dalam Dream Furnace. Transformasi item untuk menambah Beneficial Modifier dan Detrimental Modifier.\r\n\nBunuh Monster Scourge untuk mendapat Skill. Alokasikan skill di Skill Tree untuk menyerap corruption lebih cepat, membuka Crucible dan Dream Furnace tambahan, serta hasil tambahan saat mentransformasi item Anda.\r\n\n<default>{Weapon, Off-hand, Armour dan Jewellery dapat ditransformasi hingga 3 kali, berdasarkan item level-nya.}\r\n\n<default>{Map dapat ditransformasi hingga 10 kali.}\r\n\n<default>{Experience didapat dari membunuh monster Scourge.}"}
+{"id": "2bebcee37cc5", "tr": "Gunakan Blood Crucible"}
+{"id": "891173eefde5", "tr": "Sembunyikan Deskripsi Lanjutan"}
+{"id": "590487734a55", "tr": "Bantuan Blood Crucible"}
+{"id": "dfbff956074e", "tr": "Aktifkan Highlight"}
+{"id": "69196203b099", "tr": "Favoured Maps & Inventaris Voidstone\n\nSlot Favoured Map dapat dibuka dengan menyelesaikan objektif tertentu atau mengalahkan encounter tertentu\nFavoured Map punya peluang lebih tinggi untuk Drop\n\n\r\n<default>{Pilih sebuah slot lalu pilih Map di Atlas Anda untuk menjadikannya Favoured Map}\n\r\nVoidstone yang tidak dipakai dapat disimpan di Inventaris Voidstone\n\n<default>{Voidstone dapat diperoleh dengan mengalahkan makhluk Primordial\nPasang Voidstone di Atlas Anda untuk meningkatkan Tier Map}"}
+{"id": "0ebffbbf43bf", "tr": "Life"}
+{"id": "fc786a5e88b9", "tr": "Mana"}
+{"id": "8e01f6bc7795", "tr": "Hybrid"}
+{"id": "87c6f410754d", "tr": "Unique"}
+{"id": "187579e3a784", "tr": "Reserve"}
+{"id": "57d6001f6312", "tr": "Pilih untuk menyorot cluster lain dengan tipe yang sama"}
+{"id": "c936cd285be0", "tr": "Tampilkan Bantuan"}
+{"id": "bd612f81a0ba", "tr": "Kunjungi Kirac's Vault untuk mengambil hadiah Anda"}
+{"id": "026b592a8919", "tr": "Filter berdasarkan resep"}
+{"id": "4402657eff60", "tr": "Hanya Teman Guild"}
+{"id": "d757ef0f1249", "tr": "Hanya Teman Guild di Party Anda yang dapat memakai Map Portal Anda."}
+{"id": "af7c824812ee", "tr": "<<xbox_button_a>> untuk memilih, lalu <<xbox_button_a>> pada Map yang sudah selesai di Atlas Anda untuk menerapkan Memory ini."}
+{"id": "6a57642277c9", "tr": "Asingkan sebuah Reflection.\nAnda tidak akan ditawari Reflection dengan nama ini lagi untuk\nTablet ini."}
+{"id": "ed26205b6df7", "tr": "Asingkan Reflection"}
+{"id": "33761a5a59e2", "tr": "Tekan <<xbox_button_a>> untuk melihat peta Lake. Buka portal ke Lake of Kalandra dengan memakai item ini di Map Device pribadi."}
+{"id": "ae9e17ce6831", "tr": "Situs Trade"}
+{"id": "ad5d992c7bb7", "tr": "Aktifkan/Nonaktifkan Ruthless"}
+{"id": "c3eccb18b66f", "tr": "<<xbox_button_a>> untuk Memanggil"}
+{"id": "9536d73e0465", "tr": "<<xbox_button_a>> untuk Kembali ke Kapal"}
+{"id": "f043827369a1", "tr": "Gunakan untuk mengukir Skill Gem."}
+{"id": "58aab5e9e3ef", "tr": "Gunakan untuk mengukir Support Gem."}
+{"id": "c4d4aaf2413f", "tr": "Pilih untuk pergi ke Trial of the Sekhemas"}
+{"id": "969d113c6e57", "tr": "Tekan <<xbox_button_a>> untuk melewati"}
+{"id": "86ca4d1fde1a", "tr": "Bawa item ini ke Relic Altar di Trial of the Sekhemas untuk masuk."}
+{"id": "9b62353121ec", "tr": "Batalkan Penerapan"}
+{"id": "9293afc69e1d", "tr": "Kembalikan Item"}
+{"id": "8e5d4e7bc684", "tr": "Pilih untuk mengaktifkan mode otomatis"}
+{"id": "e698ebac0256", "tr": "Pilih untuk mengaktifkan mode manual"}
+{"id": "b43b230ef721", "tr": "Pilih untuk membuka Menu Mercenary"}
+{"id": "905928fd416a", "tr": "Pilih untuk mengaktifkan"}
+{"id": "4ce34c1a167c", "tr": "Tekan <<xbox_button_x>> untuk memakai Scroll of Wisdom untuk mengidentifikasinya."}
+{"id": "c4c01b1920c6", "tr": "Skill gem memberi Skill yang Kuat"}
+{"id": "6bcf7edf8525", "tr": "Tekan {0} untuk menghindari Serangan."}
+{"id": "9276c3a74d41", "tr": "Tekan {0} untuk menutup menu."}
+{"id": "ba3a143e3086", "tr": "Navigasi ke slot Weapon dan Tekan {0} untuk Memasang"}
+{"id": "a34f972f9f63", "tr": "Mana Anda rendah.\r\nTekan {0} untuk memakai Mana Flask."}
+{"id": "4192b120cf0e", "tr": "Jika Anda mati, Anda bisa bangkit di yang terakhir Anda kunjungi."}
+{"id": "16506c6fd384", "tr": "Tekan {0} untuk membuka Inventaris Anda\r\ndan Pasang Item"}
+{"id": "a88b50ead750", "tr": "Mode Upscale<size:3>{\n}<size:29>{\r\nMeningkatkan kualitas gambar dan performa melalui upscaling, sharpening dan anti-aliasing.<size:3>{\n}\r\n<b>{Bilinear:} Upscaling murah tanpa sharpening.<size:3>{\n}\r\n<b>{NIS (Default):} Penskalaan dan sharpening GPU berkualitas tinggi.<size:3>{\n}\r\n<b>{AMD FSR:} Algoritma upscaling dan anti-aliasing temporal mutakhir.}"}
+{"id": "49fda6dabf74", "tr": "{0} untuk mengambil Skill Gem"}
+{"id": "c7f73d79708f", "tr": "<<xbox_button_a>> pada Item yang Belum Diidentifikasi\r\nuntuk memakai Scroll of Wisdom Anda padanya."}
+{"id": "72b847f2f53b", "tr": "Letakkan Uncut Skill Gem kembali \r\nke Inventaris Anda dengan <<xbox_button_b>>"}
+{"id": "a7c2be7cfe95", "tr": "Buka Inventaris Anda dengan menekan {0}"}
+{"id": "f705549f59ec", "tr": "Tekan <<xbox_button_x>> pada Uncut Skill Gem Anda \r\nuntuk mengukir Skill baru."}
+{"id": "f26b20762d73", "tr": "Sebelum melanjutkan, ukir Uncut Skill Gem Anda.\r\nBuka Inventaris Anda dengan {0}"}
+{"id": "0d721b8bb59a", "tr": "Tekan <<xbox_button_dpad_right>> untuk membuat portal kembali ke kota"}
+{"id": "e7f0dcd3eeb1", "tr": "Ikat skill baru Anda ke sebuah tombol"}
+{"id": "1a8de8124895", "tr": "Coba skill baru Anda"}
+{"id": "69eb013876b9", "tr": "Tekan {0} untuk Membuka Inventaris Anda"}
+{"id": "b2c077c4495d", "tr": "Navigasi ke slot Offhand dan Tekan {0} untuk Memasang"}
+{"id": "2de7ba03a231", "tr": "Tekan <<xbox_button_x>> untuk memasang Item."}
+{"id": "ea81d1836a0b", "tr": "Fitur Crossplay memungkinkan interaksi dengan pemain dari luar jaringan XBOX.\r\nJika Anda menonaktifkan Crossplay, Anda hanya dapat berinteraksi dengan pemain jaringan XBOX lainnya."}
+{"id": "94e35447ae5d", "tr": "Crossplay dengan pemain dari luar jaringan XBOX diaktifkan"}
+{"id": "2af4a121ba9a", "tr": "Tekan <<xbox_button_x>> untuk memasang Skill Gem."}
+{"id": "58dd7da22fba", "tr": "Gunakan untuk mengukir Persistent Buff Skill Gem."}
+{"id": "846b38043384", "tr": "Pergi ke tujuan"}
+{"id": "857dcf30a9c3", "tr": "Menonaktifkan aksi langkah otomatis untuk serangan melee yang tidak dalam jangkauan."}
+{"id": "fdfa68ae17f2", "tr": "{0} untuk berangkat ke {1}"}
+{"id": "21a221e21a2d", "tr": "{0} Berhenti"}
+{"id": "9657e48cc773", "tr": "<valuedefault>{Untuk membuat order pastikan Anda telah memilih item yang ingin di-trade, punya Real Ratio valid dengan nilai antara 1 - 65000, dan punya cukup gold dan item.\r\n\r\nItem tidak dapat diambil kecuali order Anda selesai atau ditutup. Menutup order tidak akan mengembalikan gold Anda.\r\n\r\nOrder pasar hanya akan ditrade pada atau di atas rasio pilihan Anda. Jika karena menemukan kesepakatan yang lebih baik Ange tidak dapat menyelesaikan order Anda, ia akan mengembalikan gold untuk bagian order yang belum selesai beserta currency yang tidak terpakai. \r\n\r\nAnda tidak akan pernah menerima lebih dari jumlah \"I Want\" Anda, tapi Anda mungkin membayar kurang dari jumlah \"I Have\" Anda.\r\n\r\nJika rasio pilihan Anda} redup <valuedefault>{itu menandakan order Anda tidak akan cocok dengan order yang ada di pasar. Order Anda hanya akan selesai jika trader lain memilih bertrade pada rasio Anda.}\r\n\r\n<bigger>{<<take_item>>}<cxinfocolour>{ - Item dengan cahaya di sekelilingnya siap diambil.}\r\n\r\n<bigger>{<<complete_order>>}<cxinfocolour>{ - Order selesai.}\r\n\r\n<bigger>{<<open_order>>}<cxinfocolour>{ - Order sedang berlangsung.}\r\n\r\n<bigger>{<<league_order>>}<cxinfocolour>{ - Order di League yang berbeda.}\r\n\r\n<bigger>{<<market_ratio>>}<cxinfocolour>{ - Order pesaing termurah.}\r\n<bigger>{<<exchange_ratio>>}<cxinfocolour>{ - Rasio pilihan Anda.}\r\n<bigger>{<<actual_ratio>>}<cxinfocolour>{ - Rasio akhir order yang selesai atau ditutup.}"}
+{"id": "e36f592d2a5a", "tr": "Opsi Lainnya"}
+{"id": "e841c1adf254", "tr": "Info Pasar"}
+{"id": "934bf508bffd", "tr": "Info Rasio"}
+{"id": "d7ab95a7e6d4", "tr": "Tukar Item"}
+{"id": "f38a3ed08255", "tr": "Navigasi Order"}
+{"id": "04aac4c04182", "tr": "Ambil"}
+{"id": "b7e517277153", "tr": "Ambil Semua"}
+{"id": "87125442f43b", "tr": "Batalkan Order"}
+{"id": "e4fe3448c7d4", "tr": "Navigasi Tab"}
+{"id": "016dfc61a7ab", "tr": "Navigasi Daftar"}
+{"id": "f02ffb317e3b", "tr": "Tampilkan/Sembunyikan Hover"}
+{"id": "36883efd4b1c", "tr": "Rasio trade pilihan Anda jauh di atas harga pasar.\r\nDisarankan Anda menaikkan jumlah \"Buying\" Anda.\r\n\r\nLanjutkan trade ini?"}
+{"id": "225663b0bd0a", "tr": "Sebuah Core of Skill. Gunakan untuk mendapat lima Atlas Passive Skill Point."}
+{"id": "c767f220c4dd", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Atlas Passive Skill Point."}
+{"id": "9211cd40e220", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Breach Atlas Passive Skill Point."}
+{"id": "be3db8b28587", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Ritual Atlas Passive Skill Point."}
+{"id": "6520f10e675a", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Expedition Atlas Passive Skill Point."}
+{"id": "0d61dcc03c3e", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Delirium Atlas Passive Skill Point."}
+{"id": "7094edd18aac", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Abyss Atlas Passive Skill Point."}
+{"id": "44e0d695496b", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Map Boss Atlas Passive Skill Point."}
+{"id": "3df258ca459e", "tr": "Tampilkan Pemilih Pemain"}
+{"id": "0662cf01fee4", "tr": "<bigger>{<title>{Ritual Favours}}\r\nBunuh monster selama Ritual untuk mendapat Tribute.\r\nTribute dapat dibelanjakan untuk hadiah setelah Ritual selesai."}
+{"id": "332b04ee3eac", "tr": "Pilih untuk beralih antara di atas atau di bawah tanah"}
+{"id": "78fd58f15daa", "tr": "Pilih untuk pergi ke Well of Souls"}
+{"id": "298232761d96", "tr": "Pilih untuk pergi ke Vaal Ruins"}
+{"id": "42560d1c7685", "tr": "Pilih untuk pergi ke Temple of Chaos"}
+{"id": "84a133a9586e", "tr": "Pilih untuk pergi ke Monastery of the Keepers"}
+{"id": "f1b33ce4c2a0", "tr": "Pilih untuk pergi ke Withered Willow"}
+{"id": "9822ba30f70e", "tr": "Pilih untuk pergi ke Ziggurat Refuge"}
+{"id": "8be1a4f05480", "tr": "Teman XBOX"}
+{"id": "57bd0b25eebd", "tr": "Akun Anda tidak memiliki akses ke Path of Exile 2 Early Access.\n\nJika Anda menikmati Free Weekend dan ingin terus bermain, beli Early Access."}
+{"id": "935c661f8de4", "tr": "Sebuah Book of Skill. Gunakan untuk mendapat dua Arbiter Atlas Passive Skill Point."}
+{"id": "65af97adf1d3", "tr": "Salin Order"}
+{"id": "4c482b079fbd", "tr": "Pilih untuk membuka halaman filter populer di browser web Anda"}
+{"id": "41fc65ae378a", "tr": "Tampilkan/Sembunyikan Peta"}
+{"id": "dd36f8e78567", "tr": "<<xbox_button_x>> untuk memakai, lalu <<xbox_button_a>> untuk meletakkannya."}
+{"id": "d6a97e2f7aa9", "tr": "Tambah ke Bookmark"}
+{"id": "386ac90d8392", "tr": "Tekan-Tahan <<xbox_button_y>> pada sebuah Area untuk membuat bookmark baru."}
+{"id": "bf3910876508", "tr": "Pilih untuk pergi ke {0}"}
+{"id": "32611cc7c523", "tr": "<bigger>{<<xbox_button_x>>}Upgrade Rune di Stash\r\n<bigger>{<<xbox_button_b>>}Akhiri Mode Upgrade"}
+{"id": "d454b0d8d419", "tr": "Gunakan untuk menerapkan Tattoo langsung ke tubuh Anda dan mendapat bonus."}
+{"id": "8c6f3d240a16", "tr": "Gunakan untuk mendapat dua [WeaponSetPassiveSkillPoints|Weapon Set Passive Skill Points]."}
+{"id": "b852fec89eb7", "tr": "Pilih Mod"}
+{"id": "13f3244c00c9", "tr": "Grup Filter Stat Baru"}
+{"id": "a0620dddd48d", "tr": "<<xbox_button_a>> untuk Kembali ke Permukaan"}
+{"id": "649dd6511337", "tr": "Gunakan untuk menerima anugerah dan mengklaim energi di dalamnya."}
+{"id": "5836b271ac41", "tr": "Balik"}
+{"id": "3bfb896750cd", "tr": "Talisman memungkinkan Anda berubah wujud menjadi hewan yang kuat. Saat ini Anda bisa memilih wujud Bear atau Werewolf. Anda bisa mengubahnya kapan saja dengan menekan <normal>{{<n>{{{0}}}}}"}
+{"id": "74b1ded428fe", "tr": "Berinteraksi untuk memanggil Alva"}
+{"id": "f18c351ac2b9", "tr": "Tahan <<xbox_button_lstick>> untuk melihat interaksi ruangan"}
+{"id": "3496d82e95f5", "tr": "Poin:"}
+{"id": "93ea0b74e7c9", "tr": "Skill Belum Diikat"}
+{"id": "1af3f39edc8c", "tr": "Konfirmasi <<xbox_button_rb>>"}
+{"id": "799bb072743a", "tr": "Tekan-Tahan Untuk Memulai Encounter"}
+{"id": "033e6f83b89e", "tr": "Tekan-Tahan {0} untuk Sprint. Terkena serangan saat sprint\r\nakan membuat Anda terjatuh!"}
+{"id": "077c36932a74", "tr": "Pilih Checkpoint yang sudah dikunjungi untuk berteleportasi ke lokasinya."}
+{"id": "f2aabd8f3c1c", "tr": "Gunakan untuk menanamkan kekuatan kuno Kalguuran pada diri Anda"}
+{"id": "76bff535c4b0", "tr": "Gunakan untuk menerima berkah dari Kaom"}
+{"id": "128d4cba9438", "tr": "Gunakan untuk menerima berkah dari Rakiata"}
+{"id": "bdd84d707a2b", "tr": "Atlas Passive Skill"}
+{"id": "ae84bfb66331", "tr": "Tahan {0} untuk membuka Radial Menu Anda."}
+{"id": "28a455e06a0e", "tr": "Tampilkan/Sembunyikan Layar Kematian"}
+{"id": "4da08ecddd74", "tr": "<<xbox_button_a>> untuk mengambil Wombgift"}
+{"id": "45bc77550f42", "tr": "<<xbox_button_a>> untuk meletakkan Wombgift"}
+{"id": "5690eed860f1", "tr": "<<xbox_button_a>> untuk menutrisi Wombgift"}
+{"id": "0509c814bab2", "tr": "Pembaruan game diperlukan untuk masuk. Harap tunggu beberapa menit lalu periksa pembaruan."}
+{"id": "50b5b5c3e546", "tr": "Gunakan untuk dianugerahi Kebijaksanaan Headmaster"}
+{"id": "57a96d97e809", "tr": "Tahan {0} untuk memakai Skill baru Anda dan masuk ke Ready Stance."}
+{"id": "4e380b634076", "tr": "Sekarang tekan {0} untuk memakai Skill yang telah Anda siapkan."}
+{"id": "67f6491072d5", "tr": "Gunakan untuk meminum vial dan mengklaim energi di dalamnya."}
+{"id": "8cf790d4efbb", "tr": "<<xbox_button_a>> Pilih sebuah Pasukan"}
+{"id": "eef5f0e996a0", "tr": "<<xbox_button_a>> Pilih Posisi Pertempuran untuk menempatkan Pasukan di Battlefield"}
+{"id": "d9625237e6b9", "tr": "<<xbox_button_rb>> untuk Memulai Pertempuran"}
+{"id": "7460bdeb6270", "tr": "<<xbox_button_x>> Pakai Reforging Currency"}
+{"id": "2f246c1f7b7d", "tr": "<<xbox_button_a>> Pilih item yang valid untuk menerapkan Forgemark"}
+{"id": "1aad93923b0c", "tr": "<<xbox_button_a>> Pilih modifier untuk di-Forgemark"}
+{"id": "cd56fd5c34df", "tr": "<<xbox_button_a>> Buka Reforging Bench"}
+{"id": "9a057d981a9d", "tr": "<<xbox_button_y>> Pindah Cepat Item ber-Forgemark"}
+{"id": "31cb909b9278", "tr": "<<xbox_button_a>> Letakkan di Slot Reforging Bench"}
+{"id": "ab14d4b52a63", "tr": "<<xbox_button_rb>> Reforge untuk mentransformasi modifier ber-Forgemark"}
+{"id": "2357924233f3", "tr": "Pilih untuk melihat info tentang the last bastion."}
+{"id": "65f217a19805", "tr": "Pilih tombol komandan untuk mulai mengarahkan mereka"}
+{"id": "3f486a8a17f0", "tr": "Pilih di sini untuk membangun Bastion Anda"}
+{"id": "0bfcb8509270", "tr": "Pilih di sini untuk merekrut pasukan baru Anda"}
+{"id": "86f3b6e86c4b", "tr": "Akun aktif saat ini tidak memiliki langganan PlayStation®Plus."}
+{"id": "440a2dde56d6", "tr": "Tidak dapat bergabung ke grup karena pembatasan.  Silakan periksa akun Anda untuk PlayStation<font:'quikhand'>{®}."}
+{"id": "846a8ed9d8b4", "tr": "Keluar dari grup karena pembatasan.  Silakan periksa akun Anda untuk PlayStation<font:'quikhand'>{®}."}
+{"id": "7974559477cc", "tr": "Tidak dapat bergabung ke grup karena layanan PlayStation<font:'quikhand'>{®} sementara tidak tersedia."}
+{"id": "b1bb8b5b4f12", "tr": "Keluar dari grup karena layanan PlayStation<font:'quikhand'>{®} sementara tidak tersedia."}
+{"id": "4afec1b6aef0", "tr": "Art/Videos/Tutorial_Skill+SupportGems_PS4.BK2"}
+{"id": "cd73f1cf0b82", "tr": "Art/Videos/Tutorial_SpellTotem_PS4.BK2"}
+{"id": "955fb1fbe801", "tr": "Art/Videos/Tutorial_CoC_PS4.BK2"}
+{"id": "41f04bf8301a", "tr": "Art/Videos/Tutorial_SealProphecy_PS4.BK2"}
+{"id": "515791626bad", "tr": "Art/Videos/Tutorial_Strongbox_PS4.BK2"}
+{"id": "b5f5c1bbad92", "tr": "Art/Videos/Tutorial_StashSearch_PS4.BK2"}
+{"id": "ece8c20ec03f", "tr": "Art/Videos/Tutorial_DivCards_PS4.BK2"}
+{"id": "543083393f49", "tr": "Art/Videos/Tutorial_MapOpen_PS4.BK2"}
+{"id": "27869fa1494e", "tr": "Art/Videos/Tutorial_Atlas_PS4.BK2"}
+{"id": "d8c952c18361", "tr": "Art/Videos/Tutorial_Ascendancy_PS4.BK2"}
+{"id": "c950a41683b8", "tr": "Art/Videos/Tutorial_MasterCraft_PS4.BK2"}
+{"id": "f5dc5bf8cc84", "tr": "Art/Videos/Tutorial_BestiaryCraft_PS4.BK2"}
+{"id": "d8f36a78a80e", "tr": "Tidak ada akun Path of Exile yang terhubung dengan akun PlayStation<font:'quikhand'>{®} Anda. Ingin membuatnya?"}
+{"id": "628cdab1c1cb", "tr": "Tekan tombol segitiga pada transisi area atau waypoint untuk membuat instance area baru"}
+{"id": "e4df287a384f", "tr": "Tidak dapat membuka browser web karena pembatasan akun. Silakan periksa akun Anda di PlayStation<font:'quikhand'>{®}."}
+{"id": "10363fba0d86", "tr": "Fitur Crossplay memungkinkan interaksi dengan pemain dari luar layanan PlayStation<font:'quikhand'>{®}.\r\nJika Anda menonaktifkan Crossplay, Anda hanya dapat berinteraksi dengan pengguna PlayStation<font:'quikhand'>{®} lainnya."}
+{"id": "0fbda0e1429a", "tr": "Crossplay dengan pemain dari luar layanan PlayStation<font:'quikhand'>{®} diaktifkan"}
+{"id": "93b236b98f4f", "tr": "Terputus karena controller Anda terputus"}
+{"id": "386d21156352", "tr": "Microtransaction ini tidak dapat dipakai di klien ini karena tidak dibeli melalui akun PlayStation<font:'quikhand'>{®} Anda."}
+{"id": "a70e647d8768", "tr": "Teman PlayStation<font:'quikhand'>{®}"}
+{"id": "be5edde7860d", "tr": "Tekan dan tahan <<xbox_button_x>> untuk menautkan item MTX selagi panel chat terbuka."}
+{"id": "6543ba6c42e9", "tr": "Dapat Di-upgrade"}
+{"id": "65ca15439073", "tr": "Tetapkan stash affinity agar jenis item tertentu disimpan di sini.\r\nBeberapa tab Stash tidak dapat memakai stash affinity yang sama.\nAnda bisa melewati Tab Affinity dengan menggunakan <bigger>{<<xbox_button_rt>>+<<xbox_button_y>>}"}
+{"id": "cdf4f13aacf8", "tr": "<valuedefault>{Untuk menjual item dengan sistem ini Anda perlu memiliki Merchant's Tab}\r\n\r\n<cxinfocolour>{Cara mendapatkan Merchant's Tab:}\r\n<valuedefault>{Premium Stash Tab yang dibeli sebelum 30 Agustus 2025 dapat dikonversi menjadi Merchant's Tab secara gratis.\r\nKonversi Stash Tab hanya dapat dilakukan lewat Situs Web.\r\nCATATAN: Setelah konversi, Premium Tab pilihan Anda akan hilang dari Stash pribadi Anda karena kini menjadi Merchant's Tab.  \r\nAnda dapat membeli Merchant's Tab di Microtransaction Shop.}\r\n\r\n<cxinfocolour>{Sebagai Penjual:}\r\n<valuedefault>{Untuk mendaftarkan item untuk dijual, letakkan item di salah satu tab Shop dan tetapkan harga.\r\nAnda tidak dapat mengubah harga item selama beberapa waktu setelah \"Secured\" oleh seseorang yang datang mengambilnya.\r\nBiaya gold item ditetapkan oleh sistem.\r\nPembeli akan diteleportasi ke hideout Anda untuk membeli item dari Merchant's Tab Anda.\r\nAnda akan menerima notifikasi saat trade selesai.\r\nCurrency dari penjualan Anda dapat diambil dari tab Earnings.\r\nAnda dapat melihat 100 penjualan terakhir dengan mengklik tombol Sales History.}\r\n<default>{Merchant Tab Anda dapat diganti nama dan warnanya.}\r\n\r\n<cxinfocolour>{Sebagai Pembeli:}\r\n<valuedefault>{Cari Listing \"Securable\" di Market Panel atau Situs Trade.\r\nMengamankan item akan meneleportasi karakter Anda ke hideout Penjual.\r\nBeli item dari Merchant's Tab Penjual.}\r\n<default>{Tab penjual dapat dilaporkan karena penamaan yang tidak pantas.}"}
+{"id": "ac576bdbd903", "tr": "Pilih untuk menghadapi Atziri"}
+{"id": "69582a264b6d", "tr": "Tekan {0} untuk kembali ke Inventaris Anda."}
+{"id": "9553fa114ea5", "tr": "Pilih untuk menggeser ke"}
+{"id": "d62d478120dc", "tr": "Pilih untuk Menggeser ke Peta"}
+{"id": "73eb9fff3a08", "tr": "Aktifkan Tower Relay<default>{<i>{\nMenyelesaikan map di sekitar untuk memberi Atlas skill point-nya}}"}
+{"id": "a80cfa3f279c", "tr": "Pilih untuk menempatkan {0} di Womb ini"}
+{"id": "8756bb203795", "tr": "Pilih untuk mendapatkan tampilannya"}
+{"id": "84c48b9f04c7", "tr": "<white>{Battlefield}\r\n\r\n<default>{Battlefield adalah tempat Anda menyiapkan Pasukan sebelum Misi dimulai.\r\nPasukan yang tersedia ditampilkan di sisi Anda pada Battlefield.\r\n\r\nUntuk menempatkan Pasukan, seret dari cadangan ke posisi kosong.\r\nSetiap Pasukan punya nilai Power. Bandingkan total Power Pasukan Anda dengan musuh sebelum memulai pertempuran.\r\n\r\nSetelah siap, Tekan <<xbox_button_rb>> untuk memulai pertempuran.\r\nPasukan Anda lalu akan bertarung bersama Anda melawan Pasukan musuh.\r\n\r\nUntuk menyelesaikan Misi, Anda harus mengalahkan Pasukan musuh dan Komandannya.}"}
+{"id": "eb4d526e61ae", "tr": "Pilih untuk melihat tampilannya"}
