@@ -9,6 +9,7 @@
 !/bundletool/
 !/translations/
 !/dist/
+!/assets/
 scripts/__pycache__/
 scripts/4
 scripts/survey.txt
