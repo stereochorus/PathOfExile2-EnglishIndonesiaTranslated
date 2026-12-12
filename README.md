@@ -8,10 +8,11 @@
 ![Bahasa](https://img.shields.io/badge/bahasa-Indonesia-b3261e?style=for-the-badge&labelColor=17141c)
 ![Installer](https://img.shields.io/badge/installer-Rust-dea584?style=for-the-badge&logo=rust&logoColor=white&labelColor=17141c)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%C2%B7%20Steam-1b2838?style=for-the-badge&logo=steam&logoColor=white)
+[![YouTube](https://img.shields.io/badge/YouTube-%40absurddreamers-ff0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=17141c)](https://www.youtube.com/@absurddreamers)
 
 **Main Path of Exile 2 dalam Bahasa Indonesia — tanpa mengubah nama item, skill, dan istilah gameplay.**
 
-[Cara Pasang](#-cara-pasang) &nbsp;•&nbsp; [Progres](#-progres-terjemahan) &nbsp;•&nbsp; [Aturan Terjemahan](#-aturan-terjemahan) &nbsp;•&nbsp; [Cara Kerja](#-cara-kerja) &nbsp;•&nbsp; [Kontribusi](#-kontribusi)
+[Cara Pasang](#-cara-pasang) &nbsp;•&nbsp; [Progres](#-progres-terjemahan) &nbsp;•&nbsp; [Aturan Terjemahan](#-aturan-terjemahan) &nbsp;•&nbsp; [Cara Kerja](#-cara-kerja) &nbsp;•&nbsp; [Kontribusi](#-kontribusi) &nbsp;•&nbsp; [YouTube](https://www.youtube.com/@absurddreamers)
 
 </div>
 
@@ -175,5 +176,7 @@ Aturan singkat untuk setiap baris terjemahan:
 <div align="center">
 
 <sub>Dibuat oleh komunitas, dengan terjemahan bantuan Claude. 🇮🇩</sub>
+
+<a href="https://www.youtube.com/@absurddreamers"><b>▶ Ikuti channel YouTube @absurddreamers</b></a>
 
 </div>
