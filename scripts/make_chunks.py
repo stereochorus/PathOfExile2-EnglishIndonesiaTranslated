@@ -27,7 +27,8 @@ for k in order:
     L = g[k]
     if len(L) <= SIZE: pieces.append((k, L))
     else:
-        for j in range(0, len(L), SIZE): pieces.append((f'{k}[{j//SIZE+1}]', L[j:j+SIZE]))
+        parts = -(-len(L) // SIZE); ps = -(-len(L) // parts)
+        for j in range(0, len(L), ps): pieces.append((f'{k}[{j//ps+1}]', L[j:j+ps]))
 for k, L in pieces:
     if ci >= K: break
     if chunks[ci] and len(chunks[ci]) + len(L) > SIZE:
