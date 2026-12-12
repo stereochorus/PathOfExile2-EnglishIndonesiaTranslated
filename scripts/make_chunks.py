@@ -22,12 +22,18 @@ order = sorted(g, key=lambda k: (len(g[k]), k))
 esc = lambda s: s.replace('\\','\\\\').replace('\r','\\r').replace('\n','\\n').replace('\t','\\t')
 chunks = [[] for _ in range(K)]; names = [[] for _ in range(K)]
 ci = 0
+pieces = []
 for k in order:
+    L = g[k]
+    if len(L) <= SIZE: pieces.append((k, L))
+    else:
+        for j in range(0, len(L), SIZE): pieces.append((f'{k}[{j//SIZE+1}]', L[j:j+SIZE]))
+for k, L in pieces:
     if ci >= K: break
-    if chunks[ci] and len(chunks[ci]) + len(g[k]) > SIZE:
+    if chunks[ci] and len(chunks[ci]) + len(L) > SIZE:
         ci += 1
         if ci >= K: break
-    chunks[ci] += g[k]; names[ci].append(f'{k}:{len(g[k])}')
+    chunks[ci] += L; names[ci].append(f'{k}:{len(L)}')
 for i, c in enumerate(chunks, 1):
     json.dump([r['id'] for r in c], open(f'{SP}\\c{i}_ids.json', 'w'))
     with open(f'{SP}\\c{i}.txt', 'w', encoding='utf-8') as f:
