@@ -23,4 +23,5 @@ for k in order:
     if out and len(out) + len(g[k]) > n: break
     out += g[k]; used.append(f'{k}:{len(g[k])}')
 print(f'# remaining {len(todo)} lines in {len(g)} groups; this batch {len(out)} lines: ' + ' '.join(used), file=sys.stderr)
-for r in out: print(f"{r['id']}\t{esc(r['en'])}")
+json.dump([r['id'] for r in out], open(r'C:\Users\sabaw\AppData\Local\Temp\claude\s\431564105661\scratchpad\batch_ids.json','w'))
+for i, r in enumerate(out, 1): print(f"{i}\t{esc(r['en'])}")
