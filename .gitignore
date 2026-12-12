@@ -1,0 +1,20 @@
+# whitelist: ignore everything, then allow only project sources
+/*
+!/.gitignore
+!/README.md
+!/GLOSSARY.md
+!/build_dist.sh
+!/scripts/
+!/installer/
+!/bundletool/
+!/translations/
+!/dist/
+scripts/__pycache__/
+scripts/4
+scripts/survey.txt
+installer/target/
+bundletool/obj/
+bundletool/out/
+bundletool/thai_*.txt
+dist/*/backup/
+dist/*/*.exe

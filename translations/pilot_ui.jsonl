@@ -1,0 +1,132 @@
+{"id": "d527bf3db3dc", "tr": "Masuk"}
+{"id": "bfac50d6424b", "tr": "Kredit"}
+{"id": "f83b6fe3aebf", "tr": "Keluar"}
+{"id": "5a0e1818803b", "tr": "Gateway"}
+{"id": "84add5b29527", "tr": "Email"}
+{"id": "8be3c943b160", "tr": "Kata Sandi"}
+{"id": "c9aa3c36b614", "tr": "Ingat Saya"}
+{"id": "eff4fd865f1a", "tr": "Buat Akun"}
+{"id": "f8238084e6e3", "tr": "Buka halaman pembuatan akun di browser"}
+{"id": "f2c607c8caf4", "tr": "Lupa Kata Sandi"}
+{"id": "62e45109f3d6", "tr": "Buka halaman pemulihan kata sandi di browser"}
+{"id": "6b68e9797399", "tr": "Ping"}
+{"id": "8349cc11c8e4", "tr": "{0}ms"}
+{"id": "e2ad98db604e", "tr": "Pilih Gateway Otomatis"}
+{"id": "5ae241da0f1c", "tr": "Mencari Gateway..."}
+{"id": "5ed3c554a9c0", "tr": "{0} (Dipilih otomatis)"}
+{"id": "c3e0f8e9a4f2", "tr": "Level {1} {0}"}
+{"id": "8a985dad015a", "tr": "Lanjutkan Permainan"}
+{"id": "f117d70193ec", "tr": "Toko Microtransaction"}
+{"id": "9a29bd236196", "tr": "Keluar ke Layar Masuk"}
+{"id": "b312dd3e22a8", "tr": "Keluar ke Pemilihan Karakter"}
+{"id": "79b7dd6b4fe3", "tr": "Keluar dari Path of Exile"}
+{"id": "d9c203241046", "tr": "Bangkit di Checkpoint"}
+{"id": "61e90f3fa237", "tr": "Menghubungkan ke server login..."}
+{"id": "f75df35ed200", "tr": "Pilih Gateway..."}
+{"id": "f959f64ccf0c", "tr": "Kesalahan Login"}
+{"id": "e571d4930f7b", "tr": "Koneksi Terputus Tidak Normal"}
+{"id": "771e05f27b99", "tr": "Terputus"}
+{"id": "2cfdd4570c66", "tr": "Akun Dibuka"}
+{"id": "141f950c53b8", "tr": "Menghubungi Server..."}
+{"id": "66f3ac752248", "tr": "Mengunduh..."}
+{"id": "5b4cb87dc451", "tr": "Berita tidak tersedia."}
+{"id": "c6d57017bf3c", "tr": "Anda harus memilih gateway sebelum bisa masuk."}
+{"id": "0a18a28ab833", "tr": "Mengautentikasi pengguna..."}
+{"id": "6f3cbc159fcc", "tr": "Gagal memuat file detail login."}
+{"id": "82d9c43c3023", "tr": "Gagal memuat file detail login.\r\nSilakan masukkan ulang kata sandi Anda."}
+{"id": "5c999dce4999", "tr": "Kredensial Kakao sudah kedaluwarsa."}
+{"id": "ce14477364d3", "tr": "Kredensial login Kakao Anda sudah kedaluwarsa. Silakan mulai ulang game dan masuk kembali."}
+{"id": "9832f48c9201", "tr": "Terautentikasi."}
+{"id": "b88aa9d73f07", "tr": "Akun berhasil dibuka.\r\nSekarang Anda bisa mencoba masuk lagi."}
+{"id": "bdea05f1b7a6", "tr": "Server belum online. Anda telah dimasukkan ke antrean untuk masuk saat server aktif."}
+{"id": "1628972506b4", "tr": "Server sedang penuh selagi kami menambah kapasitas."}
+{"id": "9c5e66dad484", "tr": "Ada {0} orang di depan Anda dalam antrean."}
+{"id": "31b8b67c7641", "tr": "[Detail Login Tersimpan]"}
+{"id": "b38e895a5164", "tr": "Ketik kata sandi Anda di sini..."}
+{"id": "fc6e55d5571a", "tr": "Steam: Masalah jaringan saat autentikasi"}
+{"id": "384e0ee89a88", "tr": "Steam: Terlalu banyak percobaan login"}
+{"id": "9b3f90bf6fa9", "tr": "Steam: Permintaan login ganda"}
+{"id": "e2221dbe981d", "tr": "Steam: Tidak terhubung ke Steam"}
+{"id": "b1828d2f5dbf", "tr": "Steam: Kesalahan tak terduga {0}"}
+{"id": "0b4a77faf798", "tr": "Steam: Tidak bisa mendapatkan tiket aplikasi terenkripsi"}
+{"id": "04af1c457529", "tr": "[Tampilkan Semua]"}
+{"id": "e0d73143de80", "tr": "Gabung"}
+{"id": "3ef9c941f97b", "tr": "Daftar dalam:"}
+{"id": "66e6870329be", "tr": "Mulai dalam: "}
+{"id": "3fdacae614fc", "tr": "Berakhir dalam:"}
+{"id": "97adfab65d89", "tr": "Daftar Sekarang!"}
+{"id": "a3c3fe8e77a4", "tr": "Sedang Berlangsung!"}
+{"id": "4e8131ca3794", "tr": "Keluar Akun"}
+{"id": "f6fdbe48dc54", "tr": "Hapus"}
+{"id": "6e157c5da441", "tr": "Buat"}
+{"id": "d266b3aec49c", "tr": "Memuat karakter..."}
+{"id": "1a9ca6a992fe", "tr": "Klik \"Buat\" untuk membuat karakter baru."}
+{"id": "f8fd81ca739e", "tr": "Filter League:"}
+{"id": "822eb9011fbd", "tr": "Pilih league dengan mengklik banner di bawah, lalu klik OK."}
+{"id": "d708e5cd318d", "tr": "Pilih class karakter dengan mengklik salah satu Exile."}
+{"id": "f2af3d83e074", "tr": "Masukkan nama {0} Anda. Ganti class dengan mengklik Exile lain."}
+{"id": "d3ad13c31cfb", "tr": "Belum Ada Class Dipilih"}
+{"id": "8c0cbd0d3f2d", "tr": "Karakter yang mati di Hardcore akan menjadi karakter softcore di league yang sesuai."}
+{"id": "af987dca8c3c", "tr": "Hardcore"}
+{"id": "c15e6e14e10f", "tr": "Menunggu Respons..."}
+{"id": "80d7db194152", "tr": "Karakter Hardcore"}
+{"id": "24824067d184", "tr": "[Masukkan kata sandi league di sini]"}
+{"id": "3ebc31d4a42a", "tr": "Challenge League"}
+{"id": "9c81aaf0ea05", "tr": "Challenge league ini adalah tempat ideal untuk bermain Path of Exile dengan ekonomi yang baru. Anda bisa menyelesaikan tantangan untuk memenangkan hadiah."}
+{"id": "b748f72535aa", "tr": "Challenge league baru segera dimulai! Cek situs resmi untuk informasi lebih lanjut saat dirilis."}
+{"id": "0bf4e4ec312a", "tr": "Khusus PvP"}
+{"id": "13c53034ff0b", "tr": "Hardcore Baru\nChallenge League\nSegera Hadir"}
+{"id": "68d6b04a8224", "tr": "Challenge League Baru\nSegera Hadir"}
+{"id": "59031e6ccebd", "tr": "Challenge League Baru\nHadir Desember"}
+{"id": "29cfe4842944", "tr": "Hardcore Baru\nChallenge League\nHadir Desember"}
+{"id": "a0bb37b323cf", "tr": "Klik di sini untuk memindahkan akun Anda ke server global."}
+{"id": "279e266e997b", "tr": "Solo Self-Found"}
+{"id": "ac2a40dc2eef", "tr": "Mode opsional ini menonaktifkan trade dan party untuk karakter ini. Anda bisa mengubahnya kembali menjadi karakter biasa kapan saja."}
+{"id": "c4fa7d5df8de", "tr": "Verifikasi Akun"}
+{"id": "69488403a99d", "tr": "Class Spesial!"}
+{"id": "4654811a777e", "tr": "Pindah ke League {0}"}
+{"id": "21b6ccd48172", "tr": "Gagal mendapatkan otorisasi login Kakao"}
+{"id": "3a8678069506", "tr": "Pindah ke League dasar"}
+{"id": "fd1c43a02c00", "tr": "League ini telah berakhir. Karakter akan bisa dimainkan di league induk sebentar lagi."}
+{"id": "53d1153028de", "tr": "Epic: Masalah jaringan saat autentikasi"}
+{"id": "18f928c33d9b", "tr": "Epic: Terlalu banyak percobaan login"}
+{"id": "ebe75cdeb8c0", "tr": "Epic: Permintaan login ganda"}
+{"id": "4e9553b63b46", "tr": "Epic: Tidak terhubung ke Epic"}
+{"id": "657f4bc1f6b2", "tr": "Epic: Kesalahan tak terduga {0}"}
+{"id": "f94dc51082ea", "tr": "Epic: Tidak bisa mendapatkan kode pertukaran"}
+{"id": "646bf422300c", "tr": "Anda tidak punya karakter di league yang dipilih"}
+{"id": "6c579a6383db", "tr": "Karakter Ruthless"}
+{"id": "922b299ac42e", "tr": "Ruthless adalah pengalaman bermain yang sangat berbeda dengan item yang sangat langka. Anda yakin ingin membuat karakter Ruthless?"}
+{"id": "abbd23fbf8a3", "tr": "Karakter Hardcore Ruthless"}
+{"id": "70a24f5ec492", "tr": "Ketik nama karakter Anda di sini..."}
+{"id": "509b67fe5cef", "tr": "Anda yakin ingin bangkit di Checkpoint terakhir?\r\nProgres area akan direset."}
+{"id": "837f6d108d64", "tr": "Yakin keluar ke Pemilihan Karakter?"}
+{"id": "ae215c4be7a9", "tr": "Yakin keluar dari Path of Exile?"}
+{"id": "630f4c61f2f2", "tr": "Tekan {0} untuk info SKILL, BUFF, dan DEBUFF."}
+{"id": "259b4137a34b", "tr": "Yakin keluar ke Pemilihan Karakter?\r\nKedua pemain akan dikeluarkan dari game."}
+{"id": "58b338904b98", "tr": "Yakin keluar dari Path of Exile?\r\nKedua pemain akan dikeluarkan dari game."}
+{"id": "85dfa32c97d8", "tr": "Akun"}
+{"id": "7d56dec2c761", "tr": "Untuk masuk, Anda harus membuat akun Path of Exile terlebih dahulu."}
+{"id": "369df07b453a", "tr": "Untuk masuk dengan Steam, Anda harus membuat akun Steam Path of Exile terlebih dahulu."}
+{"id": "65f8df3908f6", "tr": "Untuk masuk dengan Epic, Anda harus membuat akun Epic Path of Exile terlebih dahulu."}
+{"id": "56e24afe5b2b", "tr": "Untuk masuk dengan profil XBOX network, Anda harus membuat akun Path of Exile XBOX network terlebih dahulu."}
+{"id": "f04c1c2d8cf8", "tr": "Untuk masuk, Anda harus membuat akun Path of Exile dengan akun PlayStation<font:'quikhand'>{®} Anda terlebih dahulu."}
+{"id": "9825df44591a", "tr": "Hubungkan Akun"}
+{"id": "7563b87abbeb", "tr": "Masuk dengan menghubungkan akun Path of Exile yang sudah ada."}
+{"id": "0e4fd3eb3c1a", "tr": "Masuk dengan menghubungkan akun Path of Exile yang sudah ada ke Steam."}
+{"id": "de371c2efed2", "tr": "Masuk dengan menghubungkan akun Path of Exile yang sudah ada ke Epic."}
+{"id": "7140cd7c8d4a", "tr": "Masuk dengan menghubungkan akun Path of Exile yang sudah ada ke profil XBOX network."}
+{"id": "6602c9198eb0", "tr": "Masuk dengan menghubungkan akun Path of Exile yang sudah ada ke akun PlayStation<font:'quikhand'>{®} Anda."}
+{"id": "96541b700714", "tr": "<fg:rgb(255,0,0)>{Ini akan menampilkan tautan autentikasi di layar.}"}
+{"id": "355bcc577d71", "tr": "Selesai"}
+{"id": "94c2192483c1", "tr": "Untuk masuk dengan Kakao, Anda harus membuat akun Kakao Path of Exile terlebih dahulu."}
+{"id": "58d9af627ed2", "tr": "Masuk dengan menghubungkan akun Path of Exile yang sudah ada ke Kakao."}
+{"id": "7e66ad934896", "tr": "Early Access"}
+{"id": "f3f7e44d0b94", "tr": "Akun Anda tidak memiliki akses ke Early Access Path of Exile 2. Tukarkan kunci Early Access di situs kami atau beli akses sekarang."}
+{"id": "7c87997d8b9b", "tr": "Beli akses"}
+{"id": "12bc62403791", "tr": "Lihat catatan patch"}
+{"id": "5d79357b7498", "tr": "Ada patch yang harus Anda perbarui. Silakan mulai ulang Path of Exile."}
+{"id": "10181591e011", "tr": "Terputus karena game ditangguhkan: ingin melanjutkan bermain dari posisi terakhir?"}
+{"id": "b3bd0b5a7049", "tr": "Lanjutkan"}
+{"id": "9e4d06a744a7", "tr": "Catatan Patch"}
+{"id": "e9e9b14ba329", "tr": "Lihat kredit"}
