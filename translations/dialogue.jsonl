@@ -2772,3 +2772,523 @@
 {"id": "918668429800", "tr": "Kalau kau tidak setidaknya <i>{sedikit} takut, aku akan curiga ada yang salah denganmu. Sebaiknya tinggal saja, kataku."}
 {"id": "88700ae23b76", "tr": "Mungkin ide bagus. Tapi tetap saja... aku sudah gatal oleh rasa penasaran!"}
 {"id": "52e61e56ec62", "tr": "Bagaimana kau tahu?"}
+{"id": "c631ef84952b", "tr": "Tak perlu dibungkus untukmu, kurasa."}
+{"id": "1332092a01da", "tr": "Tak perlu dibungkus untukmu, kurasa?"}
+{"id": "92d01639ff14", "tr": "Kita berdua untung."}
+{"id": "6e3bbebbb19b", "tr": "Kesepakatan bagus."}
+{"id": "a6a0ce9031e0", "tr": "Semoga membantu."}
+{"id": "63d711cfe206", "tr": "Semoga ini membantu."}
+{"id": "19b809dd01ae", "tr": "Nah, silakan."}
+{"id": "a74c2ea81854", "tr": "Anggap dirimu sudah dibekali dan diperlengkapi."}
+{"id": "06cfe773a306", "tr": "Kau akan memakainya dengan sungguh-sungguh, kuharap?"}
+{"id": "162ca600d715", "tr": "Aku Rog. Aku ahli logistik dan perencanaan. Aku tak tahu bagaimana kau bisa bertahan sendirian di sini, tapi akan kubantu semampuku dengan keahlian suplaiku! Dari belakang. Jauh dari pertempuran."}
+{"id": "afe4fb2fefdc", "tr": "Aku Rog. Tujen bilang kau akan datang ke sini! Katanya kau terpelajar, berambisi. Kau akan berjuang demi kebenaran, aku yakin. Aku ahli logistik dan perencanaan, jadi senang membantumu dengan keahlian suplaiku. Mau lihat beberapa penawaranku?"}
+{"id": "071c064fd59a", "tr": "Aku Rog. Gwennen bilang kau akan datang ke sini! Katanya gerakanmu lumayan. Kau tipe pria yang menghadapi monster dengan keberanian dan keahlian, ya? Aku sendiri lebih suka menghindari pertarungan. Benua ini penuh bahaya. Aku ahli logistik dan perencanaan, jadi senang mendukung pertarunganmu dengan keahlian suplaiku. Mau lihat beberapa penawaranku?"}
+{"id": "6b19cb3790b6", "tr": "Halo!"}
+{"id": "dc5f5d1aa27c", "tr": "Bisa kutingkatkan ini kalau kau mau..."}
+{"id": "05ecddfd22fc", "tr": "Mau upgrade dengan biaya kecil?"}
+{"id": "a7e398117667", "tr": "Kurasa aku bisa mengelupas sebagian cat ini dengan pisauku..."}
+{"id": "9179404e5cb8", "tr": "Mungkin merah lebih cocok untukmu? Akan kuhancurkan sedikit jantung Thornwolf kering dan kuoleskan bubuknya."}
+{"id": "8047d567c480", "tr": "Perlu sedikit hijau di sini? Aku punya asam langka yang kuperhatikan berefek pada perlengkapan aneh di alam ini."}
+{"id": "e4b6d527c7ab", "tr": "Ini akan lebih bagus dengan percikan biru. Aku punya artefak mekanik kecil satu-satunya yang bisa melakukan pekerjaan itu."}
+{"id": "8a44a7de4b34", "tr": "Bagaimana kalau kita tambah socket? Kau mungkin dapat lebih banyak tempat untuk gem terlarang yang mengerikan itu!"}
+{"id": "b60a7e852fb7", "tr": "Ada sekotak rahang Feasting Horror di sini. Tak yakin soal 'vintage'-nya, tapi mungkin cocok untukmu."}
+{"id": "123ec138c5ce", "tr": "Yang ini perlu dirombak total. Coba cari yang lebih baik?"}
+{"id": "b417a5eeefc8", "tr": "Seperti kata orang, kau hanya hidup sekali! Ambil risiko!"}
+{"id": "6267e51545a7", "tr": "Ini hari keberuntunganmu, Exile!"}
+{"id": "b79dcea2f2ae", "tr": "Biar kuhantam ujung belakang benda ini dengan palu berukir runeku. Tak mungkin lebih buruk, kan?"}
+{"id": "70ab04d79ed3", "tr": "Firasatku, kalau kuhantam ujung depan benda ini, aku bisa mengacak sedikit enchantment-nya."}
+{"id": "d01d1e1b63d1", "tr": "Rune kecil yang terukir bisa memberi efek menguntungkan di sini."}
+{"id": "dfa7932820cb", "tr": "Beberapa rune kecil di tempat yang tepat bisa bekerja ajaib di sini."}
+{"id": "e65c46e519f4", "tr": "Yang ini agak penyok. Bisa kucoba perbaiki, tapi aku bukan pandai besi."}
+{"id": "ef1945fd38ef", "tr": "Rune nullifikasi yang diterapkan dengan hati-hati bisa meningkatkan kualitas keseluruhan produk ini."}
+{"id": "47f4c6a4b8b1", "tr": "Yang ini cukup berantakan. Mau kuukir beberapa rune nullifikasi di atasnya?"}
+{"id": "60a3bf0cef80", "tr": "Sesuatu yang menarik terjadi saat kau meneteskan darah Golden Chimeral ke perlengkapan..."}
+{"id": "8af31f55f8f3", "tr": "Aku baru menerima kiriman penuh darah Golden Chimeral yang langka. Mau 'go for gold', bisa dibilang begitu?"}
+{"id": "5cff83fdc2f3", "tr": "Pernah meneteskan darah Black Chimeral ke perlengkapan? Aku pernah. Sepadan, percayalah."}
+{"id": "9900fc886ca7", "tr": "Aku punya satu vial penuh darah Black Chimeral hari ini. Bisa berujung sangat baik untukmu."}
+{"id": "abe1ebff871f", "tr": "Aku suka kau, Exile. Makanya kutawarkan kesepakatan premium, hanya untuk pelanggan favoritku. Jangan tanya bagaimana aku melakukannya!"}
+{"id": "7f6fefa20d7c", "tr": "Kau seorang investor. Aku bisa tahu. Kau punya mata untuk keuntungan jangka panjang. Tertarik?"}
+{"id": "edd92bea48fd", "tr": "Salah satu kontak lokalku menemukan debu katalitik, tapi ia mati dalam perjalanan pulang, jadi aku tak tahu jenisnya. Mau coba memperbaiki perhiasanmu? Tak mungkin merusaknya... kurasa."}
+{"id": "52dd48998326", "tr": "Dannig bilang aku harus menawarkan yang lebih mahal. Jangan salahkan aku, salahkan dia. Ini cuma pekerjaan. Bagaimana, <i>{kawan?}"}
+{"id": "b1296f546ae6", "tr": "Aku punya minyak eksotis yang hampir basi. Memakainya di sini dengan murah lebih baik daripada terbuang. Tertarik?"}
+{"id": "3f82f2cc8f58", "tr": "Aku selalu punya lebih banyak."}
+{"id": "62047d588bec", "tr": "Kau mau kesepakatan premium, rupanya."}
+{"id": "861533018f51", "tr": "Sedikit stok lagi."}
+{"id": "0a392ba94669", "tr": "Akan kubuatkan patung kecil dirimu dari besi tua ini."}
+{"id": "adb828318b91", "tr": "Kau masih hidup!"}
+{"id": "8e501943edb0", "tr": "Ada satu lagi untukmu!"}
+{"id": "baca30d74dc2", "tr": "Aku punya satu lagi untukmu!"}
+{"id": "8cdfe1b24493", "tr": "Cepat, ada monster di sekitar!"}
+{"id": "9ad300ef7c55", "tr": "Akan kuledakkan, tunggu!"}
+{"id": "3cdb9d97f31e", "tr": "Ada yang tekan detonatornya!"}
+{"id": "a2d6ee4ad36b", "tr": "Tempat bagus!"}
+{"id": "d3bad4fe17c8", "tr": "Monster menunggu di sana..."}
+{"id": "6cbc31e487c5", "tr": "Aku akan mundur dari yang itu."}
+{"id": "ece6224da58d", "tr": "Itu akan membangunkan orang mati."}
+{"id": "e435a4f45afa", "tr": "Semoga kau tahu apa yang kau lakukan!"}
+{"id": "9b0c4e645e6c", "tr": "Sepertinya berisiko!"}
+{"id": "462eaa3be7b1", "tr": "Kau yakin dengan penempatan itu?"}
+{"id": "0377e4cf2457", "tr": "Apa kau yakin dengan penempatan itu?"}
+{"id": "a4115fda943c", "tr": "Aku penasaran apa yang akan kau temukan..."}
+{"id": "9e4d5538f44a", "tr": "Ya, kejar hartanya!"}
+{"id": "43eb2e0effc1", "tr": "Semoga kau menemukan patung-patung kuno!"}
+{"id": "51fdd024bbb6", "tr": "Semoga kau menemukan patung-patung kuno."}
+{"id": "d6e9690acd60", "tr": "Itu semuanya."}
+{"id": "876e3aec95ef", "tr": "Saatnya meledakkan?"}
+{"id": "1d59aef12a4c", "tr": "Tidak!"}
+{"id": "5523c610c84c", "tr": "Menjauh!"}
+{"id": "b1a2c392bdb7", "tr": "Tolong aku!"}
+{"id": "0f75bdfd6dec", "tr": "Jangan sentuh aku!"}
+{"id": "21cfabd701ce", "tr": "Kau mungkin akan bertemu Dannig berikutnya. Akan kuberi tahu dia tentangmu."}
+{"id": "4381a1484ec5", "tr": "Ia sahabat paling setia yang bisa kau temukan. Ia tak akan mengakuinya, tapi semua bekas luka dan cederanya akibat menerjang pukulan demi salah satu dari kami. Seharusnya Gwennen sudah setengah tercabik, dan aku kehilangan satu kaki... tapi Tujen melompat di antara. Aku hanya merasa cukup aman bekerja karena ia ada."}
+{"id": "753b7fc579f4", "tr": "Ia tak akan pernah berbohong padamu, Exile. Terserah kau menafsirkannya."}
+{"id": "57790bf357f9", "tr": "Pemimpin karismatik kami layak atas posisinya. Ia di depan, memimpin. Aku lebih suka mendukung dari jarak aman, dan ia, orang hebat itu, membiarkanku. Aku sudah ikut cukup banyak quest dan kampanye, dan mereka terus mencoba mempersenjataiku dan melatihku bertarung, bilang itu satu-satunya cara aku bisa terkenal... tapi aku bercita-cita menjadi supplymaster terkenal pertama di dunia. Si Rog itu, kata mereka, ia membawa makanan, minuman, dan perlengkapan begitu cepat dan konsisten, sampai para prajurit di kedua pihak takjub dan membantu memenangkan hari. Dannig bilang ini mimpi yang layak dikejar. Ia teman yang baik."}
+{"id": "9085e10e4e7b", "tr": "Oh... aku... tolong jangan tanya soal dia. Ia Raja Kalguur, dan ada kehormatan dan tingkat penghormatan yang pantas baginya... kalau kita membicarakannya. Kalau kita tak menghormatinya... <i>{ia akan tahu.}"}
+{"id": "d1ceaa51ab4c", "tr": "Aku terikat kehormatan untuk mengetahui nasib Uhtred dan Order of the Chalice. Akan kutukar dengan relik apa pun yang kau temukan dengan tanda dan rune mereka. Mereka adalah imam utama dan tarekat keagamaan yang ikut dalam kapal-kapal pertama ke Wraeclast. Mereka menafsirkan bintang dan cara kerja kekuatan misterius, seperti alkimia, mesin, dan rune. Aku selalu ingin bergabung dengan Order. Aku suka membayangkan menghabiskan hari-hariku terpencil di laboratorium melakukan penelitian."}
+{"id": "b9e6e2179352", "tr": "Ribuan tahun lalu, kabar terakhir yang kembali ke tanah air menggambarkan Uhtred dengan sangat negatif. Ada yang menyebutnya pengkhianat, tapi detailnya minim dan kacau. Aku di sini untuk membersihkan namanya... atau menghukumnya. Kebenaran di atas segalanya."}
+{"id": "c09bd72d9dbe", "tr": "Kedengarannya Uhtred memang pengkhianat, tapi kurasa ceritanya belum lengkap. Sebelum mengirim kabar ini ke tanah air, maukah kau mencari tahu sisanya, Exile? Ini... hal penting bagiku."}
+{"id": "341fd117b67e", "tr": "Uhtred akhirnya diistirahatkan? Aku mengerti. Setidaknya kita mengakhiri penderitaan salah satu pahlawan kuno kita. Aku keturunan Owen, putra yang dikirim Uhtred demi keselamatan, jadi hatiku lega mengetahui salah satu leluhurku tidak lagi menderita di kegelapan."}
+{"id": "820e205efc9b", "tr": "Jika Uhtred tidak memiliki Triskelion Flame, maka ia bukan pengkhianat. Ia melakukan banyak tindakan meragukan, memang, tapi dari yang kulihat, semua dilakukan demi alasan yang benar. Akan kukirim apa yang telah kau kumpulkan ke tanah air agar namanya dihormati, bukan dicemooh.\r\n\r\nTerima kasih, kawan. Kau telah menerangi sepotong sejarah kami... sejarahku, sebenarnya. Aku keturunan Owen, putra yang dikirim Uhtred demi keselamatan. Kau telah membersihkan noda hitam pada garis keturunan kami. Ini mungkin mengubah keseimbangan kekuasaan di tanah air..."}
+{"id": "bddd6d2c270e", "tr": "Dannig bilang kau bertemu Olroth dan mengalahkannya bersama! Pertempuran untuk zaman, tak diragukan!\r\n\r\nNamun, aku masih bingung. Jika Uhtred tak punya Triskelion Flame, maka Olroth pasti yang mencurinya. Dannig bersikeras Flame itu tidak bersama Olroth, jadi... siapa yang mengambilnya? Siapa yang membakar kapal-kapal dan berlayar pergi pada hari nahas terakhir itu? Ada yang janggal. Aku tak suka perasaan ini, Exile. Ini meninggalkan firasat buruk bahwa ada seseorang—atau <i>{sesuatu}—yang bergerak melalui peristiwa ini tanpa meninggalkan jejak... itu mengingatkanku bahwa kita hanya punya serpihan kecil gambaran sebenarnya, dan sejarah kita hanyalah apa yang kita ceritakan satu sama lain. Kita belum menemukan <i>{kebenaran}, hanya <i>{sebuah} kebenaran, dan aku merasa goyah dan terasing dari leluhurku.\r\n\r\nYang bisa kita lakukan hanyalah terus maju, kawanku."}
+{"id": "f1f80f80d808", "tr": "Tawaran kita tetap berlaku."}
+{"id": "5c561e21af1c", "tr": "Tetap selamat!"}
+{"id": "9ecf3a70d11a", "tr": "Bagaimana kalau kulempar Regal Orb ke ini?"}
+{"id": "72faa55dca17", "tr": "Benda ini bisa jauh lebih berguna."}
+{"id": "d192bebd1cea", "tr": "Yang ini punya potensi!"}
+{"id": "dabcbc2d07b9", "tr": "Dengan insentif yang tepat, aku bisa mengerjakan ini lebih jauh."}
+{"id": "1846b6b3ab7d", "tr": "Ini bisa menahan satu atribut lagi, kalau kau mau."}
+{"id": "2a0a7b88bd8a", "tr": "Ups! Ada bagian yang lepas, mau kupasang kembali?"}
+{"id": "aec1f6f79e7c", "tr": "Benda ini bisa menampung satu atribut lagi, kalau kau mau."}
+{"id": "1072e89c35b5", "tr": "Aku suka kau. Makanya kutawarkan kesepakatan premium, hanya untuk pelanggan favoritku. Jangan tanya bagaimana aku melakukannya!"}
+{"id": "737ed815eb72", "tr": "Saat ini aku punya layanan khusus... dengan harga yang pas."}
+{"id": "2fe1ed1e95fb", "tr": "Benda ini sangat bisa ditingkatkan!"}
+{"id": "0f8ee84b9b5b", "tr": "Bisa kuberi beberapa ketukan lagi pada yang ini."}
+{"id": "593892b46074", "tr": "Bagaimana kalau kuketuk keluar penyok-penyok kecil itu?"}
+{"id": "e4cff2ad70ef", "tr": "Mau lihat?"}
+{"id": "ab5960ecae6e", "tr": "Mari lihat sampah apa yang bisa kita ubah jadi harta."}
+{"id": "1d3e3757edf0", "tr": "Siap untuk crafting?"}
+{"id": "8f60583647aa", "tr": "Apa stok hari ini, tanyamu? Nah, lihat!"}
+{"id": "ae6d84c2d44d", "tr": "Ini contoh bahan yang kita punya."}
+{"id": "4660d3f8c515", "tr": "Bisa kuukir bagian yang tak kita inginkan."}
+{"id": "ca898594c2e9", "tr": "Ada bagian tersisa di yang ini, ya?"}
+{"id": "c3c1ee6354b8", "tr": "Bagaimana kalau kita buang bagian depan ini dan mulai ulang?"}
+{"id": "b80efcb81dce", "tr": "Kurasa kita bisa lebih baik kalau mulai dari awal di bagian depan."}
+{"id": "ac43c4c99e97", "tr": "Mari kita potong ini jadi dua, bisa dibilang begitu."}
+{"id": "46f3a513e787", "tr": "Kita bisa buang bagian belakang dan mulai ulang."}
+{"id": "1df5b8147931", "tr": "Mari mulai dari awal di bagian belakang ini."}
+{"id": "a7b73f1fc6c2", "tr": "Kita bisa menggosok beberapa atribut pada ini."}
+{"id": "1f5a925c1339", "tr": "Ada sedikit ketidakstabilan pada benda ini yang bisa kita manfaatkan."}
+{"id": "50beae82bb03", "tr": "Jika kuhancurkan jantung Thornwolf kering, bubuknya punya efek menarik."}
+{"id": "7e7cc22080f3", "tr": "Membersihkan karat mungkin mengungkap kilau di baliknya."}
+{"id": "7f521dcc3e85", "tr": "Hmm, kurasa kita bisa lebih baik di satu tempat tertentu."}
+{"id": "5fb7617bfe42", "tr": "Yang itu masih bisa diubah."}
+{"id": "8084e55f9c83", "tr": "Mari oleskan pasta jantung Thornwolf yang dihancurkan, dan lihat apa yang terjadi."}
+{"id": "eb905f619914", "tr": "Aku punya sedikit persediaan asam langka yang bisa berefek menarik pada ini."}
+{"id": "6187dc933de4", "tr": "Kita bisa mencoba hasil keseluruhan yang lebih baik dengan ini."}
+{"id": "df5d2d262c12", "tr": "Firasatku, kalau kuhantam ujung depan benda ini, aku bisa mengacak sedikit atributnya."}
+{"id": "ad5fa4dd331f", "tr": "Aku punya simpanan khusus darah Golden Chimeral langka di sini. Mau 'go for gold', bisa dibilang begitu?"}
+{"id": "86b093320c8e", "tr": "Bisa kurenovasi bagian depannya sedikit."}
+{"id": "66ac32a98a51", "tr": "Matamu jeli."}
+{"id": "dde5be37a301", "tr": "Nah, di mana tadi kuletakkan peti-peti itu?"}
+{"id": "145679e652dc", "tr": "Tak boleh menghabiskan persediaanku!"}
+{"id": "971bac1cb483", "tr": "Senang menunjukkan semua daganganku."}
+{"id": "f09a76606ed6", "tr": "Bagian belakang perlu sedikit direnovasi."}
+{"id": "e286a6bd6009", "tr": "Itu akan menjagamu aman."}
+{"id": "db34515af246", "tr": "Itu body armour yang hebat!"}
+{"id": "41edbcbe8b6b", "tr": "Aku cukup bangga dengan body armour itu."}
+{"id": "29b5dcc2095f", "tr": "Jarang melihat pelindung dada seperti itu, kan?"}
+{"id": "4d1691903a19", "tr": "Sepatu bot itu bergaransi Rog."}
+{"id": "30088fcf71a8", "tr": "Untung ukurannya pas."}
+{"id": "97ccc6af4170", "tr": "Sarung tangan itu pas sekali!"}
+{"id": "2515972d8426", "tr": "Setidaknya, itu akan menghangatkan tanganmu."}
+{"id": "3d06f46fc471", "tr": "Kau tampak gagah memakai itu!"}
+{"id": "dd287cf87732", "tr": "Investasi bagus! Kalau kepala tak terlindungi, apa kau benar-benar punya apa-apa?"}
+{"id": "6379541c68f5", "tr": "Tekanan yang tepat bisa memeras sedikit lebih banyak dari benda ini."}
+{"id": "3b9613b07268", "tr": "Aku melihat peluang untuk meningkatkan benda ini."}
+{"id": "399e163e9e70", "tr": "Uh, agak rumit. Sulit dijelaskan. Kau akan segera tahu lebih banyak. Kuharap tak apa kalau aku minta kau percaya pada kami dulu."}
+{"id": "8adf18885112", "tr": "Oh, kau rupanya! Um, bukan berarti kita saling kenal... senang bertemu, kawan! <continue>Aku Rog. Aku ahli logistik dan perencanaan. Aku tak tahu bagaimana kau bisa bertahan sendirian di sini, tapi akan kubantu semampuku dengan keahlian suplaiku! Dari belakang. Jauh dari pertempuran."}
+{"id": "cdd5d0e1abd1", "tr": "Ini mungkin agak perih!"}
+{"id": "607652d44d97", "tr": "Diam dulu sekarang!"}
+{"id": "6e0744c1576f", "tr": "Mereka semua mati, pada akhirnya!"}
+{"id": "d468690df941", "tr": "Satu tetes saja cukup!"}
+{"id": "3926b37fb141", "tr": "Pembusukan akan melahapmu!"}
+{"id": "9d9d35f348f1", "tr": "Bisa!"}
+{"id": "97301b960dd4", "tr": "Perlawananmu hanya menyebarkan racun!"}
+{"id": "33e3c0ba7d2b", "tr": "Tincture tak akan menyelamatkanmu!"}
+{"id": "9a069f4faac0", "tr": "Flask-mu itu tak akan menyelamatkanmu!"}
+{"id": "ca9bec8e0d3f", "tr": "Racunku akan menyembuhkan dagingmu!"}
+{"id": "9ef4dfa361b0", "tr": "Satu serangga lagi terjebak di jaringku..."}
+{"id": "3336fbdec4c1", "tr": "Pembuluh darahmu akan menghitam, satu per satu!"}
+{"id": "cfb181c6bb0c", "tr": "Katakan, menurutmu berapa lama kau akan bertahan?"}
+{"id": "84a6d515cb78", "tr": "Sains menuntut subjek uji."}
+{"id": "eb198fb99c0a", "tr": "Aku penasaran - kau akan kejang atau ambruk lebih dulu?"}
+{"id": "d299e32d8098", "tr": "Mari uji resistansimu, ya?"}
+{"id": "65229cf53941", "tr": "Dimulai dengan geli... lalu jeritan dimulai."}
+{"id": "44fdd1ce5e68", "tr": "Rasa sakitmu akan indah."}
+{"id": "f2936f679bff", "tr": "Bahkan spell-mu tak bisa memperlambat racunku."}
+{"id": "3bb9d73887f1", "tr": "Biar kutunjukkan bagaimana ranger sejati memakai racun."}
+{"id": "a0b30b741c27", "tr": "Bahkan tubuh terkuat pun tunduk pada kimia."}
+{"id": "cd2961640891", "tr": "Masalah keahlian, rupanya. Tak apa."}
+{"id": "fe4a3eb6dec5", "tr": "Darahmu sendiri berbalik melawanmu."}
+{"id": "27d43341c10e", "tr": "Saat mereka merasakan sengatanku, sudah terlalu terlambat."}
+{"id": "e6b568795450", "tr": "Mainan anak-anak."}
+{"id": "d806ae53f1dd", "tr": "Segala sesuatu membusuk pada waktunya. Aku hanya mempercepat prosesnya."}
+{"id": "fe6c82834892", "tr": "Hasil tes darahmu akan... mencerahkan."}
+{"id": "79719835cbc1", "tr": "Racun itu sabar. Ia selalu menang, pada akhirnya."}
+{"id": "70779ba05811", "tr": "Reaksi buku teks."}
+{"id": "1ce86842750f", "tr": "Penerapan presisi - tak lebih, tak kurang."}
+{"id": "c63ddd13e379", "tr": "Kematian adalah satu-satunya obat."}
+{"id": "68bb68e8282c", "tr": "Semua koin di dunia tak bisa membelikanmu penawar."}
+{"id": "defd8bfa6c6e", "tr": "Tanpa spell, tanpa mantra—hanya kimia."}
+{"id": "63111b7cbfa5", "tr": "Kau mengutak-atik kekuatan tak terlihat—aku lebih suka sesuatu yang jauh lebih... nyata."}
+{"id": "9c84b3ba0bed", "tr": "Renly akan bertanya-tanya apa yang terjadi padamu."}
+{"id": "bc2d219d8a42", "tr": "Tak ada tempat bersembunyi!"}
+{"id": "ccaf40dd916f", "tr": "Aku hidup untuk ini!"}
+{"id": "3449e717b7f9", "tr": "Ya! Lawan balik!"}
+{"id": "710e5a3c8024", "tr": "Aku suka tantangan!"}
+{"id": "a11439a3d52a", "tr": "Sakit? Bagus."}
+{"id": "9a5c33ca6f2a", "tr": "Akan kubuat kau menjerit!"}
+{"id": "023e69b2c6b8", "tr": "Rasakan panahku!"}
+{"id": "ce4e12210b7d", "tr": "Menggeliatlah!"}
+{"id": "18da712e27ba", "tr": "Koyak! Cabik! Patahkan!"}
+{"id": "2c3711f340a1", "tr": "Lumpuhkan!"}
+{"id": "96fc69901c8c", "tr": "Tusuk!"}
+{"id": "d6d3a88bfdf9", "tr": "Coba lari. Ayo, coba."}
+{"id": "db286cf0bd78", "tr": "Apa ini? Mainan lain?"}
+{"id": "e1c94a7b8007", "tr": "Betapa indahnya jeritanmu nanti!"}
+{"id": "c9ea7a6bba08", "tr": "Kau akan menyesal datang ke sini..."}
+{"id": "2af0d56872e1", "tr": "Rasa sakit adalah penyama agung."}
+{"id": "9ea0ba439efe", "tr": "Mari lihat apakah kau masih setenang itu setelah aku selesai denganmu."}
+{"id": "f9b8ffcd174d", "tr": "Oh, lihat semua otot itu! Mari lihat apa yang ada di bawahnya."}
+{"id": "3ea04944b7b2", "tr": "Kulit yang begitu lembut. Aku penasaran seberapa mudah ia robek."}
+{"id": "4632483b8552", "tr": "Tanganmu merajut spell. Tanganku mencabik daging."}
+{"id": "9f13fb9a24b4", "tr": "Seorang Azmerian...? Tapi bukan dari zamanku..."}
+{"id": "60b4bc382512", "tr": "Pengemis, raja, tak masalah - mereka semua menjerit sama."}
+{"id": "59a20ac509d2", "tr": "Nah, nah... tak ada tandingan. Sayang sekali."}
+{"id": "72ee883bd462", "tr": "Dan tadi kukira kita bisa bermain berjam-jam."}
+{"id": "d76b07c1d0f6", "tr": "Ugh. Sia-sia saja."}
+{"id": "10ee99d8cfbd", "tr": "Hanya itu?"}
+{"id": "495036c11bb1", "tr": "Renungkan itu."}
+{"id": "7c965ffb8b2c", "tr": "Semua 'kedamaian batin' itu, dan kau tetap mati sambil menjerit."}
+{"id": "70e0af5d6feb", "tr": "Mencoba menyihirku, ya? Menggemaskan."}
+{"id": "abab555e7e86", "tr": "Apa gunanya spell saat tubuhmu mengkhianatimu?"}
+{"id": "d0784e309a66", "tr": "Semua kekuatan itu, dan tetap... begitu rapuh."}
+{"id": "8ba8faf149a6", "tr": "Apakah semua Azmeri dari zamanmu selemah dirimu?"}
+{"id": "f79d21a3b6d6", "tr": "Jangan paksa aku membunuhmu!"}
+{"id": "6d272d5a9c9f", "tr": "Menyerahlah!"}
+{"id": "c0d5fe8b63c3", "tr": "Letakkan senjatamu!"}
+{"id": "be8b3c8cf1a7", "tr": "Aku tak menikmati ini!"}
+{"id": "a0e51f23964c", "tr": "Akhiri kebodohan ini!"}
+{"id": "dffd380905ff", "tr": "Perlawanan adalah ilusi!"}
+{"id": "fa239e5aa31e", "tr": "Menyerahlah selagi kau bisa!"}
+{"id": "df1c9f5f0b33", "tr": "Masih ada waktu untuk pergi!"}
+{"id": "f7b7602f0f4d", "tr": "Jadi sampai ke sini..."}
+{"id": "5e6b83c3cb02", "tr": "Jangan cemas - akan kubuat ini cepat."}
+{"id": "5431d247b9eb", "tr": "Ini akan sakit hanya sebatas yang diperlukan."}
+{"id": "25383f0529f7", "tr": "Akan kulakukan... apa yang harus kulakukan..."}
+{"id": "b9f1b38b907a", "tr": "Jalan ini hanya berujung duka."}
+{"id": "218ddd1f38b5", "tr": "Jika memang harus, maka biarlah."}
+{"id": "f7b3e5b500fd", "tr": "Kekerasan adalah kegagalan... tapi aku tak akan jatuh."}
+{"id": "7d40015ac87e", "tr": "Aku merasakan begitu banyak kebencian di hatimu."}
+{"id": "1180cc70e9ce", "tr": "Kau masih bisa ditebus... tapi tidak seperti ini."}
+{"id": "7c6263754917", "tr": "Aku merasa kau pria terhormat. Jangan lakukan ini."}
+{"id": "585e926d6ddc", "tr": "Menyakitkan harus melawan salah satu dari bangsaku sendiri."}
+{"id": "2b6dabdb6c02", "tr": "Tak harus berakhir seperti ini."}
+{"id": "12772f2de784", "tr": "Ini tak harus berakhir dengan pertumpahan darah."}
+{"id": "d7f694f501a8", "tr": "Aku menyesal sampai begini."}
+{"id": "b72d3538e4d5", "tr": "Takdir itu kejam."}
+{"id": "6bee20f458b2", "tr": "Semoga kedamaian menemukan kita berdua pada waktunya."}
+{"id": "79599711dd07", "tr": "Maafkan aku..."}
+{"id": "02acdb1cd4b9", "tr": "Di kehidupan lain, kita mungkin sekutu... bahkan sahabat."}
+{"id": "81ad184ec811", "tr": "Tidak semua pertempuran dimenangkan dengan kekuatan semata..."}
+{"id": "c5502e3951c6", "tr": "Semoga kematian memberimu kedamaian yang kau tolak bagi orang lain."}
+{"id": "a1c397145dfb", "tr": "Belas kasih adalah tanda kebijaksanaan."}
+{"id": "ff1379880d3a", "tr": "Sungai tak melawan batu; ia hanya mengalir mengitarinya."}
+{"id": "13233ffa0704", "tr": "Tak bisa menangkapku!"}
+{"id": "64dc39d58910", "tr": "Tak bisa memukul yang tak terlihat!"}
+{"id": "f0cb7c13f5a9", "tr": "Ha! Hanya itu kemampuanmu?"}
+{"id": "f4d7306b90a5", "tr": "Aku bisa begini seharian!"}
+{"id": "74274f60871b", "tr": "Kau mempermalukan dirimu!"}
+{"id": "ef2548903170", "tr": "Harus lebih cepat dari itu!"}
+{"id": "20ce963c9985", "tr": "Terlalu mudah!"}
+{"id": "19eb55f1e39c", "tr": "Pfft. Aku pernah dapat yang lebih parah dari embusan angin."}
+{"id": "d40d0f8c4a30", "tr": "Terlalu lambat!"}
+{"id": "827e1940a055", "tr": "Meleset!"}
+{"id": "d7d912d7bcba", "tr": "Mengayun dan meleset!"}
+{"id": "13a1bc7afe98", "tr": "Ini tak akan lama."}
+{"id": "be0c0e5b1a4d", "tr": "Coba ikuti."}
+{"id": "0bfa034acf57", "tr": "Satu lagi? Ugh, baiklah, mari selesaikan ini."}
+{"id": "08ef8899be04", "tr": "Oh bagus, aku mulai bosan."}
+{"id": "e0bb3eeb4be5", "tr": "Kuharap kau lebih baik dari yang terakhir..."}
+{"id": "93bd307463c2", "tr": "Sepatah nasihat: jangan repot-repot."}
+{"id": "7509a217b0ac", "tr": "Tangkap aku kalau bisa!"}
+{"id": "d782c5eaac7c", "tr": "Ini pasti seru."}
+{"id": "d1190e5611ea", "tr": "Ini kontrak yang tak akan kau tagih."}
+{"id": "3f56e460f71e", "tr": "Gumpalan besar sepertimu? Tolonglah."}
+{"id": "da0a1fcb72c9", "tr": "Kau kira kau cepat? Aku lebih cepat."}
+{"id": "d442fb94aa8a", "tr": "Aku membiarkanmu melakukan itu!"}
+{"id": "af990237320b", "tr": "Hmph. Keberuntungan pemula!"}
+{"id": "9633399db352", "tr": "Kurasa aku mulai berusaha sekarang!"}
+{"id": "92374878b2fe", "tr": "Sudah kuduga..."}
+{"id": "a01d8304690f", "tr": "Betapa mengecewakannya dirimu."}
+{"id": "173f1ad10e34", "tr": "Sayang sekali."}
+{"id": "e2f1118330d6", "tr": "Siapa berikutnya?"}
+{"id": "de91bbcff8de", "tr": "Bukan musuh terburuk yang pernah kulawan."}
+{"id": "5d356aaa4185", "tr": "Bukan musuh terburuk yang pernah kulawan. Sebenarnya... ya. Kaulah itu. Hahahaha!"}
+{"id": "879623b0bebe", "tr": "Kau tidak sepenuhnya buruk. Hanya sebagian besar."}
+{"id": "f66b1f85ded3", "tr": "Mungkin sudah waktunya pensiun, ya?"}
+{"id": "21d60880b2a7", "tr": "Semua otot, tanpa kehalusan."}
+{"id": "b81edde59232", "tr": "Kecepatan tak berarti kalau kau tetap juara kedua."}
+{"id": "0f9d561576aa", "tr": "Tak akan tumbang tanpa perlawanan!"}
+{"id": "87d1b6e61884", "tr": "Enyahlah kau!"}
+{"id": "8a559ecfa474", "tr": "Jangan lakukan ini!"}
+{"id": "38ddd5d1ca19", "tr": "Semoga First Ones mengampuniku!"}
+{"id": "6fde7c0007cd", "tr": "Kau tak akan lolos dari ini!"}
+{"id": "0f7c0b3c070e", "tr": "Aku pernah membunuh... dan akan kulakukan lagi!"}
+{"id": "2bd9ca054c0b", "tr": "Aku tahu siapa dirimu!"}
+{"id": "16c91967f3a5", "tr": "Kenapa kau tak bisa membiarkanku sendiri?!"}
+{"id": "d91887228b1e", "tr": "Jika ini penebusanku, biarlah!"}
+{"id": "c44a404c8068", "tr": "Oofh... lega sekali..."}
+{"id": "c46759594a05", "tr": "Kau di sini untuk membunuhku, kan? K-kau tak bisa... Aku tak akan membiarkanmu!"}
+{"id": "f0dec2472a57", "tr": "M-mundur... Kuperingatkan kau!"}
+{"id": "5cd1bb2b7108", "tr": "Tidak, tidak, tidak... Apa yang kau lakukan di sini?!"}
+{"id": "02d1a1eee1a0", "tr": "Kumohon, jangan..."}
+{"id": "39ae14f9194b", "tr": "Kau tidak nyata... kau tidak nyata... kau tidak nyata..."}
+{"id": "708d448d0c2f", "tr": "Kau! Mereka yang mengirimmu, kan?!"}
+{"id": "4cff5d0ebe33", "tr": "Berapa mereka membayarmu untuk membunuhku?!"}
+{"id": "a98fc40ef631", "tr": "Kau tak akan menjadikanku boneka!"}
+{"id": "0b8b00b39f5a", "tr": "Kau yang memintanya!"}
+{"id": "19376176d4ee", "tr": "Oh tidak... jangan lagi..."}
+{"id": "9bc1ffcdf13d", "tr": "Apa yang sudah kulakukan?!"}
+{"id": "cad09afba129", "tr": "Kenapa kau tak bisa membiarkanku sendiri?!"}
+{"id": "11f959598b93", "tr": "Kukira aku sudah selesai dengan ini..."}
+{"id": "75c498dda081", "tr": "Akankah aku pernah tahu kedamaian?"}
+{"id": "3ae60f637cd8", "tr": "Kau menipuku... kau menipuku!"}
+{"id": "94d6eadb861a", "tr": "Apa yang kulakukan hingga pantas menerima ini?!"}
+{"id": "b62945c2fc7a", "tr": "First Ones telah meninggalkanku..."}
+{"id": "a35b5e1df18b", "tr": "Tidak, tidak, tidak, tidak, tidak..."}
+{"id": "a22223a3e5cb", "tr": "Terima kasih... terima kasih!"}
+{"id": "eae74fa846d9", "tr": "Oh syukurlah, First Ones...!"}
+{"id": "61509c9377c3", "tr": "Mereka sudah pergi! Kuduga mereka tak nyata."}
+{"id": "2a545e2db08f", "tr": "Berpikir cepat!"}
+{"id": "f581a15bc444", "tr": "Bahan peledak gaya lama!"}
+{"id": "b697801a4042", "tr": "Siapa butuh virtue gem?"}
+{"id": "60c1db543a0b", "tr": "Rasakan kecerdikan Kalguuran!"}
+{"id": "2f14a8bc85ec", "tr": "Suka pekerjaan ini!"}
+{"id": "423e9157f3de", "tr": "Satu pukulan beruntung, hanya itu yang kubutuhkan..."}
+{"id": "a5193d6c2673", "tr": "Mari buat keributan!"}
+{"id": "407035916dca", "tr": "Ini akan meninggalkan bekas!"}
+{"id": "5e2f632ea602", "tr": "Bersiaplah!"}
+{"id": "698ce4ba238f", "tr": "Ledakan datang!"}
+{"id": "c6516bcd7d12", "tr": "Merunduk dan berlindung!"}
+{"id": "723a9a4cf8fa", "tr": "Katakan pada mereka... Drusian tua pergi seperti legenda..."}
+{"id": "29a5ee2c9867", "tr": "Demi Kalguur!"}
+{"id": "128e5c14a049", "tr": "Ayo kalau begitu, mari berdansa!"}
+{"id": "a47e6a7f7a6f", "tr": "Kami bangsa Kalguuran memang suka perkelahian seru!"}
+{"id": "9d2c0e845383", "tr": "Maafkan aku kalau tak menahan diri."}
+{"id": "d57c8391116c", "tr": "Tak ada yang seperti aroma mesiu di pagi hari!"}
+{"id": "3eda2f17cf48", "tr": "Pernah berada di sisi yang salah dari pengeboman? Kau akan mengalaminya."}
+{"id": "23dfd608d2c2", "tr": "Saatnya latihan menembak sedikit."}
+{"id": "2a7b1f8ea5ad", "tr": "Artileri adalah seni... dan aku seniman sialan!"}
+{"id": "d988b17c480b", "tr": "Salah satu dari kita akan pergi dengan dentuman!"}
+{"id": "8e7d80e8337d", "tr": "Ahh, tak ada yang seperti aroma Verisium di pagi hari!"}
+{"id": "9a22470a797b", "tr": "Jadi hari ini akhirnya tiba, ya, kawan lama?"}
+{"id": "ac43016b3bdf", "tr": "Bukan pandai besi yang kucari, tapi kau cukup!"}
+{"id": "31b6939f08e6", "tr": "Maaf, Nona. Bukan urusan pribadi!"}
+{"id": "c59ccf7e0922", "tr": "Biar kutunjukkan kekuatan tembak sejati."}
+{"id": "1f83d7a32a99", "tr": "Seharusnya mereka tak memercayaimu mengerjakan tugas ini."}
+{"id": "cf93b303aa37", "tr": "Ah, sang Raja akan membayar mahal untuk yang satu ini."}
+{"id": "c942c7db6ce5", "tr": "Baja itu bagus - tapi bahan peledak lebih baik."}
+{"id": "de156d8a5c8f", "tr": "Akan kuangkat gelas untuk menghormatimu... setelah aku dibayar."}
+{"id": "4ceb949f5a49", "tr": "Satu lagi untuk catatan!"}
+{"id": "158a2fe52bd4", "tr": "Tidak seberapa, tapi pekerjaan jujur."}
+{"id": "386d09bf39da", "tr": "Seharusnya merunduk."}
+{"id": "cf4af305fda0", "tr": "Tak memalukan mati di tangan Kalguuran."}
+{"id": "279909b1286b", "tr": "Tak ada dendam, ya?"}
+{"id": "0f975659ded4", "tr": "Prajurit sejati mati dengan berdiri."}
+{"id": "c2f5f6551847", "tr": "Jangan khawatir, akan kuselesaikan apa yang kau tinggalkan."}
+{"id": "a4074b3ef307", "tr": "Akan kukatakan pada mereka kau mati seperti kau hidup."}
+{"id": "fed637d84eb5", "tr": "Terbakarlah! Hahaha!"}
+{"id": "0c675f5e2a83", "tr": "Amukan api!"}
+{"id": "af436ef3096e", "tr": "Bara yang membakar!"}
+{"id": "17fde0ca227b", "tr": "Binasalah! Haha!"}
+{"id": "64c03b0d760d", "tr": "Binasalah! Hahaha!"}
+{"id": "eabdc4f6a1d5", "tr": "Bara kebencian!"}
+{"id": "45d940c8f8ae", "tr": "Menjadi abu!"}
+{"id": "7c4534ca4e81", "tr": "Daging jadi bara!"}
+{"id": "8e38c124c3ad", "tr": "Api berpesta!"}
+{"id": "5a520f3927ca", "tr": "Kobaran kejayaan!"}
+{"id": "ec3df02a59be", "tr": "Bara menjadi neraka!"}
+{"id": "dd62835899f2", "tr": "Saksikan! Tantangan Kopec!"}
+{"id": "587fcc7d8747", "tr": "Mari lihat apakah kau tahan panas..."}
+{"id": "3e48daec485f", "tr": "Api itu lapar..."}
+{"id": "27c0943ece26", "tr": "Kopec menjawab panggilanku!"}
+{"id": "9dea64a38113", "tr": "Api menyala terang!"}
+{"id": "b53e9fdd8c4a", "tr": "Haha! Satu orang bodoh lagi di jalanku menuju kejayaan yang membara..."}
+{"id": "80b5c20e8d63", "tr": "Api hanya menyisakan abu..."}
+{"id": "078aa1902efa", "tr": "Satu bara lagi dipadamkan."}
+{"id": "474b70ce6235", "tr": "Hah. Hanya bara yang tersisa."}
+{"id": "d309fce8e062", "tr": "Sebuah nyawa, tereduksi menjadi hanya asap..."}
+{"id": "e317fdf665be", "tr": "Hanya bara sekarang."}
+{"id": "fe586bf9b27b", "tr": "Api melingkar dan menyerang!"}
+{"id": "d0576082dda5", "tr": "Bara menyebar!"}
+{"id": "6249ef75c8be", "tr": "Api melahap segalanya!"}
+{"id": "5174d8b7eb68", "tr": "Pelukan pyre!"}
+{"id": "bd7ffd1e710b", "tr": "Ke dalam neraka!"}
+{"id": "10c8a5162dbe", "tr": "Api, es, dan amarah!"}
+{"id": "a3a9347de5e2", "tr": "Patah, bakar, bekukan!"}
+{"id": "37dbf5ced531", "tr": "Murka alam!"}
+{"id": "9d09d684aebc", "tr": "Elemen, bangkitlah!"}
+{"id": "1d0becdad0b4", "tr": "Es mendiamkan jiwa!"}
+{"id": "d3f8d15cc967", "tr": "Rapuh dan hancur!"}
+{"id": "7f2ccc4fc8a3", "tr": "Genggaman musim dingin!"}
+{"id": "5dc0f6c14cc2", "tr": "Beku!"}
+{"id": "eabd12c9ed63", "tr": "Membeku kaku!"}
+{"id": "8d8272f5dad3", "tr": "Front badai mendekat!"}
+{"id": "05da1904604d", "tr": "Badai berkumpul!"}
+{"id": "cee946d30d2e", "tr": "Petaka menggelegar!"}
+{"id": "af5aaac95da6", "tr": "Amarah dilepaskan!"}
+{"id": "1d929eb503b5", "tr": "Surut!"}
+{"id": "10ec99ad9222", "tr": "Murka langit!"}
+{"id": "32b6064eefe9", "tr": "Guntur memanggil!"}
+{"id": "a6cea8e1b100", "tr": "Elemen bangkit melawanmu!"}
+{"id": "c30ebca3c19e", "tr": "Kubawa api, es, dan amarah!"}
+{"id": "502a37f0b87f", "tr": "Badai menderu, api mengaum, es menggigit!"}
+{"id": "ead284568f50", "tr": "Siklus dimulai kembali!"}
+{"id": "9c3c017cd07d", "tr": "Orb kehancuran, bangkitlah!"}
+{"id": "c10deca979e1", "tr": "Bola-bola itu sejajar!"}
+{"id": "71f2e194ba24", "tr": "Angin membisikkan akhirmu."}
+{"id": "33f84902dc5d", "tr": "Bukan tandingan elemen!"}
+{"id": "fd39661a1745", "tr": "Elemen itu abadi. Kau tidak."}
+{"id": "9590206a0464", "tr": "Bola-bola itu terdiam... untuk saat ini."}
+{"id": "8fa93370580f", "tr": "Elemen merebut kembali apa yang menjadi miliknya."}
+{"id": "4c0153b6f8fc", "tr": "Api, es, dan badai... tak berujung dan abadi."}
+{"id": "5560b17d62ff", "tr": "Takdir berputar... dan kau tak ada lagi."}
+{"id": "3198adb96000", "tr": "Tulang dan pembusukan!"}
+{"id": "62fd51544031", "tr": "Dari daging dan darah!"}
+{"id": "600ce5af0e8c", "tr": "Salla temut!"}
+{"id": "c1fb057943b4", "tr": "Layu!"}
+{"id": "ec23bd24f0be", "tr": "Bangkitlah, <i>{dekhara!}"}
+{"id": "e386825a3cac", "tr": "Pelukan maut!"}
+{"id": "44aa2ac53932", "tr": "Keabadian memanggil!"}
+{"id": "9497b2c82a68", "tr": "<i>{Jingakh} bodoh!"}
+{"id": "c0ec179e1712", "tr": "Bergabunglah dengan <i>{akhara} Kematianku!"}
+{"id": "9a06e30f0667", "tr": "Saresh bertarung bersamaku!"}
+{"id": "905f3a384411", "tr": "Dagingmu lemah. Biar kuperbaiki."}
+{"id": "4b6cdd32516e", "tr": "Kematian hanyalah pintu. Akulah kuncinya."}
+{"id": "8d1c3979f5db", "tr": "Pengasingan hanya mengeraskan tekadku. Bisakah kau katakan hal yang sama?"}
+{"id": "ffbbaca2d602", "tr": "Maraketh kepada Maraketh. Buangan kepada buangan."}
+{"id": "3cb8a546767e", "tr": "Mari, <i>{jingakh...} Tujuan baru menantimu."}
+{"id": "033e305b7af1", "tr": "Sekarang, jasadmu milikku untuk dikendalikan."}
+{"id": "f2c14e8b47c2", "tr": "Kau akan menjadi budak yang bagus."}
+{"id": "2d17ef1c98a0", "tr": "Hidup memudar. Kematian bertahan."}
+{"id": "c94580483b58", "tr": "Daging membusuk, tapi kesetiaan bertahan."}
+{"id": "fb2e0a959845", "tr": "<i>{Akhara}-ku semakin kuat."}
+{"id": "294ae5ea7572", "tr": "Barisanku bertambah."}
+{"id": "dedfdc9bbdae", "tr": "Orang mati berbaris terus maju."}
+{"id": "ad3f64746a6e", "tr": "Segera kita akan menjadi legiun."}
+{"id": "5fbb9eb74448", "tr": "Nekraata sendiri akan segera berlutut."}
+{"id": "26e2f2fed65c", "tr": "Seluruh Vastiri akan menyebut namaku."}
+{"id": "f141ef99849c", "tr": "Dadu sudah dilempar!"}
+{"id": "71b0424b7443", "tr": "Akan kuminum jiwamu!"}
+{"id": "7c4f327f5b66", "tr": "Kegelapan mengelilingimu!"}
+{"id": "aaa943539e50", "tr": "Kematian hanyalah mata air lain!"}
+{"id": "bf1e9a8bc0d1", "tr": "Kau tak akan menghalangiku!"}
+{"id": "ed617596d772", "tr": "Jiwamu terampas!"}
+{"id": "c6ef29b8364f", "tr": "Terikat dalam bayangan!"}
+{"id": "0052c741e665", "tr": "Terurai!"}
+{"id": "c6f38cb01c73", "tr": "Draíocht tak melupakan!"}
+{"id": "b970459722aa", "tr": "Berontaklah, kalau mau. Tak mengubah apa pun."}
+{"id": "d1fcbd9b4c86", "tr": "Ditenun, dibisikkan, ditulis dalam bayangan!"}
+{"id": "0150440988cd", "tr": "Kegelapan mengingat."}
+{"id": "b7e5c779df47", "tr": "Mendekatlah. Biar kujalin petakamu!"}
+{"id": "0705f8e15cb1", "tr": "Takdirmu menantimu!"}
+{"id": "4a12d042b2eb", "tr": "Mari, si brutal. Akan kutunjukkan kekuatan sejati."}
+{"id": "5a016fd02226", "tr": "Spirit membisikkan dusta, bodoh!"}
+{"id": "631aa2451bc6", "tr": "Tunjukkan kekuatanmu!"}
+{"id": "06ffafb369cf", "tr": "Ah, garis keturunan pengkhianat!"}
+{"id": "79f925fd61ae", "tr": "Kutukan terucap. Sebuah hidup dihapus."}
+{"id": "8785ef911fde", "tr": "Maka tertulislah, maka terlaksanalah"}
+{"id": "b378a3ddbb2b", "tr": "Benang-benang terurai."}
+{"id": "5e661f14368e", "tr": "Akhir yang pantas."}
+{"id": "419bcf4930af", "tr": "Satu helai lagi putus dari alat tenun."}
+{"id": "accda69a076a", "tr": "Heh! Kekuatan yang terbuang pada tangan gemetar."}
+{"id": "15acc1d6caed", "tr": "Kembalilah ke pegunungan, Azmeri... jika mereka masih mau menerimamu."}
+{"id": "fae09c7d97fe", "tr": "Kekuatan saja tak bisa menentang takdir."}
+{"id": "ae257ea73a6b", "tr": "Leluhur perempuanmu mengkhianati kami. Inilah yang pantas kau dapat."}
+{"id": "3568d1573787", "tr": "Bukan tandinganku!"}
+{"id": "16a442cabed2", "tr": "Aku belum pernah dikalahkan!"}
+{"id": "ae45c6f32fbc", "tr": "Gadaku haus darah!"}
+{"id": "872c7650325e", "tr": "Kuhaluskan tulangmu jadi debu!"}
+{"id": "4bae766ac16a", "tr": "Akan kupenyet kau seperti serangga!"}
+{"id": "7b096b732046", "tr": "Musnahkan!"}
+{"id": "45cf5c4ab64a", "tr": "Hancurkan!"}
+{"id": "648a29cf17f7", "tr": "Tak lagi!"}
+{"id": "446548b9729b", "tr": "Aku bertarung atas namanya!"}
+{"id": "2de5a05551bf", "tr": "Rapatu!"}
+{"id": "d8940bec49c2", "tr": "Exile kecil!"}
+{"id": "d5345a331d0d", "tr": "Kepalamu akan menjadi hadiahku!"}
+{"id": "aad2a10cd6cf", "tr": "Perhatikan dan belajar!"}
+{"id": "d25fff098c37", "tr": "Tukohama, anugerahkan restu padaku!"}
+{"id": "f87af5ddb200", "tr": "Akulah perang yang menjelma!"}
+{"id": "7bcec4b0991f", "tr": "Kejayaan akan menjadi milikku lagi!"}
+{"id": "84da93a80bfa", "tr": "Akan kuukir namaku dalam legenda!"}
+{"id": "1188ccb16e35", "tr": "Dulu aku berdiri tegak—hari ini, aku bangkit lagi!"}
+{"id": "6dbbdd6c7c8e", "tr": "Akulah palu Tukohama. Kau landasannya!"}
+{"id": "136eb2587d91", "tr": "'Perdamaian'mu hanyalah ilusi—perang adalah satu-satunya kebenaran!"}
+{"id": "949466b2636c", "tr": "Mari lihat siapa yang bertarung dengan amarah lebih besar—Karui atau Maraketh!"}
+{"id": "9d57b5cee966", "tr": "Sang pemburu menjadi buruan!"}
+{"id": "ae1300493ca1", "tr": "Kau tak tahu Jalan kami!"}
+{"id": "aa0ef8f940ae", "tr": "Karui sejati tak pernah menyerah!"}
+{"id": "e40fd7bb49fe", "tr": "Keserakahanmu akan menjadi kehancuranmu!"}
+{"id": "a666c6bb80fd", "tr": "Sekarang... saatnya merebut kepalamu! Hahaha!"}
+{"id": "a842c56a5cbf", "tr": "Lihatlah aku sekarang, Tukohama! Bukankah aku layak?"}
+{"id": "ad62d08a6944", "tr": "Kau tak punya kesempatan!"}
+{"id": "5a45ca984adc", "tr": "Setiap pembunuhan membawaku lebih dekat pada kejayaan!"}
+{"id": "629505712ba4", "tr": "Melalui pertempuran, aku merebut kembali kehormatanku!"}
+{"id": "cdfc6d0a979b", "tr": "Aku telah membuktikan diriku layak sekali lagi!"}
+{"id": "3ef077591d3d", "tr": "Satu lagi tumbang di hadapan kekuatanku!"}
+{"id": "07794926e054", "tr": "Kau mati dengan baik."}
+{"id": "4694bc6836b4", "tr": "Kelemahan harus dibersihkan agar tak meracuni darah semua Karui."}
+{"id": "927a50b7f5e0", "tr": "Perburuanmu berakhir."}
+{"id": "87cabcf93498", "tr": "Kekuatan mengalahkan sihir."}
+{"id": "672059e1fcd5", "tr": "Kau membunuh demi koin. Aku membunuh demi kejayaan."}
+{"id": "92a518821a0c", "tr": "Kelemahanmu menjijikkan bagiku!"}
+{"id": "68793b5cc969", "tr": "Hancurkan!"}
+{"id": "9bfbca5cff9b", "tr": "Jarah!"}
+{"id": "8f3b4901c3be", "tr": "Kekuatan Kitava!"}
+{"id": "dabf41770bd0", "tr": "Ia akan kembali!"}
+{"id": "f215c38a0fa9", "tr": "Laparnya terus hidup!"}
+{"id": "c1a69270049a", "tr": "Berlutut!"}
+{"id": "bf24337a2d4e", "tr": "Kami membawa namanya!"}
+{"id": "e197b7795f7f", "tr": "Arakatunomai!"}
+{"id": "238eebf4f54a", "tr": "Musnahkan!"}
+{"id": "245f9c646302", "tr": "Aku akan mandi dalam darahmu!"}
+{"id": "87d7deb27fd2", "tr": "<i>{Pakarui!}"}
+{"id": "30b9e37f2fc7", "tr": "Aku tak tergoyahkan!"}
+{"id": "9a109fb9fd3a", "tr": "Kitava hidup dalam darahku!"}
+{"id": "8a579a191258", "tr": "Sungai akan mengalir merah!"}
+{"id": "4c37bf727a17", "tr": "Daging dan tulang— semua akan hancur di hadapanku!"}
+{"id": "21c884af82d3", "tr": "Seperti ombak di pantai, kau akan pecah di perisaiku!"}
+{"id": "86ebf3e6ea77", "tr": "Tanah ini akan mengenal lapar Kitava!"}
+{"id": "b8119b2f184b", "tr": "Kau menghadapi yang terbaik dari Kitava!"}
+{"id": "e6578ab26f93", "tr": "Amarah adalah kekuatan! Kau lemah karena menolaknya!"}
+{"id": "bafbe1349a9e", "tr": "Tala moana!"}
+{"id": "cac5e9559e79", "tr": "Aku tak menghindar! Aku bertahan."}
+{"id": "80aa1b4a7648", "tr": "Kau berburu. Aku memusnahkan!"}
+{"id": "2ba507edcb10", "tr": "Aku sudah melewati badai yang lebih buruk darimu!"}
+{"id": "068e77271d95", "tr": "Kemenangan ini atas namamu, Kitava!"}
+{"id": "40aadb829baa", "tr": "Satu jiwa lagi untuk piringmu, Tormented One."}
+{"id": "81f7fdd1c625", "tr": "Lapar Kitava terpuaskan... untuk saat ini."}
+{"id": "2365a1d6316c", "tr": "Semoga camar berpesta atas dagingmu!"}
+{"id": "aabe34eb44e1", "tr": "Kau jatuh. Aku bertahan."}
+{"id": "5832ddb3681a", "tr": "Laparnya tak berujung—begitu pula amarahku!"}
+{"id": "44aa7e39c9bc", "tr": "Yang kuat ada untuk melahap yang lemah!"}
+{"id": "4ba4b552ab2a", "tr": "Tala kura! Hahaha..."}
+{"id": "ee935178b716", "tr": "Lari, lari, rhoa kecil!"}
+{"id": "f6f02d175e6b", "tr": "Kabur, seperti mangsa yang kau adalah!"}
+{"id": "3445cbf04e16", "tr": "Oh dan mampirlah ke tokoku kapan-kapan!"}
+{"id": "c1d3f29145b4", "tr": "Kanu! Bagaimana bisa kau?!"}
+{"id": "6e970bdf38ea", "tr": "Pengkhianatan tak termaafkan."}
+{"id": "436e8b631474", "tr": "Mural-mural ini... Sepertinya menggambarkan Senjata... dan sang Beast... Siapa yang membuat ini?"}
