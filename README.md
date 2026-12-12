@@ -41,9 +41,9 @@ Game ini tidak punya bahasa Indonesia resmi. Mod ini **menimpa slot bahasa Thai*
 <tr><td>Teks UI (menu, pesan sistem, tips, notifikasi, perintah)</td><td><code>████████████████████</code> 100%</td><td align="right">13.256 / 13.256</td></tr>
 <tr><td>Quest tracker + judul quest</td><td><code>████████████████████</code> 100%</td><td align="right">2.582 / 2.582</td></tr>
 <tr><td>UI percakapan <code>uitalktext</code></td><td><code>████████████████████</code> 100%</td><td align="right">98 / 98</td></tr>
-<tr><td>Dialog NPC</td><td><code>██░░░░░░░░░░░░░░░░░░</code> 9%</td><td align="right">2.677 / 28.388</td></tr>
-<tr><td>Ucapan karakter pemain</td><td><code>░░░░░░░░░░░░░░░░░░░░</code> 0%</td><td align="right">0 / 15.877</td></tr>
-<tr><td><b>Total</b></td><td><code>██████░░░░░░░░░░░░░░</code> <b>28%</b></td><td align="right"><b>16.031 / 57.619</b></td></tr>
+<tr><td>Dialog NPC</td><td><code>████░░░░░░░░░░░░░░░░</code> 21%</td><td align="right">5.934 / 28.388</td></tr>
+<tr><td>Ucapan karakter pemain</td><td><code>░░░░░░░░░░░░░░░░░░░░</code> 0%</td><td align="right">66 / 15.877</td></tr>
+<tr><td><b>Total</b></td><td><code>███████░░░░░░░░░░░░░</code> <b>34%</b></td><td align="right"><b>19.354 / 57.619</b></td></tr>
 </table>
 
 > Baris UI di atas sudah termasuk nama quest dan varian konsol (XBOX/PlayStation) yang tampil saat memakai gamepad.
