@@ -12881,3 +12881,856 @@
 {"id": "44d8ad5761da", "tr": "Kafir terkutuk!"}
 {"id": "7a2e69ee1d93", "tr": "Tak... ada... belas kasihan..."}
 {"id": "851ea5e6d2fe", "tr": "Ugh! Kau... harus dibersihkan!"}
+{"id": "de53a5cc11a3", "tr": "Bukan arena yang paling menyenangkan, tapi untuk sekarang harus cukup."}
+{"id": "530f32b48f80", "tr": "Bahkan orang mati bangkit menantangku di sini."}
+{"id": "181e76c595c7", "tr": "Jadi pertarungan dalam kurungan. Aku bisa terima itu."}
+{"id": "c2b42f792599", "tr": "Keterampilan selalu mengalahkan ukuran tubuh."}
+{"id": "d49e73e7fe7b", "tr": "Kita berdiri di ambang kematian. Para wanita dulu, Merveil yang cantik."}
+{"id": "0186dae68bcd", "tr": "Aku hampir merasa kasihan pada para pelaut malang ini."}
+{"id": "0a38dc751fda", "tr": "Tak setiap hari aku bisa berduel dengan legenda. Terima kasih, Fairgraves."}
+{"id": "7f5144088d83", "tr": "Bertarung dengan baik, Oak. Sayang penontonnya hanya pepohonan."}
+{"id": "4d2e81774290", "tr": "Sayang pikiranmu tak secepat bilahmu, tikus jembatan."}
+{"id": "c22364dec49f", "tr": "Sulit merapal mantra dengan pedang menembus tenggorokan, bukan, penyihir?"}
+{"id": "763bfc550305", "tr": "Tempat mimpi-mimpi kotor. Aku harus melangkah hati-hati di sini."}
+{"id": "5b443d2f5be9", "tr": "Ini pasti pertanda buruk."}
+{"id": "f2543d42137e", "tr": "Duel yang tiada duanya. Kurasa aku mulai menyukai Wraeclast ini."}
+{"id": "2e9cc1be56f9", "tr": "Aku lebih suka pertarungan yang adil. Kurasa takkan kudapatkan di tempat ini."}
+{"id": "865332150564", "tr": "Rupanya masih ada kejayaan di kekaisaran lama."}
+{"id": "a63f95836174", "tr": "Rumah kedua Piety. Mari lihat apakah si penyihir sakit itu ada di rumah."}
+{"id": "b7ae93aed1dd", "tr": "Mati dalam pertempuran... satu-satunya hal terhormat yang pernah kaulakukan, Gravicius."}
+{"id": "0a6a7e743862", "tr": "Maaf, cantik, tapi seseorang harus menghentikan semua keburukan ini."}
+{"id": "cb87847723e9", "tr": "Panjat menara, bunuh raja gila. Persis seperti kisah yang dulu dibacakan ibuku."}
+{"id": "8a7e210f1736", "tr": "Kematian yang adil untuk membalas pengasingan yang tak adil. Kurasa kita impas sekarang, High Templar."}
+{"id": "43ac066ca2f6", "tr": "Berjalan santai menyusuri kanal yang indah. Sedikit waktu di pegunungan. Apa lagi yang lebih menenangkan?"}
+{"id": "3749921499e8", "tr": "Nah, ini... suram."}
+{"id": "3ffd4357cdb6", "tr": "Rasanya, Voll, aku baru saja berjasa padamu."}
+{"id": "2a7df305390b", "tr": "Tak ada yang seperti membuat kemunculan yang mengguncang bumi."}
+{"id": "660a96a584ae", "tr": "Sebenarnya, aku tidak yakin suka dengan kedengarannya."}
+{"id": "8cfdcea51997", "tr": "Selalu senang membantu wanita yang sedang kesulitan."}
+{"id": "2806932fc4f4", "tr": "Terkubur di bawah berton-ton batu? Bukan akhir yang bagus untuk kisahku."}
+{"id": "c2734295f884", "tr": "Sialan, senangnya kembali ke arena!"}
+{"id": "e1ceabfc9ad2", "tr": "Kejayaanmu akan dikenang dalam nyanyian selamanya, Daresso. Kujanjikan itu."}
+{"id": "63f667410e7c", "tr": "Pernah kudengar seorang Karui menyebut 'pulau kematian' mereka. Mungkin inilah tempatnya."}
+{"id": "aaa264674224", "tr": "Bersyukurlah kau mendapat kematian seorang prajurit, Kaom."}
+{"id": "8751cb9d65bd", "tr": "Aku di dalamnya... Beast itu sendiri!"}
+{"id": "f2fa94c8c3b6", "tr": "Makin kulangkahkan kaki, makin bengkok saja tempat ini."}
+{"id": "35c653b30cee", "tr": "Tenanglah, Maligaro. Karya seniman selalu lebih berharga saat ia sudah mati."}
+{"id": "b6da4133ca28", "tr": "Rayuan tak akan membawamu ke mana pun denganku, Nyonya."}
+{"id": "015780ff05f0", "tr": "Aku tak menangkap sepatah kata pun yang kauucapkan, Doedre. Mungkin itu bagus."}
+{"id": "4a4807d1df58", "tr": "Ah, tak pantas aku menolak permintaan terakhir seorang wanita."}
+{"id": "56937551552c", "tr": "Perasaan aneh saat pertarungan usai. Aku menang. Mimpi buruk berakhir."}
+{"id": "8b6bb6caee83", "tr": "Kurasa ini akan berguna suatu saat."}
+{"id": "b06c5ef2f379", "tr": "Perlu sedikit lebih cekatan untuk memakai ini."}
+{"id": "b186111caf75", "tr": "Ah... pas sekali."}
+{"id": "83d7cb1ec036", "tr": "Aku belum bisa memahami yang satu ini."}
+{"id": "7bd6ee14864c", "tr": "Aku percaya pada bepergian dengan ringan."}
+{"id": "2df0b18b3f58", "tr": "Lawan yang layak!"}
+{"id": "8e3d82cca2eb", "tr": "Kau mati dengan cukup indah!"}
+{"id": "b4d94a9dd9d5", "tr": "Sama sekali tak berkeringat!"}
+{"id": "cbe7a9cfed00", "tr": "Latihan membuat sempurna!"}
+{"id": "5a3cbefbb8d4", "tr": "Aku suka bau kemenangan!"}
+{"id": "c8e7a998dfea", "tr": "Semangatku terkuras."}
+{"id": "da9757eaa13a", "tr": "Aku belum bisa melakukan ini."}
+{"id": "fd6d4c390edf", "tr": "Aku perlu membangun otot dulu untuk yang satu ini."}
+{"id": "2a49a175f2ff", "tr": "Akan ada waktunya nanti."}
+{"id": "76d78cfbb94c", "tr": "Senang rasanya belum mati."}
+{"id": "0c9da46a2621", "tr": "Sepertinya arena baru ini cocok untukku."}
+{"id": "762b7a7cf6d6", "tr": "Tak bisa minta tempat latihan yang lebih baik dari Wraeclast."}
+{"id": "47fa7052290d", "tr": "Para penggemarku di Oriath nyaris tak akan mengenaliku."}
+{"id": "71f19de4321b", "tr": "Aku mulai berpikir hidup ini lebih dari sekadar hadiah atau binasa."}
+{"id": "cbe1deaf7774", "tr": "Kurasa kini aku bisa menandingi si hebat Daresso."}
+{"id": "76ed9e69b94d", "tr": "Kurasa sudah saatnya melepas mimpi tentang rumah. Kerahnya agak sempit."}
+{"id": "38f42ee7f649", "tr": "Ini bukan persis seperti bayanganku tentang kepulangan penuh kemenangan ke Oriath."}
+{"id": "ef598759cad9", "tr": "Senang rasanya punya penonton lagi!"}
+{"id": "e0047431c699", "tr": "Menantang ruang gelap dan kumuh, demi 'sains!'"}
+{"id": "dbff1868193e", "tr": "Bukan trofi yang paling kubanggakan..."}
+{"id": "7b3d7ee50d40", "tr": "Kulihat keburukan Oriath akhirnya sampai ke permukaan."}
+{"id": "0b99840fe8cd", "tr": "Aku harus memikirkan sesuatu yang keren untuk kukatakan pada para hakim yang mengasingkanku... sebelum kubunuh mereka."}
+{"id": "dbee60df3348", "tr": "Saatnya membawa keluhanku langsung ke puncak!"}
+{"id": "fc52848ba5c8", "tr": "Ini baru!"}
+{"id": "6f631eedecf1", "tr": "Ah, mereka menghemat repotku membakar tempat ini!"}
+{"id": "468994bec7db", "tr": "Aku ingin meratakan tempat ini... tapi ini terlalu berlebihan."}
+{"id": "c9519386b0bf", "tr": "Ke mana perginya kuburan kuno yang biasa saja?"}
+{"id": "423a1aa50d4f", "tr": "Ini terasa seperti... kekuatan."}
+{"id": "da240ec8b263", "tr": "Sepertinya saat yang tepat untuk mempertanyakan keputusan hidupku."}
+{"id": "eb62968700df", "tr": "Beginikah rasanya kalah bertarung? Ugh..."}
+{"id": "2c4296464ab1", "tr": "Aku tak pernah suka pelajaran sejarah..."}
+{"id": "daf52f76bc1c", "tr": "Kembali ke tempat semuanya bermula."}
+{"id": "b7b0baeb7604", "tr": "Saatnya pertunjukan tambahan!"}
+{"id": "428751f90437", "tr": "Menyelamatkan gadis jelita sepertinya pas untukku."}
+{"id": "064cb1a0e421", "tr": "Itu tadi Tukohama? Sebaiknya jangan bilang pada para Karui..."}
+{"id": "b869aead9d76", "tr": "Ada wanita di menara, tapi ini bukan dongeng."}
+{"id": "decb9c59cf0e", "tr": "Mereka mau menyatu?!"}
+{"id": "425aed52ff08", "tr": "Selalu suatu kehormatan, Nyonya."}
+{"id": "8b76ce3d46d4", "tr": "Dan sekarang aku bau kambing."}
+{"id": "d758da227440", "tr": "Bau ini takkan pernah hilang dari bajuku."}
+{"id": "681dbf401057", "tr": "Rupanya para Azmeri kehilangan rumah mereka karena para bandit!"}
+{"id": "24cb83b0fd47", "tr": "Tak pantas aku meragukan wanita jelita, tapi ini terdengar... mencurigakan."}
+{"id": "0f731a536f82", "tr": "Belum pernah aku berduel dengan raja. Selalu ada yang pertama!"}
+{"id": "441cc8ce2f66", "tr": "Maaf, Lady Nessa, tapi tak ada yang bisa kulakukan untukmu."}
+{"id": "5a3ca2bd83cd", "tr": "Menyentuh ini membuatku merasa sangat aneh..."}
+{"id": "006e216810e2", "tr": "Di mana aku?"}
+{"id": "8e420684f66a", "tr": "Dua untukku, seniman. Tapi siapa yang menghitung?"}
+{"id": "f7306ca416d7", "tr": "Aku penasaran apakah ini berarti Helena sedang tak terikat... ah, sebaiknya biarkan saja."}
+{"id": "2b45bfff3590", "tr": "Aku tak pernah suka pidato pemakaman. Dan masih begitu."}
+{"id": "c649f8f3910d", "tr": "Arakaali ini terdengar seperti wanita idamanku!"}
+{"id": "e65d63e5a703", "tr": "Tak ada kegembiraan membunuh seorang ibu. Hanya kemenangan yang hampa."}
+{"id": "8ffccdeed897", "tr": "Oke... jadi... dia kucing."}
+{"id": "b5ef1a52794b", "tr": "'Dewi Nafsu' ini sebaiknya sepadan!"}
+{"id": "4363a1e84996", "tr": "Itu Arakaali?!"}
+{"id": "9ccf30924373", "tr": "Kalau itu Dewi Nafsu, aku mempertimbangkan sumpah selibat."}
+{"id": "01b1a3c66cf7", "tr": "Ah, baunya persis seperti arena duel Theopolis."}
+{"id": "66871556bf73", "tr": "Sulit tampil menawan kalau aku selalu menerjang selokan..."}
+{"id": "8f538c53493e", "tr": "Setelah itu... aku butuh mandi."}
+{"id": "f7adcc9b79c4", "tr": "Apa saja kita lakukan demi cinta."}
+{"id": "eea7acb0e4e4", "tr": "Kematian terhormat. Hadiahku untuk kalian, para gemling."}
+{"id": "003dce2d1f42", "tr": "Aku tak pernah takut cermin. Lagipula, aku ada di dalamnya."}
+{"id": "0d05bab32560", "tr": "Darahnya sudah terbasuh, tapi takkan pernah kulupakan menjadi apa dirimu, Vinia."}
+{"id": "ae322e33f4ed", "tr": "Sayang sekali. Aku akan senang bertanding lagi dengan keduanya."}
+{"id": "c894768bb47f", "tr": "Yah, itu salah satu cara mengakhiri pernikahan."}
+{"id": "b26dcb0dc345", "tr": "Sulit bangga atas yang satu ini. Putrimu sendiri..."}
+{"id": "e4c2f6e7bba3", "tr": "Oh, Trarthus, betapa kurindukan sarang opiummu!"}
+{"id": "1c1ac0bc4dc8", "tr": "Aku mulai lagi..."}
+{"id": "2c0462420223", "tr": "Semoga itu terakhir kalinya aku harus mengotori diri dengan ketiganya."}
+{"id": "6dc657d7edd6", "tr": "Saatnya mengakhiri ini."}
+{"id": "320665f90bfe", "tr": "Aku sungguh lelah dengan pertarungan dendam!"}
+{"id": "b85d404df813", "tr": "Kurasa tak ada waktu membujuk Innocence mengenakan pakaian untuk pertempuran ini..."}
+{"id": "75bf58c438fa", "tr": "Sepertinya saat yang tepat untuk mempertanyakan keputusan hidupku... lagi."}
+{"id": "fdfb732f6b19", "tr": "Nah, beginilah bayanganku tentang kepulangan penuh kemenangan ke Oriath!"}
+{"id": "d63950c21a0b", "tr": "Maaf, Kirac. Saudaramu gila."}
+{"id": "58f40bf7aadb", "tr": "Sayang sekali, Nyonya. Aku mengagumi sayapmu."}
+{"id": "edef975e22dd", "tr": "Manusia menentukan nasibnya sendiri, Al."}
+{"id": "330edb7760d1", "tr": "Warlord, apa gunanya semua pertarungan ini kalau tak ada yang melihat?"}
+{"id": "fd58fc5b7cd6", "tr": "Aku sungguh minta maaf. Ini harus dilakukan."}
+{"id": "dd5c74849682", "tr": "Aku penasaran apakah ini berarti Zana sedang tak terikat... ah, yang itu sebaiknya dibiarkan."}
+{"id": "f193b097e313", "tr": "Wanita melayang yang suka mendominasi itu seekor hatchling? Wah, canggung."}
+{"id": "cce2f663f272", "tr": "Penonton tunggal tetaplah penonton, kurasa."}
+{"id": "2323f0376556", "tr": "Nyonyaku mengucapkan selamat tinggal, Exarch. Ini kerajaannya!"}
+{"id": "35f220b239e6", "tr": "Bagaimana kemenangan tadi, Nyonya?"}
+{"id": "a0fdcf69c1f9", "tr": "Kau tak akan memakan dunia hari ini, iblis. Sial, aku hebat!"}
+{"id": "c84ad9b02033", "tr": "Kenangan menyakitkan yang mengajari kita, Venarius. Ingatlah itu."}
+{"id": "709c37b3f314", "tr": "Aku punya firasat akan melihat Oriath lagi... suatu hari."}
+{"id": "30ab1413a3e3", "tr": "Kita terlambat..."}
+{"id": "2ec871edb656", "tr": "Kau harus mengambil apa yang tersisa."}
+{"id": "7db1f60a8c7c", "tr": "Apa yang kaubicarakan?"}
+{"id": "22dd948e098d", "tr": "Renggut Divinity-ku dariku. Kuberikan dengan rela."}
+{"id": "c290361d2333", "tr": "Ini... ini gila."}
+{"id": "268bbb0e11a3", "tr": "Periksa dirimu, saudaraku. Hanya itu satu-satunya jalan. Lakukan. Lakukan sekarang!"}
+{"id": "2239e02fe2ca", "tr": "Kau... yang terbaik di antara kita, saudaraku."}
+{"id": "dca7d6fbcb8e", "tr": "Mari bergerak."}
+{"id": "2955859ac4d1", "tr": "Aku Innocence. Saudaraku bersaksi atas ketangguhanmu. Senang memiliki sekutu dalam perjuangan ini."}
+{"id": "70c1877c9fe2", "tr": "Aku pun begitu. Sepertinya kita butuh kekuatan gabungan untuk mengalahkan Oriana."}
+{"id": "6d3f27f7e044", "tr": "Ya, baiklah. Ketangguhanmu agak kurang. Oriana mengalahkan akal si 'dewa kemurnian' itu sendiri."}
+{"id": "614e312e8017", "tr": "Sekutu yang kuat, memang. Namun... Oriana terbukti lawan yang tangguh."}
+{"id": "e622dd3bf9cf", "tr": "Bukan berarti kita punya pilihan. Oriana selalu selangkah di depan kita."}
+{"id": "554f04b653ef", "tr": "Sama. Meski kurasa kau belum membuktikan <i>{ketangguhanmu}. Oriana menghajarmu habis."}
+{"id": "249bddbdaf91", "tr": "Kukira kau punya <i>{lebih} banyak ketangguhan... sebagai dewa dan semuanya."}
+{"id": "c6342d8481fc", "tr": "Memang. Kuharap kau akan membuktikan <i>{ketangguhanmu} saat kita menghadapi Oriana sekali lagi."}
+{"id": "e09368d303eb", "tr": "Dewa... direndahkan oleh manusia fana. Pasti melukai harga dirimu, ya?"}
+{"id": "a4a01b229532", "tr": "Sepertinya kau <i>{butuh} sekutu... Tak pernah kausangka dikalahkan manusia fana, bukan?"}
+{"id": "4547b6cf369c", "tr": "Sepertinya kau memang butuh. 'Dewa kemurnian', dikalahkan seorang manusia biasa."}
+{"id": "d03885f86d73", "tr": "Dulu aku akan membakar dagingnya hingga melekat di ubin. Tapi... Corruption milik Beast menguras tenagaku. <continue>Akan kulakukan semua yang kubisa untuk menghentikan Oriana. Itu... setidaknya yang bisa kulakukan."}
+{"id": "f85ec208c449", "tr": "Aku penasaran... Bagaimana kau naik menjadi dewa?"}
+{"id": "9b529cf18698", "tr": "Kuakui, aku <i>{memang} penasaran. Bagaimana kau sungguh menjadi dewa?"}
+{"id": "7724afefca19", "tr": "Aku sudah mendengar seribu kisah, tapi ingin mendengarnya darimu. Bagaimana kau menjadi dewa?"}
+{"id": "cdc5a794410c", "tr": "Kudengar kau membakar saudaramu untuk membeli keilahianmu. Apa kebenarannya?"}
+{"id": "67232aae97b9", "tr": "Banyak sekali cerita tentang bagaimana kau jadi dewa. Ada yang benar?"}
+{"id": "8461aa83df5b", "tr": "Jadi... bagaimana kau bisa jadi... kayak dewa begitu?"}
+{"id": "0f62cd1f33e6", "tr": "Desas-desus tentang kenaikanmu bertebaran... tapi aku ingin mendengarnya dari orangnya langsung."}
+{"id": "76f5e31a4279", "tr": "Rasa penasaranku mendesak bertanya: bagaimana kau <i>{sungguh-sungguh} naik menjadi dewa?"}
+{"id": "e9e9cb11233e", "tr": "Katakan, bagaimana kau <i>{bisa} menjadi dewa? Dan tolong, bicaralah terus terang."}
+{"id": "69f9679fcd78", "tr": "Aku harus bertanya: bagaimana kau menjadi dewa?"}
+{"id": "adf2089d430d", "tr": "Ada banyak kisah tentang kenaikanku, dibengkokkan oleh kepentingan si pencerita. Akan kuceritakan apa yang kuingat. <continue>Tidak seperti sebagian orang, aku <i>{berniat} menjadi dewa. Misi suci; permintaan terakhir ibu kami. <continue>Tapi kau tak bisa <i>{memaksa} dirimu menjadi dewa. Tidak. Dibutuhkan orang lain untuk <i>{percaya} padamu."}
+{"id": "5eb94efff66a", "tr": "Bagaimana itu mungkin?"}
+{"id": "c9a9e4074705", "tr": "Lebih mudah dicapai dari dugaanku. Berapa orang, tepatnya? <continue>Dan apakah mereka harus hidup? Ya? Oh, lupakan. Lanjutkan."}
+{"id": "71ef7e9a476a", "tr": "Tapi... tak sesederhana itu. Kau tak bisa mengumpulkan keyakinan. Dan keyakinan tak selalu menjadi Divinity."}
+{"id": "b7322ad3bd64", "tr": "Namun entah bagaimana dewa-dewa yang 'dipercayai' orang selalu berakhir jahat."}
+{"id": "b60172866f08", "tr": "Kau bikin kedengarannya mudah. Kenapa kita tak semua jadi dewa?"}
+{"id": "f34f774c7773", "tr": "Hm. Kukira selalu ada lebih dari itu."}
+{"id": "8297115f899c", "tr": "Divinity... Kau membicarakannya seperti tanaman yang dipanen."}
+{"id": "62196eb2d085", "tr": "Kedengarannya nyaris terlalu sederhana. Benarkah begitu?"}
+{"id": "394da5256a3a", "tr": "Benarkah sesederhana itu?"}
+{"id": "6338f68884dc", "tr": "Ya, begitu kata orang... tapi pasti <i>{ada} lebih dari itu."}
+{"id": "5df4acb60717", "tr": "Divinity adalah... potensi. Ia ada dalam segala hal. Lewat keyakinan, potensi itu menyatu. Maka lahirlah dewa. <continue>Keyakinan bisa diraih lewat kebajikan... tapi lebih mudah diperoleh lewat kebencian."}
+{"id": "bd003fbe7bc4", "tr": "Bahkan sekarang, dengan semua yang kutahu... perihnya pengkhianatan itu masih membekas."}
+{"id": "517b50154e1e", "tr": "Kata-kata manisku tak cukup untuk memulai kenaikanku. Aku tak bangga, tapi kulakukan yang harus dilakukan. <continue>Aku menjelekkan saudaraku. Aku membakar para penentang. Aku menjadikan ketakutan yang ada sebagai senjata. <i>{Itulah} caraku naik."}
+{"id": "c2057963e7f7", "tr": "Iman kami didasarkan pada kerendahan hati dan kepercayaan. Menjadi cahaya penuntun dalam kegelapan. <continue>Para Templar seharusnya menempatkan welas asih di atas kemajuan. Belajar dari kebodohan leluhur kami."}
+{"id": "a4460c5544ac", "tr": "Kalau begitu, kalian semua benar-benar gagal."}
+{"id": "5555c47da54d", "tr": "Sepertinya berjalan lancar. Itukah 'kerendahan hati' yang kudengar?"}
+{"id": "edc40b6ea2ce", "tr": "Tampaknya para Templar-mu tersesat."}
+{"id": "2adf36fbc265", "tr": "Sepertinya <i>{kau} tak belajar apa-apa."}
+{"id": "bf0ccb4f266a", "tr": "Templar? Welas asih? Kau bercanda."}
+{"id": "08a13de888bf", "tr": "Hmm-hmm. Dan bagaimana hasilnya?"}
+{"id": "26d2083a9172", "tr": "Aku tak pernah dengar kisah tentang kerendahan hati Templar <i>{atau} kepercayaan."}
+{"id": "3a8e4ba7f785", "tr": "Awal yang mulia... tapi segera melenceng, ya?"}
+{"id": "5fcc05a69de3", "tr": "Hmph. Boleh juga menipuku."}
+{"id": "253601e7eabb", "tr": "Kurasa Templar-mu meleset dalam hal <i>{itu}."}
+{"id": "529e1528a118", "tr": "Aku... tidak sabar. Kudapati umat manusia lebih termotivasi hukuman daripada hadiah. <continue>Generasi baru tak mengingat bencana itu. Saudaraku telah pergi, paria yang tak rela. <continue>Maka akulah hukuman itu. Kuluruskan jalan mereka dengan api penghakiman yang menyucikan."}
+{"id": "222d6fb92317", "tr": "Apa yang suci dari daging yang terbakar?"}
+{"id": "93c9fcc2eda4", "tr": "Kedengarannya <i>{jauh} lebih seru."}
+{"id": "39a6d16b8012", "tr": "Kami Maraketh tak asing dengan hukuman. Meski sepertinya kau melangkah terlalu jauh."}
+{"id": "d9bb4ac1ea20", "tr": "Sebut saja sesukamu. Kita sama-sama tahu itu tak semulia itu."}
+{"id": "c97bc5170bb1", "tr": "Kepercayaan, ya? Percaya bahwa satu langkah salah akan membuatmu terbakar hidup-hidup."}
+{"id": "23bda70f79d1", "tr": "Banyak kata mewah hanya untuk bilang kau jadi diktator."}
+{"id": "23b04974805c", "tr": "Kau akan mengirim rakyatmu sendiri ke api unggun? Itu bejat."}
+{"id": "c3b5c873405a", "tr": "Itu kau sebut suci? Suci <i>{kejahatan,} barangkali."}
+{"id": "aa5270e42939", "tr": "'Meluruskan jalan mereka'. Itu salah satu cara menyebutnya."}
+{"id": "43b9827684b0", "tr": "Pemelintiran bagus. Lain kali <i>{aku} membakar orang sampai mati, akan kuingat yang itu."}
+{"id": "64ea44284359", "tr": "Itu tidak ideal. Tapi seiring waktu, ancaman apiku sudah cukup. <continue>Kami nyaris berhasil... lalu Beast menidurkanku. Dan para pengikutku menjadi api penghakiman menggantikanku."}
+{"id": "fc9dc0e91511", "tr": "Setelah bencana kuno itu, aku turun dari pegunungan mencari tanah baru. <continue>Sedikit dari mereka yang kelak menjadi Azmeri bergabung denganku, karena mereka skeptis terhadap perubahan. <continue>Maka kami pergi, dan mengembara melewati jurang abu yang sunyi di bawah."}
+{"id": "f9301b1a5fc2", "tr": "Great Fire... Semua bangsa Wraeclast punya legenda tentangnya."}
+{"id": "207b0e256222", "tr": "Bencana kuno...? Maksudmu bukan Great Fire? Kukira seluruh dunia terbakar."}
+{"id": "cb428b975f7b", "tr": "Maksudmu Winter of the World? Para Vastiri sangat menderita pada masa itu."}
+{"id": "10754aa73543", "tr": "Demi para First Ones... Kau hidup melalui Great Fire?"}
+{"id": "f2bbc131e572", "tr": "Begitulah kami Azmeri bertahan dari setiap bencana. Great Fire pun tak terkecuali."}
+{"id": "5ca549a2a6be", "tr": "Ooh, aku juga tahu yang ini! Itu zaman Great Fire, kan?"}
+{"id": "c0cd6a06d067", "tr": "Kau bicara tentang Great Fire? Kurasa tak ada catatan yang bisa menggambarkannya dengan adil."}
+{"id": "9a2bff4a1655", "tr": "Zaman api... era yang tak terbayangkan."}
+{"id": "1734030f4c71", "tr": "Zaman Great Fire. Sulit membayangkan betapa mengerikannya."}
+{"id": "19128a1db154", "tr": "Ah ya, Winter of the World. Tapi sungguh, seburuk apa itu?"}
+{"id": "a3b12b42a5ac", "tr": "Hamparan luas Wraeclast sepenuhnya gersang. Tapi akhirnya kami menemukan penyintas lain. <continue>Kami menetap di sebuah pulau yang relatif selamat dari Great Fire... Oriath. <continue>Dalam ketergesaanku mewujudkan masyarakat idaman, kutanam benih tiran puritan yang kelak menjadi Oriath."}
+{"id": "0327cd6df857", "tr": "Tak ada yang tersisa darinya..."}
+{"id": "cfc50a75e88a", "tr": "Kita tak boleh larut dalam ini. Kita harus terus maju."}
+{"id": "db5b15b546e5", "tr": "Tak ada harapan, saudaraku! Tanpa dia, kita tak berguna melawan kekuatan Beast. Tujuannya memang menundukkan kita... <continue>Kita sudah kalah."}
+{"id": "e8f22448b1a1", "tr": "Tidak! Kita tak boleh menyerah. Ini beban kita. Tugas kita."}
+{"id": "3a18b3c5ff5a", "tr": "Ya... <i>{kau benar.} Ini tugas kita. Yang ia anugerahkan pada kami. <continue>Aku... aku tahu apa yang harus dilakukan."}
+{"id": "49826adf579d", "tr": "Energimu... mengalir melaluiku. Tanpa arah... namun aku merasa bisa memberinya tujuan."}
+{"id": "0a53a4e562e7", "tr": "Kita harus mengejar mereka... selagi masih begini."}
+{"id": "c2710c1a7f75", "tr": "Pengorbananmu mungkin menyelamatkan kita semua."}
+{"id": "20d596f96107", "tr": "Kembali menjadi fana, setelah ribuan tahun... Seperti terbangun dari mimpi yang paling dalam. <continue>Pengaruh Beast tak lagi membebani, tapi sebagai gantinya, waktu melingkarkan tangannya padaku. <continue>Aku permadani yang terurai menjadi satu benang. Aku merasa... kecil. Namun... tak sesepi dulu."}
+{"id": "72a1f31284f1", "tr": "Hargai setiap napas. Tak satu pun dijanjikan padamu kini."}
+{"id": "09c7dcf42e84", "tr": "Aku pilih Divinity daripada teman kapan pun... tapi kurasa bisa lebih buruk."}
+{"id": "23bd91c98227", "tr": "Kefanaan adalah anugerah, bukan kutukan. Kini tergantung <i>{kau} memanfaatkannya sebaik mungkin."}
+{"id": "4e7911dd80cf", "tr": "Pegang erat perasaan itu. Lupa akan itulah yang membuat segalanya begitu buruk sejak awal."}
+{"id": "64a2b2c738c8", "tr": "Ada baiknya juga – ingat bagaimana rasanya jadi manusia."}
+{"id": "a4207f185d87", "tr": "Mau bilang apa? Selamat datang di dunia nyata."}
+{"id": "580aacc4ed68", "tr": "Nikmati kefanaanmu. Hari ini kau terlahir kembali."}
+{"id": "54278bc32852", "tr": "Itu persis yang kurasakan setiap hari. Biasakan saja."}
+{"id": "80a12d1e6792", "tr": "Itu namanya jadi manusia. Mungkin kau sudah lupa."}
+{"id": "f48b865d2a36", "tr": "Bukan tukar-menukar yang buruk, mengingat semuanya."}
+{"id": "40879371bdc7", "tr": "Apakah kau tahu tentang Twilight Order dan kebencian mereka padamu?"}
+{"id": "81569d9204de", "tr": "Pasti kau pernah dengar Twilight Order mengoceh betapa buruknya dirimu...?"}
+{"id": "34e9339219a7", "tr": "Kau pasti sudah tahu keberadaan Order di sini?"}
+{"id": "b735566d3ec5", "tr": "Apa kau tahu tentang Twilight Order? Sebelum semua ini?"}
+{"id": "ebaed494c082", "tr": "Apakah Order sudah ada di sekitar sini, bahkan <i>{sebelum} kau meninggalkan Oriath?"}
+{"id": "0f5da3596d2b", "tr": "Kukira kau pasti sudah dengar tentang Order sekarang... mengingat mereka membencimu dan sebagainya."}
+{"id": "c9002bff9808", "tr": "Apakah kau tahu keberadaan Twilight Order?"}
+{"id": "cfcb41655a56", "tr": "Sudah lamakah kau tahu tentang Twilight Order?"}
+{"id": "93ae83ef961d", "tr": "Kuasumsikan kau tahu tentang Twilight Order?"}
+{"id": "86fa03b0404a", "tr": "Pasti keberadaan kultus Twilight sudah jadi rahasia umum?"}
+{"id": "b8b6f756057d", "tr": "Ya, aku tahu Twilight Order jauh sebelum mereka mewarisi rumahku. <continue>Order berawal tak lama setelah kami menetap di Oriath... agama yang berdiri di atas kebencian padaku."}
+{"id": "dec7049055d1", "tr": "Sepertinya benang merah. Kebencian pada apa yang kau wakili menguatkan iman pengikutmu."}
+{"id": "5197cca67842", "tr": "Itu tak bisa kusangkal. Sesungguhnya, Order benar meragukanku. <continue>Aku memaksakan kenaikanku. Aku berbohong. Dan aku menghukum mereka yang tak mau menurut. <continue>'Demi kebaikan yang lebih besar.' Saat mereka menceritakan ulang sejarahku, alasanku terdengar kosong."}
+{"id": "9278e3278177", "tr": "Jadi... tak ada harapan dalam apa pun yang kita lakukan?"}
+{"id": "70701c46207f", "tr": "Itu kalau masih ada yang tersisa untuk <i>{menceritakan} sejarahmu."}
+{"id": "4fe615e6332e", "tr": "Niat selalu terhapus oleh akibat."}
+{"id": "253d10097343", "tr": "Lalu apa gunanya bahkan <i>{berusaha} berbuat baik?"}
+{"id": "42a6edd4a07b", "tr": "Lalu apa harapan kita memperbaiki keadaan?"}
+{"id": "d0dc05c9ac4b", "tr": "Tak ada yang baik bertahan lama, ya?"}
+{"id": "544cf91f9670", "tr": "<i>{Semua} tiran percaya mereka berjuang demi kebaikan yang lebih besar."}
+{"id": "ea9f3284c1b7", "tr": "Segalanya berakhir. Baik atau buruk sama saja."}
+{"id": "54c98f5dbcfc", "tr": "Kekuasaan merusak. Sepertinya begitulah dunia."}
+{"id": "5ca1097f43ef", "tr": "Rasanya agak putus asa, ya? Kau tak pernah bisa <i>{benar-benar} menang."}
+{"id": "d59eeb115b93", "tr": "Jangan putus asa. Peradaban bangkit dan runtuh, tapi dengan tiap putaran, umat manusia maju."}
+{"id": "9901f0d4ee96", "tr": "Kita harus menghentikan Order... tapi dalam satu hal, aku bisa memahami mereka. Mereka pikir mereka berjuang demi kebaikan yang lebih besar..."}
+{"id": "7f615ad1ddfe", "tr": "Saatnya hampir tiba bagimu dan saudaraku menghadapi Beast, dan mengakhiri kegilaan Order. <continue>Lumerius kebal terhadap Corruption Beast. Dan Oriana mungkin memakai kekuatannya melawanmu."}
+{"id": "805f28465f98", "tr": "Beast hidup tanpa pikiran... namun ia bereaksi padanya. Aku sudah melihatnya."}
+{"id": "073a2ee8f534", "tr": "Memakai Beast melawanku? Apa maksudnya?"}
+{"id": "f2e6204d0b97", "tr": "Beast itu raksasa. Kau pikir ia masih menuruti perintahnya?"}
+{"id": "f529e5132208", "tr": "Memakai Beast? Maksudnya, mengendalikannya?"}
+{"id": "e1468e2674d2", "tr": "Wah, itu <i>{tidak} terdengar bagus. Kau pikir dia bisa mengendalikan Beast?"}
+{"id": "185da31d9488", "tr": "Hebat sekali. Seolah belum cukup sulit saja."}
+{"id": "c4c391ba903c", "tr": "Mungkinkah itu? Oriana bisa mengendalikan Beast?"}
+{"id": "46812fa355b8", "tr": "Bagaimana ia bisa melakukan itu?"}
+{"id": "0e71697d14d5", "tr": "Bagaimana Oriana bisa memakai Beast? Sepertinya ia begitu... tak berakal."}
+{"id": "d2374c5c76bd", "tr": "Kedengarannya mengerikan. Apa maksudmu, 'memakai beast melawanku?'"}
+{"id": "3617873c4679", "tr": "Saudaraku memberitahuku... Oriana mempertahankan kemanusiaannya di hadapan Beast, bahkan setelah selama ini... <continue>Ia telah memelihara Beast. Ia tetap memegang kendali, untuk sekarang. Bersiaplah. Tapi jangan berlama-lama."}
+{"id": "d7105a7f9fc6", "tr": "Tentu. Ambil kembali!"}
+{"id": "13be1f7ae9e6", "tr": "Dengan senang hati."}
+{"id": "b186c691774b", "tr": "Silakan, ambil kembali!"}
+{"id": "ecd9ea109628", "tr": "Akan kami manfaatkan dengan baik."}
+{"id": "824e7b0d7d38", "tr": "Luar biasa!"}
+{"id": "116dab26c11e", "tr": "Terima kasih untuk ini."}
+{"id": "3545be4bcbc9", "tr": "Akan kuambil."}
+{"id": "9a62fc8587b3", "tr": "Sumbanganmu dihargai."}
+{"id": "6bc830dc4389", "tr": "Utopia menjadi saksi!"}
+{"id": "3307033a9fbf", "tr": "Persepuluhan! Terima kasih!"}
+{"id": "221147770627", "tr": "Semoga membantumu."}
+{"id": "b0576921dea0", "tr": "Kau... memuliakanku. Tolong, hadiah kecil."}
+{"id": "ea9be0cc1e5d", "tr": "Arastas akan mengenal namamu! Tanda terima kasihku."}
+{"id": "6c479aa6c33a", "tr": "Selamat datang di Arastas, kawan. Puji mereka yang mencari Utopia! <continue>Aku Servitor Marius. Dengan senang kukatakan, Twilight Order membuka tangannya untuk semua. <continue>Namun, hanya mereka yang berikrar pada tujuan kami yang diterima di aula ini..."}
+{"id": "3ddeca432043", "tr": "Apakah kau mencari jawaban, orang kuat?"}
+{"id": "86a7b5207d64", "tr": "Apakah kau mencari penebusan, covenite?"}
+{"id": "450b04991a8b", "tr": "Apakah kau mencari harapan, anak gurun?"}
+{"id": "17f4590ccad4", "tr": "Apakah kau mencari rasa memiliki, penyendiri?"}
+{"id": "8678dce00a59", "tr": "Apakah kau mencari pengampunan, Azmeri?"}
+{"id": "03e65f6d98e1", "tr": "Apakah kau mencari pencerahan, murid?"}
+{"id": "24b878041273", "tr": "Apakah kau mencari pemenuhan diri, orang bejat?"}
+{"id": "cee291fb3212", "tr": "Apakah kau mencari kedamaian, orang liar?"}
+{"id": "855a05d890b9", "tr": "Apakah kau mencari kejayaan, si sombong?"}
+{"id": "fda31ec6b694", "tr": "Apakah kau mencari tujuan, pejalan bayangan?"}
+{"id": "4c14506bce6f", "tr": "Bukankah kita semua begitu?"}
+{"id": "2f1ecc70dd45", "tr": "Penebusan? Aku tak butuh penebusan, Sayang."}
+{"id": "bc1fbd3d4908", "tr": "Harapan mungkin yang membantu kita menyelamatkan dunia."}
+{"id": "3b43a6852de5", "tr": "Wah, itu kasar. Kurasa tidak, tidak."}
+{"id": "e57c42e77586", "tr": "Aku mencari Spirit. Hanya di situ aku bisa mendapat pengampunanku."}
+{"id": "e3ec29f7e476", "tr": "Tidak. Dreamer sudah <i>{lebih dulu} mencerahkanku."}
+{"id": "9ba47e02022c", "tr": "Tunggu sebentar..."}
+{"id": "ab0cd16bd61b", "tr": "Aku mencari banyak hal, Pak Pendeta... tapi kecuali kau punya obat amnesia, sebaiknya kau pergi saja."}
+{"id": "41332894813b", "tr": "Kejayaan menemuiku di medan perang. Aku nyaris tak butuh bantuan."}
+{"id": "27e083108a01", "tr": "Kebetulan, aku punya yang baru: mengakhiri percakapan ini secepat mungkin."}
+{"id": "b45f84a34781", "tr": "Memang. Dan di sinilah kau akan menemukannya! <continue>Bergabunglah. Ikrarkan dirimu pada hari esok yang baru!"}
+{"id": "f2f5a8f44350", "tr": "Kadang kita buta pada bayangan diri sendiri. <continue>Tapi ada harapan bagimu. Ikrarkan dirimu pada takdir yang lebih tinggi!"}
+{"id": "36cc5f824298", "tr": "Kau sangat bijak. Ya, memang. <continue>Kau bisa menjadi bagian masa depan itu. Ikrarkan dirimu pada cakrawala yang bersinar!"}
+{"id": "8747383b7803", "tr": "Kulihat di matamu. Kau <i>{butuh} rasa tujuan. <continue>Aku senang untukmu. Di sini, kau akan menemukannya. Ikrarkan dirimu pada awal yang baru!"}
+{"id": "3345d6f70bec", "tr": "Kau percaya pada <i>{Spirit.} Tapi aku percaya pada <i>{dirimu.} <continue>Lepaskan dirimu dari rasa sakit. Ikrarkan dirimu pada tujuan mulia!"}
+{"id": "94cfc7e81620", "tr": "Kita tak boleh bergantung pada <i>{mimpi}, tapi kenyataan. <continue>Order dapat menyediakan semua yang kau butuhkan. Ikrarkan dirimu untuk menemukan potensi sejatimu!"}
+{"id": "49d4afff57fb", "tr": "Karena kami bersedia–"}
+{"id": "21484dad5c92", "tr": "Ah, tapi di situlah kau keliru! <continue>Order tidak memintamu mengingat - hanya memulai kembali.  <continue>Lupakan yang telah hilang. Ikrarkan dirimu pada Order, dan raih apa yang masih bisa kau jadi."}
+{"id": "3eac0ee422d1", "tr": "Percaya diri itu terpuji... Percaya diri yang <i>{keliru} berbahaya.   <continue>Order menawarkan kejayaan sejati – diraih, bukan disombongkan.   <continue>Ikrarkan dirimu pada tujuan kami, dan ukir namamu dalam sejarah!"}
+{"id": "78ec51ee7fd6", "tr": "Ah, mengelak! Gejala umum jiwa yang gelisah.   <continue>Tapi jangan takut. Order menawarkan tujuan bagi semua yang merasa terombang-ambing.  <continue>Ikrarkan dirimu, dan temukan makna yang kau pura-pura tak cari."}
+{"id": "99b8992c8554", "tr": "Tunggu, tunggu... sebentar. Orang bejat?"}
+{"id": "3f07ff5b2e0f", "tr": "Kami bersedia membebaskan dirimu yang dulu dari kejahatannya! <continue>Sebagai gantinya akan berdiri pria baru. Ikrarkan dirimu pada awal yang segar!"}
+{"id": "640d176abe4e", "tr": "Ya! Ikrar itu hal yang kami anggap sangat serius. <continue>Itu sebuah komitmen. Komitmen pada dirimu sendiri, dan pada Utopia. <continue>Kami hanya minta kau bergabung sepenuh hati, tanpa rasa takut. <continue>Keraguan itu wajar, dan kami akan menjawab semua pertanyaanmu. <continue>Hanya menyisakan tekad murni demi perbaikan dunia!"}
+{"id": "94a8c4042f0c", "tr": "Aku akan mendengarkan... tapi tak bisa menjanjikan lebih dari itu."}
+{"id": "c7c8a7f440e3", "tr": "Aku tak berusaha memperbaiki dunia. Aku berusaha <i>{menaklukkan} dunia."}
+{"id": "1168ecbe8f51", "tr": "Aku <i>{memang} mencari tempat di dunia ini... tapi tak yakin ini tempatnya. Tetap saja, ceritakan kisahmu."}
+{"id": "1c8671bf43b5", "tr": "Rumahku penuh sisa-sisa karatan akibat kesombongan seperti itu."}
+{"id": "c3ec0f60d2b6", "tr": "Aku sudah berikrar pada Spirit, tapi kita sebaiknya bekerja sama."}
+{"id": "768e3f09b186", "tr": "Kesetiaanku <i>{sepenuhnya} di tempat lain."}
+{"id": "92bb287637b6", "tr": "Ini kultus, kawan. Jelas kultus. Tapi... kultus bisa seru."}
+{"id": "390d1d7ed019", "tr": "Banyak kata mewah. Entah artinya berarti atau tidak."}
+{"id": "721e891a6c69", "tr": "Utopia kata yang bagus. Aku hanya meragukan seberapa bisa dicapai."}
+{"id": "c3a70730ebcf", "tr": "Ah, sial sekali! Aku baru saja berikrar pada kultus <i>{lain} minggu lalu."}
+{"id": "7739c9c07a00", "tr": "Tentu kau tak perlu memutuskan seketika. <continue>Bersantaplah bersama kami. Kenali kami. <continue>Kami selalu bilang: kau tiba di Arastas sebagai orang asing, tapi tinggal sebagai kawan. <continue>Ikrar bisa menyusul. Untuk sekarang, bagaimana kalau persepuluhan?"}
+{"id": "45817eab5a9d", "tr": "Persepuluhan memang tindakan mulia. Dukunganmu sangat dihargai."}
+{"id": "66f3762240b4", "tr": "Apa yang akan kudukung dengan persepuluhan ini?"}
+{"id": "ddd6ddbe26a0", "tr": "Lihat. Sekarang dia minta uang."}
+{"id": "4f18597ae69f", "tr": "Kau mau aku membayarmu? Untuk apa?"}
+{"id": "43270ca94205", "tr": "Kau harus punya <i>{sesuatu}, ya?"}
+{"id": "2fac0f5cb363", "tr": "Mungkin aku punya sekeping dua keping... tunggu, sebenarnya apa yang kalian lakukan?"}
+{"id": "310835d607a8", "tr": "Aku ragu menanamkan modal pada gagasanmu. Aku bahkan tak yakin apa itu."}
+{"id": "589075085506", "tr": "Kau bercanda?"}
+{"id": "1907a6e0c7ee", "tr": "Nah, itu dia. Koinnya."}
+{"id": "b2877b1f7c3f", "tr": "Kau mau uang gratis? Orisinal sekali."}
+{"id": "2331df4d152e", "tr": "Aku yakin begitu. Tapi koinku milikku sendiri."}
+{"id": "5479163aa24f", "tr": "Semua demi Utopia."}
+{"id": "061b714c97c4", "tr": "Dengan senang hati kami akan mendidikmu tentang tujuan kami."}
+{"id": "ce53f726fd44", "tr": "Lorandis, misionaris kami, akan dengan senang hati menjelaskannya. Aku yakin dia akan segera mengunjungi Kingsmarch."}
+{"id": "72bbb133da5a", "tr": "Sebaiknya cari nasihat misionaris kami, Lorandis, sekali lagi."}
+{"id": "48bfafe46fbe", "tr": "Dia bisa menjelaskan detail penderitaan kami lebih baik dariku."}
+{"id": "a256611c5180", "tr": "Aku bisa menerima ikrarmu, atau persepuluhan. <continue>Tidak lebih, tidak kurang."}
+{"id": "70ee89ee79a8", "tr": "Aku hanya ingin mendengarmu bicara lebih banyak tentang tempat ini."}
+{"id": "c43098b0bb36", "tr": "Ayolah... lidahmu kelu?"}
+{"id": "38c1c898b2fb", "tr": "Kau tak bisa memberitahuku apa pun yang berarti?"}
+{"id": "692914846cd6", "tr": "Kau tak suka pertanyaan, ya?"}
+{"id": "4d0b07e37904", "tr": "Ada apa? Kau tak bisa bilang apa-apa?"}
+{"id": "376bee2d8c51", "tr": "Kau takut sesuatu. Bisa kurasakan."}
+{"id": "36be0ba50fba", "tr": "Ada apa? Apa yang kau khawatirkan?"}
+{"id": "0354647c5ebc", "tr": "Jadi sudah itu saja? Tak ada lagi yang bisa kaukatakan?"}
+{"id": "265baf28aa00", "tr": "Aneh – kau bicara untuk Order-mu, tapi begitu sedikit yang kaukatakan."}
+{"id": "45dd8b62d1ee", "tr": "Jadi kau terima uangku tapi tak mau bilang untuk apa. <continue>\"Berikrarlah pada tujuanku! Akan kuberitahu apa itu... <i>{setelah} kau bayar uang masuk...\""}
+{"id": "eca5f3186df8", "tr": "Kau memang sinis. Tapi..."}
+{"id": "8bb29cf7818f", "tr": "Seorang servitor tahu tempatnya. Utopia menanti!"}
+{"id": "8c5bd1b8a2ee", "tr": "Para Karui kuat, tapi kaum mudanya haus perubahan. <continue>The Way berarti bertahan hidup di dunia lama. Itu tak akan dibutuhkan di Utopia."}
+{"id": "837ec3d7149a", "tr": "Yah, memang tak pernah."}
+{"id": "90c2b42aa4ed", "tr": "Tak perlu menyia-nyiakan waktuku, covenite. Aku tahu kau tak sungguh berniat mendengarkan."}
+{"id": "f41d3bfbb840", "tr": "Apa yang membocorkannya?"}
+{"id": "ec0ed7e342e8", "tr": "Suka atau tidak, kami membangun Utopia untukmu juga. <continue>Kami akan mengangkat rasa sakitmu, dan membebaskan apa yang mendorongmu pada sihir gelap."}
+{"id": "3f56c6c2ba0f", "tr": "Aku suka rasa sakitku, terima kasih. Itulah yang mendorongku maju, cambuk tak kenal lelah di tumitku."}
+{"id": "808f48ed515e", "tr": "Begitu. Kau tak punya rumah, teman, bahkan hewan peliharaan – setidaknya yang hidup. <continue>Kau takut jadi bukan apa-apa, tanpa ambisimu."}
+{"id": "7a5a71b03d16", "tr": "Tutup mulutmu, orang tua, sebelum kurobek."}
+{"id": "0c298ca07188", "tr": "Para Maraketh adalah kisah sukses yang bersemangat. <continue>Tradisi keras menjaga mereka tetap hidup selama eon di dunia yang brutal. <continue>Kau tak perlu sebegitu militan di Utopia kami."}
+{"id": "6bfebd7426f6", "tr": "Bagaimana kalau aku <i>{lebih suka} jadi 'militan'?"}
+{"id": "38a6ab659b29", "tr": "Oh... yah... kau tak harus tinggal di Utopia. Kurasa kau bisa berlayar ke Kalguur. <continue>Mungkin cara hidup mereka lebih cocok untukmu."}
+{"id": "0d28b6cad1d3", "tr": "Cuma itu? Kau tak akan mencoba membujukku?"}
+{"id": "67bc10b8bfa6", "tr": "Nona muda, aku bukan pengkhotbah. Lebih ke... idealis yang realistis. <continue>Kalau Utopia tak cocok untukmu, kau bukan tahanan."}
+{"id": "dbeb662cc661", "tr": "Kurasa itu adil."}
+{"id": "c1095bbffa08", "tr": "Tak banyak Ezomyte yang bergabung dengan kami. Kebanyakan bahkan tak mau mendengar. <continue>Apa yang membuat mereka menolak pesan kami?"}
+{"id": "ea906f30c120", "tr": "Kami tak suka disuruh-suruh."}
+{"id": "2f68f662de5c", "tr": "Hahah! Kau takkan bertemu orang yang lebih sulit dikekang."}
+{"id": "ccb588baf324", "tr": "Ah, semangat pemberontakan membara kuat di darah Ezomyte. <continue>Kami bisa memanfaatkannya di dunia baru... asal tidak diarahkan pada kami."}
+{"id": "3f8d6f6d7657", "tr": "Terpikir olehku, kau tahu... para Azmeri sebenarnya tak butuh ajaran kami."}
+{"id": "4080afc7c021", "tr": "Apa maksudmu padaku sekarang?"}
+{"id": "b73e44daaf19", "tr": "Kalian sudah hidup dalam semacam Utopia. Selaras. Apa lagi yang bisa kami ajarkan?"}
+{"id": "5d34412905b5", "tr": "Oh. Tak terduga. Benar juga. Andai aku bisa pulang."}
+{"id": "96db93b22c40", "tr": "Kau tak bisa pulang? Mungkin kau bisa menemukan tempat di sini, bersama kami."}
+{"id": "6f09449b1a89", "tr": "Kita lihat saja nanti."}
+{"id": "9d13f31a7a10", "tr": "Orang Trarthan adalah sampah terendah yang ditawarkan dunia ini. <continue>Buangan Wraeclast. Dicetak dalam rupa kekasaran dan pengkhianatan."}
+{"id": "ae97f30a157b", "tr": "Hati-hati. Aku Trarthan."}
+{"id": "93840ea7c6b5", "tr": "Begitu kudengar, dari sejarah Eternal Empire. <continue>Bukan pendapatku. Hanya dari para cendekiawan zaman itu."}
+{"id": "8ba605091091", "tr": "Ehh aku cuma menggodamu! Kau benar sekali. <continue>Kami sekumpulan berengsek, dan bangga!"}
+{"id": "b9bc7d671eb7", "tr": "Kau membawa campuran tato yang aneh. <continue>Beberapa Karui, kebanyakan Ezomyte, satu dua tanda budak Oriath. <continue>Kira-kira apa kisahmu?"}
+{"id": "72f31ee0c82e", "tr": "Andai aku tahu. Aku ditemukan ayahku di pantai Ogham."}
+{"id": "c80a0e7716b2", "tr": "Ahh... banyak kapal karam dan tragedi saat Oriath jatuh. <continue>Mungkin garis leluhurmu hilang ditelan waktu. <continue>Konon, para Karui bisa bicara pada leluhur mereka. Mungkin kau harus bertanya pada mereka."}
+{"id": "63704d80d009", "tr": "Mungkin akan kulakukan... kalau mereka mau mendengar."}
+{"id": "6cb4391b0653", "tr": "Desas-desus beredar tentang nasib para Druid Skothe. <continue>Ada yang bilang dibantai, yang lain... mereka berdiam di bayang-bayang, kini terikat tujuan yang lebih gelap.  <continue>Katakan, orang liar - kisah mana yang benar?"}
+{"id": "656bafc3e4ce", "tr": "Tanyakan pada orang yang ingat – kalau masih ada yang hidup."}
+{"id": "85cc7919648f", "tr": "Dan kau? Tak ada ingatan sama sekali?"}
+{"id": "f93bed1bda0e", "tr": "Tak ada yang ingin kubicarakan.  <continue>Para Druid sudah tiada. Hanya itu yang bisa dikatakan."}
+{"id": "42db07b2dfe0", "tr": "Rasa sakit meninggalkan bekas luka, orang liar - tapi bekas luka bukan akhir dirimu. <continue>Abdikan dirimu pada Order, dan kau masih bisa menemukan kesembuhan."}
+{"id": "a08774e35a73", "tr": " Desas-desus beredar tentang nasib para Druid Skothe. <continue>Ada yang bilang dibantai, yang lain... mereka berdiam di bayang-bayang, kini terikat tujuan yang lebih gelap. <continue>Katakan, orang liar - kisah mana yang benar?"}
+{"id": "e8be77106f81", "tr": "Hanya serpihan... kabut dan ketakutan dan jeritan dalam gelap.   \r\n<continue>Bah. Para Druid sudah tiada. Hanya itu yang bisa dikatakan."}
+{"id": "cedf193dc08e", "tr": "Oriath... dulu pusat kekaisaran. Kini hanya cangkang dari apa yang dulu ada."}
+{"id": "859770db68fa", "tr": "Kau tak perlu memberitahuku, kawan."}
+{"id": "3c55ec870c15", "tr": "Aku hanya berempati. Oriath juga <i>{rumahku}.  <continue>Saat kami mencapai Utopia, Oriath akan dipulihkan ke kejayaannya. <continue>Hanya saja kali ini, ia tak akan dihancurkan oleh kehendak para dewa."}
+{"id": "388b6a2add06", "tr": "Aku ingin melihatnya... tapi maafkan skeptisismeku."}
+{"id": "5c6cfe400dba", "tr": "Aku tak berharap kau percaya hanya dengan iman. Tapi yakinlah – itu akan menjadi kepulangan yang gemilang."}
+{"id": "9a41b3655d10", "tr": "Seorang Eternal... dan bangsawan pula. Spesimen yang... menarik. <continue>Di mana kesetiaanmu, pejalan bayangan?"}
+{"id": "2d4ee6d2d273", "tr": "Bukan padamu, itu pasti."}
+{"id": "6ad6e29f9953", "tr": "Kuyakin tak pada siapa pun, mengingat riwayatmu. <continue>Tapi ada <i>{satu} yang mengikatmu. Utopia akan membawakan kebebasanmu!"}
+{"id": "0f8f81aa617b", "tr": "Tidak, tidak akan. Dan kurasa kau tahu itu sama baiknya denganku."}
+{"id": "e4970ea1a7d1", "tr": "Kalau begitu. Kurasa tak ada lagi yang perlu dikatakan."}
+{"id": "8860423167ff", "tr": "Mimpi burukku... ternyata itu nubuat."}
+{"id": "3ec9b3f72977", "tr": "Di dalam kurungan ini, kejahatan mencakar jeruji dan melolong minta dibebaskan."}
+{"id": "877f0682b577", "tr": "Ini kamar mayat bagi anak-anak yang hilang, tersembunyi dari mata ayah mereka."}
+{"id": "064a8c3dfcf8", "tr": "Sarang seorang pembuat mainan... yang berlagak seperti dewa."}
+{"id": "49a974c30185", "tr": "Hidup di tangan kanannya, Maut di tangan kirinya... dan ada pula mereka yang lolos dari sela jari Tuhan."}
+{"id": "9d4d78c11fa0", "tr": "Sesuatu yang Eternal masih bertahan di Kekaisaran ini. Pertanyaannya, bagaimana bisa?"}
+{"id": "7a30e54ad5c4", "tr": "Maka kulangkahkan kaki pertamaku menuju kutukan yang menjelma."}
+{"id": "cf117c17942d", "tr": "Bahkan kematian pun tak memberi ketenangan di tanah yang tersiksa ini."}
+{"id": "323ac8b888ce", "tr": "Beristirahatlah sekarang, jiwa yang tersiksa."}
+{"id": "304a46692191", "tr": "Seorang wanita yang rusak melampaui kemanusiaan. Aku harus menyembuhkan wabah ini sebelum menulari seluruh ciptaan Tuhan."}
+{"id": "d0fda6d1d8de", "tr": "Berani-beraninya kau bicara soal damai, penjahat? Inilah kedamaian yang pantas kau dapat dari dustamu."}
+{"id": "2801a7ce284d", "tr": "Kau tak punya apa-apa, pencuri. Bahkan nyawa yang kau sia-siakan demi dendam dan keserakahan."}
+{"id": "62c080ccae64", "tr": "Maka diberkatilah kau, putri Tuhan. Dia akan menunjukkan arti persahabatan sejati."}
+{"id": "83c84bdc36e1", "tr": "Kembali ke tempatmu, Mimpi Buruk! Kaum beriman tak perlu takut pada jenismu!"}
+{"id": "b59e704a703b", "tr": "Kau memilih jalan itu, kawan lama. Tuhan menempatkanku di ujungnya."}
+{"id": "7c468b6d50ed", "tr": "Beristirahatlah selagi bisa, nyonya penderitaan. Penghakiman takkan memberimu keringanan."}
+{"id": "abeb80d82490", "tr": "Dengan mengasingkanku, kau menjadi Genesis-ku, Dominus. Dan kini, di sinilah aku berdiri, setelah berlaksa mil dan pembunuhan, merasa terhormat menjadi Wahyu-mu!"}
+{"id": "89169ee90fbb", "tr": "Kumohon padamu, Tuhan. Bantu aku menuntun dunia ini kembali ke dalam cahaya."}
+{"id": "df03151c8655", "tr": "Mana-ku habis."}
+{"id": "319a7afb9e2d", "tr": "Aku bukan keledai pengangkut beban."}
+{"id": "2b7c573f9605", "tr": "Ah, lega rasanya."}
+{"id": "fc20d54da42a", "tr": "Pergilah bersama Tuhan!"}
+{"id": "5ce25ba5e93a", "tr": "Aku belum cukup kuat untuk memakai ini."}
+{"id": "205f6518fcd6", "tr": "Aku bingung dengan benda ini saat ini."}
+{"id": "0bdd94f5ad84", "tr": "Aku harus lebih lincah untuk memakai ini."}
+{"id": "d80b45824b21", "tr": "Rasanya tidak pantas menghancurkan ini."}
+{"id": "64841f0b26dd", "tr": "Ini bukan waktu atau tempat yang tepat."}
+{"id": "059eba43a1b1", "tr": "Sepertinya Tuhanku belum membutuhkan kehadiranku."}
+{"id": "79d91a7b3387", "tr": "Doaku pun terjawab."}
+{"id": "8aa62cc526dc", "tr": "Jalannya makin jelas di setiap langkah berdarah."}
+{"id": "c6eb8ad259a4", "tr": "Hamba rendahmu berterima kasih, Tuhanku."}
+{"id": "49a6e33ebe85", "tr": "Kepercayaanmu satu-satunya imbalan yang kubutuhkan, Tuhan Cahayaku."}
+{"id": "e74658eac1ca", "tr": "Malam harus mengalah pada siang."}
+{"id": "2c49a24ce17b", "tr": "Aku dilahirkan di tanah ini, diutus untuk tugas ini. Aku akan menang."}
+{"id": "af520743b89f", "tr": "Makin lama kau lari dari Tuhan, Fairgraves, makin terkutuk dirimu."}
+{"id": "b8e1007cb402", "tr": "Semoga air ini membasuh dosa-dosaku dan membaptisku kembali."}
+{"id": "810806f202c5", "tr": "Maafkan aku, Tuhan. Kita harus belajar untuk tidak menyalahgunakan ciptaan-Mu."}
+{"id": "5bf1be7038dd", "tr": "Hutan ini... begitu bengkok. Kuharap aku tidak terlambat membalikkan arus kebusukan ini."}
+{"id": "8f99a3032d07", "tr": "Ini bukan Ciptaan. Ini penyimpangan."}
+{"id": "583500c3431e", "tr": "Demi nama Tuhan, bau apa itu?"}
+{"id": "6c07206ba4a6", "tr": "Akan kubersihkan kotoran dari rumah Tuhan ini."}
+{"id": "965caa23b4e6", "tr": "Sebuah rumah Iman, jatuh dalam penistaan."}
+{"id": "59016c9c632d", "tr": "Kesalehan, Tuhanku? Aku yakin Kau akan menyingkap maksud-Mu pada waktunya."}
+{"id": "098f5a66db3d", "tr": "Udara di sini membara oleh murka."}
+{"id": "54bf8903d548", "tr": "Tanah di sini bergetar oleh ketakutan akan penghakiman."}
+{"id": "b6516e4ad18f", "tr": "Kebusukan menggerogoti akar gunung ini."}
+{"id": "7f0c545772ea", "tr": "Tanah ini berada di ambang Bencana."}
+{"id": "440c5448b9c6", "tr": "Sarn, tempat kelahiran Templar. Tempat yang pas untuk meluruskan segalanya."}
+{"id": "bd9f97e05b5d", "tr": "Setiap batu dipasang demi kemuliaan Tuhan. Indah!"}
+{"id": "33503e9c3c7f", "tr": "Tak seorang pun layak menderita sepertimu, Deshret."}
+{"id": "a43c9524204c", "tr": "Kita memberi pahlawan yang gugur lebih banyak kemuliaan daripada yang pernah mereka raih semasa hidup."}
+{"id": "f10befdc95ee", "tr": "Peluklah maut, Doedre, sebab dagingmulah yang menghancurkanmu."}
+{"id": "538d884bbb58", "tr": "Godaan bisa menjatuhkan bahkan orang paling mulia. Aku harus waspada."}
+{"id": "078248ce4ee7", "tr": "Jalanmu membawa kutukan, Kaom. Carilah yang lain."}
+{"id": "7658cffdca0b", "tr": "Kau melawan Maut seumur hidupmu, Malachai, padahal hanya itulah yang bisa memberimu keabadian sejati."}
+{"id": "be81cf144e16", "tr": "Bakat anugerah Tuhanmu terbuang sia-sia, Maligaro."}
+{"id": "89a257073b7e", "tr": "Tak perlu, Piety. Pergi dan lihat sendiri saja."}
+{"id": "326c07aae0d2", "tr": "Kau terpenjara oleh kesombonganmu sendiri, Shavronne."}
+{"id": "e028fc13e229", "tr": "Kini kau bebas, Voll. Pergilah bersama Tuhan."}
+{"id": "7acbe203378f", "tr": "Mati bagi Dosa!"}
+{"id": "d8742ac47362", "tr": "Kemurnian akan menang!"}
+{"id": "7819469c0dec", "tr": "Yang busuk akan tumbang!"}
+{"id": "1d0a910302da", "tr": "Terkutuklah kau!"}
+{"id": "1f12bba0aca2", "tr": "Aku butuh waktu untuk menghimpun tekadku."}
+{"id": "adb9c73fb4a3", "tr": "Apakah kotoran ini ulahmu, Casticus? Kepulanganku menandai penghakimanmu!"}
+{"id": "0fd75d8c0a6b", "tr": "Kepulanganku menandai penghakiman bagi mereka yang imannya kosong."}
+{"id": "f844f4cc00da", "tr": "Cemoohan penuh bencimu tak punya tempat di tanah Tuhan."}
+{"id": "7a6cb613afb2", "tr": "'Sains' Piety mungkin membantu menyingkap kebenaran dunia ini. Tuhan memang punya selera humor."}
+{"id": "990ff5f01d02", "tr": "Seharusnya kau menatap Tuhan saja."}
+{"id": "fdbaa189180f", "tr": "Akhirnya aku pulang, hanya untuk menemukan kekacauan dan darah."}
+{"id": "efbf0a22ca88", "tr": "Para calon Templar takkan lagi menanggung penghinaanmu."}
+{"id": "332b4c65c28f", "tr": "Aku bersumpah di hadapan saudara-saudaraku akan kembali, dan kini aku kembali."}
+{"id": "4d41d7797bd8", "tr": "Saat penghakiman kian dekat."}
+{"id": "74627719f441", "tr": "Avarius! Hadapi aku!"}
+{"id": "ba2465e7e701", "tr": "Dan begitulah jadinya!"}
+{"id": "a740820bd52d", "tr": "Ketika Tuhan kehilangan arah, kaum taat harus menuntun-Nya kembali ke jalan!"}
+{"id": "d484eb98463b", "tr": "Melawan Tuhanku sendiri dan mendengar dusta dari kebalikan-Nya... apakah aku orang bodoh?"}
+{"id": "390a89121667", "tr": "Apa yang telah kuperbuat, demi kutukan?"}
+{"id": "ae31a073b417", "tr": "Kebaikan apa yang tersisa dari ordo kita?"}
+{"id": "27cb279ddd3d", "tr": "Selalu ada harapan. Selalu ada penebusan. Bahkan ketika semuanya tampak hilang."}
+{"id": "cfc5851666db", "tr": "Kaummu akan menanggung murkaku atas perbuatanmu!"}
+{"id": "787edbeeda86", "tr": "Akan kubersihkan tempat ini dari warisan sucinya."}
+{"id": "4626989ce410", "tr": "Aku terus mengabdi sebagai alat Tuhan."}
+{"id": "a9e07ac87484", "tr": "Majulah, Sang Rakus! Hadapi murka Tuhan!"}
+{"id": "6659052d401a", "tr": "Apakah imanku selama ini dusta? Tuhanku, seorang penipu, terlalu lemah untuk mengalahkan Sang Rakus..."}
+{"id": "c1ccc30c5740", "tr": "Kebenaran dunia ini kian jelas, satu kisah demi satu kisah."}
+{"id": "3439aa7bf524", "tr": "Di sinilah aku dilahirkan kembali. Merupakan kehormatan bagiku membersihkannya dari kejahatan."}
+{"id": "e2a31c89f25e", "tr": "Aku kembali ke pengasingan, rendah hati dan terguncang."}
+{"id": "fbe48c6e5988", "tr": "Caruso... ya, aku bertemu putramu. Suatu hari akan kuceritakan padanya tentang kematianmu."}
+{"id": "0255f1325146", "tr": "Dewa dan kejahatan menimpa umat manusia, sementara aku memungut kertas."}
+{"id": "27543bb777f9", "tr": "Dunia runtuh. Aku harus mengumpulkan kepingannya."}
+{"id": "916f35910ade", "tr": "Rupanya aku hanyalah bidak dalam benturan para dewa."}
+{"id": "89913a97fee7", "tr": "Kejahatan telah kembali ke tempat penuh keputusasaan ini."}
+{"id": "41345595fb73", "tr": "Perang suci terakhir kita meraih kemenangan pertamanya."}
+{"id": "5af1d0f142da", "tr": "Manusia kambing yang tersiksa dan bengkok itu layak menerima rahmat Tuhanku, bukan rahmatmu."}
+{"id": "b7d9ee137508", "tr": "Andai kau tidak menghalangi jalan waktu itu, Piety, semuanya mungkin berakhir berbeda... bagi kita semua."}
+{"id": "3c2fd7fba936", "tr": "Ada makhluk yang berada di bawah rahmat Tuhan. Membusuklah dalam racun menjijikkanmu."}
+{"id": "4197654f3dfe", "tr": "Perlindungan Azmeri telah runtuh! Aku harus mencari jalan lain."}
+{"id": "49396e1d0fae", "tr": "Akan kubawa perang suci ini ke lautan itu sendiri!"}
+{"id": "9e1ce6c16e3e", "tr": "Tuhan Cahaya, tahanlah laut, agar aku bisa membunuh raja penipunya!"}
+{"id": "2421ab88a258", "tr": "Kuterima hadiah ini agar sesuatu dari yang tak berdosa tetap hidup."}
+{"id": "c93217d02ae3", "tr": "Mereka yang tak berdosa terus menderita. Wraeclast harus diluruskan."}
+{"id": "47ce4883de86", "tr": "Rumah iman yang ternoda ini akhirnya akan menyingkap rahasianya."}
+{"id": "89543fc6c257", "tr": "Sebuah penglihatan mimpi, fana di mataku..."}
+{"id": "8e6a88add420", "tr": "Ha! Si pembuat mainan bersembunyi di antara mainannya."}
+{"id": "2cbbe9956820", "tr": "Tirai dusta dan mimpi menyelimuti pandanganku."}
+{"id": "6ff9d7423482", "tr": "Kejahatan boleh bersembunyi, tetapi cahaya akan menemukannya."}
+{"id": "25dca6703376", "tr": "Api keserakahan menyala abadi di hati mereka yang tak layak."}
+{"id": "8125399c93f0", "tr": "Si penipu ini kini akan mengabdi pada tujuan kita."}
+{"id": "d883a298e551", "tr": "Greust, jika kau mendapati dewa-dewamu kurang, Tuhan sejati masih menanti."}
+{"id": "c66e36f42054", "tr": "Mungkin kisah-kisah ini lebih dari sekadar mitos."}
+{"id": "f0d1e6753fac", "tr": "Gruthkul, pergilah ke anak-anakmu, dan jangan berputus asa lagi."}
+{"id": "bfb5b134b8f1", "tr": "Aku pernah melihat tempat ini dalam penglihatan kehancuranku."}
+{"id": "c479a6ee45ac", "tr": "Aku menyaksikan sebuah keajaiban."}
+{"id": "93fd81c5eff6", "tr": "Semakin dalam ke sarang Nafsu... aku akan teguh melawan godaan."}
+{"id": "78be2c92cd21", "tr": "Aku abdi Tuhan. Aku terbiasa menolak godaan."}
+{"id": "3dd07a53e533", "tr": "Kebusukan baru apa lagi ini?"}
+{"id": "03bf90a912aa", "tr": "Rupanya sudah menjadi penebusanku untuk menanggung segala kekotoran dunia ini."}
+{"id": "917cf2d656ed", "tr": "Penyihir najis itu takkan lagi meracuni tanah ini."}
+{"id": "e2ed335e4867", "tr": "Nak, aku pernah melihat kebangkitan. Itu mengerikan, bukan indah."}
+{"id": "fc9536fc7dd9", "tr": "Kesetiaanmu tak terbalas. Pergilah kepada Tuhan, jika Dia sudi menerimamu."}
+{"id": "c61efa02540d", "tr": "Benih yang suci bagi agama palsu."}
+{"id": "1b0310cc0dcd", "tr": "Iman mengalahkan rasa takut."}
+{"id": "e5eefafe5b64", "tr": "Mungkin ada yang telah membasuh dosamu, Piety, tapi aku takkan pernah lupa apa yang kau lakukan di sini."}
+{"id": "a3fef8d3741a", "tr": "Dingin disentuh, dan di dalamnya, seluas malam."}
+{"id": "68cfda55addd", "tr": "Iman dan solidaritas berjalan beriringan. Persaingan remeh menghancurkan bahkan prajurit terkuat."}
+{"id": "d6931af92043", "tr": "Aku benar-benar menjadi bidah, bermain-main dengan alkimia busuk."}
+{"id": "c54e215cde40", "tr": "Jalan kebenaran penuh dengan pengorbanan."}
+{"id": "3a5fc45ae29e", "tr": "Kau mengorbankan putrimu sendiri demi tujuan itu?"}
+{"id": "0b9d29dcc6ee", "tr": "Mungkin, untuk sekali ini, ada kebaikan yang lahir dari alkimia Trarthan yang keji ini."}
+{"id": "9edf6080384b", "tr": "Ke jantung kegelapan, sekali lagi kulangkahkan kaki."}
+{"id": "042bfe2c849a", "tr": "Menembus kegelapan dan darah, dengan murka!"}
+{"id": "9baba4f1019f", "tr": "Mimpi buruk mengerikan ini harus diakhiri!"}
+{"id": "95daf2d8e82c", "tr": "Beristirahatlah sekarang, saudaraku. Tuhan akan menjadi hakimmu."}
+{"id": "e9c02b8132a1", "tr": "Aku tahu kau akan menemukan jalan kebenaran lagi, Tuhan Cahayaku. Suatu kehormatan bertarung di sisimu!"}
+{"id": "e64051113055", "tr": "Lepaskan Tuhanku, iblis!"}
+{"id": "0b1f4ee1b646", "tr": "Pekerjaan panjang kita akhirnya selesai. Keindahan kembali ke rumahku."}
+{"id": "95a857316ae4", "tr": "Meski tak seberapa artinya, Tuhanku, kau mendapat pengampunan dari pengikutmu yang paling setia."}
+{"id": "4191d4756595", "tr": "Seperti melangkah ke dalam mimpi..."}
+{"id": "6e6caab3903f", "tr": "Tuhan Cahaya, bawalah jiwa yang tersiksa ini menuju kebebasan."}
+{"id": "d2d25967d146", "tr": "Sang hakim harus lebih dulu menghakimi dirinya sendiri!"}
+{"id": "14b841d24c0e", "tr": "Hanya Tuhan yang bisa membebaskanmu dari tempat ini."}
+{"id": "0a1732a0015b", "tr": "Kau bukan penentu Keadilan. Tuhanlah yang menentukan."}
+{"id": "5d345bc88910", "tr": "Hanya Tuhan yang tahu duka apa yang menghadang jalan yang harus kita tempuh."}
+{"id": "d2728d11f232", "tr": "Langkah pertama membawa moralitas ke alam kegilaan ini."}
+{"id": "f2a2a5ed5187", "tr": "Bintang-bintang menghiasi alam Tuhan. Tak pernah menjadi milikmu untuk dikendalikan."}
+{"id": "87b7ef19a4be", "tr": "Nyawa dan raga adalah anugerah bagi manusia fana. Tuhan mencabut apa yang tak pernah jadi milikmu."}
+{"id": "2c23bcbc331a", "tr": "Kurangnya imanmu membiarkan rasa takut menguasaimu, High Templar. Aku kasihan padamu."}
+{"id": "9a9b3ba9d9fe", "tr": "Suatu hari, kita akan merebut kembali Oriath."}
+{"id": "e8b4bfacb256", "tr": "Hei, cantik. Hah. Kebanyakan orang mengenaliku. Aku Gianna. Pernah tampil di Chitus Theatre, saat kau masih bisa keluar rumah tanpa dibuntuti polisi rahasia Templar. Aku berperan sebagai Shavronne di <italic>{An Axiom Tragedy}. Aku memerankan Dialla, Ratu Gemling, di <italic>{Purity Tales}, dan nona jelita Merveil di <italic>{Daresso and Merveil}, yang hampir saja membuatku dinominasikan meraih 'Tario. \r\n\r\nTidak? Bukan penggemar teater, ya? Itu-... Tidak apa-apa. Babak kisahku itu sudah berakhir, tapi aku selalu mencari peran hebat berikutnya. Tak ada yang semenegangkan membaur di tengah orang-orang, dan melihat apakah kau memang bisa lolos sebagai orang sungguhan."}
+{"id": "c6b3480ad296", "tr": "Aku tidak merencanakan hidup sebagai penjahat. Ya, kebanyakan orang seprofesiku akhirnya mengemis atau mencuri, tapi kariku sedang menanjak, sampai aku dituduh <italic>{Pecuniary Lust} dan diasingkan.\r\n\r\nKebetulan Bos, elite budaya yang ia adalah, pernah menonton beberapa pertunjukanku. Ia pasti melihat kemampuanku menjiwai peran apa pun, menjadi bukan hanya tokohnya, tapi orangnya. Kudengar ia sendiri pelaku seni pertunjukan semasa mudanya. Jelas ia punya mata tajam untuk bakat. \r\n\r\nAku ingin sekali bermain dialog dengannya. Naskah bagus susah dicari di sekitar sini, tapi aku menemukan satu karya Bestel yang mengambang di buih. Tidak terlalu menarik, dan jujur saja terlalu fokus pada lekuk tubuh tokoh utama wanita dalam arahan panggungnya, tapi lumayan lah.\r\n\r\nSayang, Kurai yang mengatur jadwal Bos, dan kudengar jadwalnya penuh tanpa batas. Bayangkan punya kerjaan menguntungkan berbulan-bulan ke depan! Seorang pemain hanya bisa bermimpi..."}
+{"id": "22cfbea7cbca", "tr": "Sial benar nasibku! Tentu saja kau yang ditempatkan di kontrakku. Memangnya kau tahu apa soal teater? Sandiwara terkutuk itu? Yang tak boleh disebut namanya oleh pemain mana pun, kalau tak mau dilahap hantu yang menghantuinya?\r\n\r\nKonon penulis sandiwara itu menulisnya saat teler berat karena ergot. Tentu ia tak sadar, dan mati begitu menulis kata terakhir. \r\n\r\nSandiwara itu, yang namanya takkan kusebut, tentang seorang gadis cantik yang terseret ke dunia di bawah pasir Vastiri, tempat orang mati membangun kota dari tulang. Ia menikahi sebuah patung, menjadi ratu kota itu, lalu kulitnya mengelupas dan seratus versi mungil dirinya berhamburan keluar. Gila total. \r\n\r\nNaskah itu dikunci bersama karya-karya lain yang dianggap tak pantas oleh Templar, dan aku harus mendapatkannya."}
+{"id": "3ac497123cd2", "tr": "<italic>{Marilla menoleh ke wajah kekasihnya yang tak bergerak dan mengucapkan kata-kata suci:\r\n\r\nMarilla: Dua jadi satu, satu jadi banyak, untuk mengaduk dunia di bawah bukit pasir yang menggelegar. \r\n\r\nTubuh Marilla pecah seperti porselen, tiap serpihan menjadi Marilla. Tiap Marilla baru pecah lagi, dan lagi, tiap serpihan menjadi utuh. Panggung dibanjiri Marilla. Semuanya Marilla. Patung itu bangkit dan keluar dari sisi kanan panggung. \r\n\r\nTamat.}\r\n\r\nWow. Maksudku... wow. Itu sesuatu! Ya, kan? Itu... itu sesuatu, kan? \r\n\r\nSepertinya aku akan menekuni karya yang tidak dilarang saja dulu, sebenarnya. Terima kasih, ya."}
+{"id": "377a77b9e8c5", "tr": "Kau lagi yang mengurus kontrakku? Kukira aku secara khusus minta orang yang paham seni! Sudahlah. Ini cuma kerjaan. Yah, aku yakin kau sudah membaca bahan yang diperlukan, tapi aku ingin sekali ngobrol sebentar. \r\n\r\nSaat aku bekerja di Theopolis Thespian Society, ada seorang wanita tua, tua, <italic>{tua}. Maksudku, <italic>{paling tidak} empat puluh tahun. Dia penjahit kami. Dia membuat kostum yang mirip sekali dengan aslinya. Seragam Blackguard, pakaian Templar, apa saja. Nah, suatu hari dia lenyap, tapi kostumnya tertinggal. \r\n\r\nAku ingin mendapatkan kostum-kostum wanita tua itu. Begitu... meyakinkan! Dengan itu, akan jauh lebih mudah menyelinap ke dalam peran tanpa ketahuan."}
+{"id": "a0c78b6cf87d", "tr": "Entah bagaimana dia melakukannya. Tiap pakaian cocok sempurna dengan aslinya. Hampir seperti-...apa!? <italic>{Milik Templar Logistics Office}!? Ini asli! Wanita itu mencuri seragam sungguhan! Pantas saja semuanya selalu tampak asli. Pantas juga kami tak pernah melihatnya lagi. \r\n\r\nYah, kerugiannya jadi keuntungan kita!"}
+{"id": "007981003d2a", "tr": "Aku tahu dekorasi panggung saat melihatnya."}
+{"id": "6994d3df51cc", "tr": "Mereka menyembunyikan sesuatu. Lihat."}
+{"id": "cdc96c7d46e4", "tr": "Itu cuma properti. Ada yang janggal."}
+{"id": "330ecdfd2606", "tr": "Ada yang tidak beres dengan ini... Hmm."}
+{"id": "08ba948db9e9", "tr": "Akan lebih mudah dilihat dengan pencahayaan panggung yang benar..."}
+{"id": "79aa3417f9a7", "tr": "Semua waktu yang kuhabiskan menyipitkan mata ke kartu isyarat melatihku untuk ini."}
+{"id": "17692d6070fa", "tr": "Kembali ke barisan, prajurit! Aku yang akan memeriksa!"}
+{"id": "e5363ecc26e8", "tr": "Aku bilang kau boleh bicara? Biar aku yang urus."}
+{"id": "1ebf0a71dd4f", "tr": "Diam. ... Lihat? Tidak ada apa-apa. Akan kutunjukkan."}
+{"id": "80dabfde21dc", "tr": "Kau mabuk, prajurit?! Tidak ada apa pun di seberang."}
+{"id": "11812a70ba5b", "tr": "Tetap dalam formasi! Ini latihan!"}
+{"id": "3c26bfcb6e65", "tr": "Patuhi perintah! Aku yang memimpin!"}
+{"id": "a12997e8988e", "tr": "Aku tak dengar apa-apa, tapi kita lihat saja."}
+{"id": "cacf8506642d", "tr": "Oi, pelankan suara. Kita jadi saling menakuti. Nih, kubuktikan."}
+{"id": "f075f5645f8f", "tr": "Jangan paranoid. Lihat, tak ada apa-apa di sini..."}
+{"id": "4bac5cc54edf", "tr": "Kau cuma mabuk, kawan. Lihat, pasti kosong."}
+{"id": "54bff8d96d63", "tr": "Mungkin cuma tikus. Takut tikus? Kita lihat saja!"}
+{"id": "1e699eeaf53c", "tr": "Nah, kau cuma berhalusinasi. Mana mungkin ada apa-apa di sini?"}
+{"id": "49d1a05b1553", "tr": "Kurangi minum eliksirnya. Tak ada apa-apa di sini. Perhatikan."}
+{"id": "518b28c74484", "tr": "Asap itu memengaruhi penilaianmu. Akan kubuktikan."}
+{"id": "4d7c84697966", "tr": "Mungkin cuma bayangan, tapi akan kupastikan."}
+{"id": "091de76e0463", "tr": "Mungkin sebaiknya kau istirahat. Biar aku yang periksa."}
+{"id": "64d7b13ae2f3", "tr": "Fenomena halusinasi. Apa pun yang kau lihat juga begitu."}
+{"id": "5795280fe2cb", "tr": "Mendengar suara-suara memang efek samping yang umum, tapi untuk memastikan..."}
+{"id": "59517589563c", "tr": "Fokusku ada di tempat lain."}
+{"id": "56bde469c001", "tr": "Aku harus menyelesaikan ini dulu."}
+{"id": "c36c5b2c4b84", "tr": "Pertunjukan bagus tak bisa dikejar-kejar."}
+{"id": "4f2d2877082b", "tr": "Karya bagus butuh waktu."}
+{"id": "3439845a2fb8", "tr": "Tolong bersabarlah."}
+{"id": "cfcc268ea6ab", "tr": "Lindungi pemeran utama wanitamu."}
+{"id": "6bf3f1d68ce3", "tr": "Hei, kau mengganggu pertunjukan hebat."}
+{"id": "e187c67f72e5", "tr": "Sangat mengganggu dan menyebalkan."}
+{"id": "04bf9d987719", "tr": "Jahat. Jahat jahat jahat."}
+{"id": "7e645cc73567", "tr": "Kita dalam masalah."}
+{"id": "ce2fffc2dfd4", "tr": "Kami cuma lihat-lihat, sumpah!"}
+{"id": "0fd00d320ae5", "tr": "Exile? Kami butuh kau untuk ini!"}
+{"id": "c427b80a2a1b", "tr": "Penjaga! Angkat senjata!"}
+{"id": "3e0ad08f274b", "tr": "Musuh datang ke arah kita!"}
+{"id": "194e7c223abc", "tr": "Antiklimaks sekali."}
+{"id": "556e24ca0ce7", "tr": "Seharusnya latihan lebih banyak."}
+{"id": "2cbfdc388bff", "tr": "Akhir cerita itu sudah kelihatan dari jauh."}
+{"id": "78101745ce0f", "tr": "Apa, tak ada plot twist?"}
+{"id": "6ec416bceb42", "tr": "Aku selalu tahu aku bakal memukau mereka."}
+{"id": "ff6d903cdb45", "tr": "Oooh, cantik sekaliii."}
+{"id": "768cd872b8e1", "tr": "Itu memberiku ide untuk sebuah karakter."}
+{"id": "0f796c608fe0", "tr": "Temuan yang bagus sekali."}
+{"id": "548b5468c7f3", "tr": "Siapa menemukan, dia memiliki, ya?"}
+{"id": "941c5dd22eae", "tr": "Matamu jeli soal barang-barang cantik, ya?"}
+{"id": "b9d0b1ce21bf", "tr": "Sst. Kita tak mau ada penonton."}
+{"id": "ef1f42eb8489", "tr": "Pelankan suara. Masih banyak yang harus dikerjakan."}
+{"id": "556b888f311f", "tr": "Diam, atau kita harus mengakhirinya lebih awal."}
+{"id": "6955c9df7e44", "tr": "Ini jauh lebih menegangkan dari yang kusuka."}
+{"id": "7849ac3ce652", "tr": "Itu tanda kita untuk pergi!"}
+{"id": "f6bf3aed3d44", "tr": "Menuju pintu keluar!"}
+{"id": "8da89ebcc9db", "tr": "Lari!"}
+{"id": "66dd78918d7e", "tr": "Nah, sekarang kita berimprovisasi!"}
+{"id": "5aa7d06fe71b", "tr": "Bagus, rencananya gagal! Lari!"}
+{"id": "4a984f82c667", "tr": "Gawat! Kita harus bergegas!"}
+{"id": "365fd336c945", "tr": "Dan di sana, di hadapannya, ada semua yang ia inginkan..."}
+{"id": "6329cb224b7a", "tr": "Mereka begitu dekat, hampir bisa merasakannya."}
+{"id": "5703a9f608ab", "tr": "Di kebanyakan sandiwara, di sinilah aku akan mengkhianatimu. ... A-... Aku tidak akan mengkhianatimu."}
+{"id": "7217eb3e5b2c", "tr": "Inilah yang kita cari. Silakan."}
+{"id": "bdca357dd316", "tr": "Nah? Jangan biarkan penonton menunggu!"}
+{"id": "b2ecad085439", "tr": "Di bagian ini kau akan mengkhianatiku. Tolong jangan."}
+{"id": "54cd4899f07f", "tr": "Sekarang tinggal menuju pintu keluar."}
+{"id": "f47b34306014", "tr": "Lega rasanya. Entah kenapa aku selalu mengira ada jebakan."}
+{"id": "8bcafa29624b", "tr": "Orang punya selera yang aneh, bukan?"}
+{"id": "f314e13a21b3", "tr": "Hadirin sekalian, pertunjukan akan segera dimulai."}
+{"id": "525ca26bc1da", "tr": "Ikuti naskah dan capai posisimu."}
+{"id": "55d203480166", "tr": "Tarik napas dalam sebelum kita masuk. Mungkin yang terakhir."}
+{"id": "41e233a7bfda", "tr": "Fokus. Atur napasmu dan bergeraklah dengan hati-hati."}
+{"id": "03ddeedf39c1", "tr": "Tenang saja. Ini baru babak pemanasan."}
+{"id": "faf2999e85b7", "tr": "Daaan, adegan selesai!"}
+{"id": "199a5f69be02", "tr": "Beri hormat! Itu luar biasa!"}
+{"id": "6ffef8cbcaf2", "tr": "Bagaimana kalau tepuk tangan yang meriah, hah?"}
+{"id": "3114c1b0dd63", "tr": "Demi Innocence, aku suka akhir yang bahagia."}
+{"id": "aa49a07d7ea5", "tr": "Tanpa cela! Memukau! Pertunjukan luar biasa! Dan kau juga cukup bagus!"}
+{"id": "ce8120907292", "tr": "Tunggu, apa itu!?"}
+{"id": "6195f62d82c1", "tr": "Lihat! Di sana! Bukan, di sana!"}
+{"id": "9d1163034c85", "tr": "Mereka berusaha menyembunyikan sesuatu!"}
+{"id": "22c7b3270b5e", "tr": "Aku tahu ada yang tidak beres di sini, aku cuma butuh sedikit waktu!"}
+{"id": "99b2311a9e2d", "tr": "Banyak usaha dikerahkan untuk menyembunyikan sesuatu di sini!"}
+{"id": "44665cd3dc39", "tr": "Palsu yang meyakinkan di sini! Apa yang mereka sembunyikan!?"}
+{"id": "6355c4d04171", "tr": "Buka! Biarkan mereka lewat! Oh, biar aku saja!"}
+{"id": "78a249d7cd49", "tr": "Mundur! Akan kuhadapi mereka sendirian!"}
+{"id": "98e40238223e", "tr": "Beri jalan! Aku harus memasukkan bala bantuan!"}
+{"id": "90e25a8d5f98", "tr": "Beri jalan! Aku punya rencana!"}
+{"id": "e70e283a2efd", "tr": "Mereka bersama kita!"}
+{"id": "82b24a59a8c2", "tr": "Aku akan buka jalannya, dan kalian tangkap mereka hidup-hidup!"}
+{"id": "2c31d6f07df2", "tr": "Kita masukkan mereka ke sini, kawan-kawan!"}
+{"id": "b01716276a22", "tr": "Tunggu, bukannya mereka di pihak kita!? Memang iya, kan!?"}
+{"id": "acf3b9ca0f6c", "tr": "Tak bisa menjangkau mereka dari sisi ini! Buka saja!"}
+{"id": "14c9bdf6002f", "tr": "Kalau kita biarkan lewat, mereka akan terlalu bingung untuk bertarung!"}
+{"id": "a3d4d2248269", "tr": "Oi, bos mau kita buka pintunya!"}
+{"id": "38ed77e22abd", "tr": "Aku tak takut, kawan! Aku buka sekarang!"}
+{"id": "96c6bafa22d1", "tr": "Beri jalan! Kita akan merebut ichor mereka!"}
+{"id": "4b742951b619", "tr": "Mereka memohon dikorbankan! Kita biarkan saja!"}
+{"id": "cbd805c67a57", "tr": "Daging mereka menuntut jalan! Kita harus patuh!"}
+{"id": "aaa37cb7ee42", "tr": "Kita harus bersatu! Buka gerbangnya!"}
+{"id": "076bced25d7f", "tr": "Perpisahan itu tipu daya! Buka jalannya!"}
+{"id": "36d16eae6ecf", "tr": "Mereka menguji iman kita! Biarkan iman melindungimu!"}
+{"id": "4179cbd60eaf", "tr": "Jembatan naik!"}
+{"id": "c8246f30db3c", "tr": "Memasang penyeberangan!"}
+{"id": "c13930aa7335", "tr": "Menjembatani celah!"}
+{"id": "6e5d8f472a55", "tr": "Kita harus menyeberang begitu siap!"}
+{"id": "3084892b6e55", "tr": "Kalau ini rusak, kita berimprovisasi!"}
+{"id": "1ef4c1acafb8", "tr": "Hal begini selalu rusak saat semua orang menonton!"}
+{"id": "20d37c8fbac2", "tr": "Aku bisa memerankan seribu peran, tapi tidak sekaligus!"}
+{"id": "fa27d9ceba7b", "tr": "Kesempurnaan tak bisa dikejar-kejar!"}
+{"id": "68f831dc8a13", "tr": "Tidak lihat aku sedang sibuk!?"}
+{"id": "9ec22f6eb95f", "tr": "Waktunya buruk! Benar-benar buruk!"}
+{"id": "e17ba1a58a6f", "tr": "Aku sedang sibuk sekarang!"}
+{"id": "4e956a5bee5a", "tr": "Aku butuh pemeran pengganti!"}
+{"id": "e8a87f51f00e", "tr": "Menyingkir dari mukaku! Sekarang!"}
+{"id": "15de06afc09e", "tr": "Lakukan sesuatu atau ini akan makan waktu selamanya!"}
+{"id": "11393e91d287", "tr": "Terlalu kasar! Jauh terlalu kasar!"}
+{"id": "048151b8386b", "tr": "Keamanan datang!"}
+{"id": "292ff5db29c6", "tr": "Biarkan kami lewat, atau hadapi kematianmu!"}
+{"id": "4a3742ff6e22", "tr": "Ini adegan terakhirmu!"}
+{"id": "2d8307683dff", "tr": "Mereka terus berdatangan!"}
+{"id": "d4e9f9c588e3", "tr": "Tinggalkan kami sendiri!"}
+{"id": "d7db9530c6f7", "tr": "Tak ada babak kedua!"}
+{"id": "1d724d40dc73", "tr": "Seolah mereka lupa mereka penjahatnya! Tunggu... Apa mereka penjahatnya? Bukan, ya, mereka penjahatnya."}
+{"id": "be383db8e189", "tr": "Jangan berhenti bergerak!"}
+{"id": "79a50f0e8492", "tr": "Terus begitu, Exile!"}
+{"id": "44f756a2da17", "tr": "Spektakuler! Teruskan!"}
+{"id": "afa6117cc203", "tr": "Pastikan itu bukan penghargaan anumerta!"}
+{"id": "745cd0f522bc", "tr": "Temuan bagus, tapi bukankah kita harus pergi!?"}
+{"id": "e6532d6e8bd4", "tr": "Ayo, rakus!"}
+{"id": "551c7e6f29ab", "tr": "Jangan silau oleh semua yang berkilau!"}
+{"id": "fb930f2fcc28", "tr": "Cepat selesaikan! Aku tak mau ini jadi peran terakhirku!"}
+{"id": "063331999f56", "tr": "Itu dia! Cepat!"}
+{"id": "5340b109a44b", "tr": "Ada di sana! Ambil!"}
+{"id": "e6879c111c2f", "tr": "Ambil! Aku tak tahan ketegangannya!"}
+{"id": "b4f622a1adac", "tr": "Ada di sana! Ambil selagi bisa!"}
+{"id": "b411df2941c3", "tr": "Kita sudah begitu dekat! Ketegangannya terasa!"}
+{"id": "b833968deb18", "tr": "Sempurna! Sekarang menuju klimaks!"}
+{"id": "8846fe3c81cf", "tr": "Bagus! Sekarang lari ke pintu keluar!"}
+{"id": "c5d4c8a54ebe", "tr": "Tak ada waktu untuk pujian! Pergi!"}
+{"id": "c799be55c905", "tr": "Semoga kau tidak menunggu tepuk tangan!"}
+{"id": "fa61857e4777", "tr": "Seorang bintang, seperti biasa!"}
+{"id": "b27cd64c8d7d", "tr": "Bintangmu telah tiba!"}
+{"id": "5cc6f0e13d2f", "tr": "Aku di sini!"}
+{"id": "ca5d583772dc", "tr": "Oh, baiklah kalau begitu!"}
+{"id": "8b5475cab206", "tr": "Courts belum diamankan. Bersiaplah untuk bentrok. Para abominasi yang ditinggalkan Kitava sudah melongo sejak kehancurannya, tapi mereka masih mudah mengamuk jika diprovokasi."}
+{"id": "d9c5e503de0a", "tr": "Vault of Venarius sudah disegel bertahun-tahun. Tak ada yang tahu apa isinya."}
+{"id": "1fa21f94199a", "tr": "Aku berdiri di yang ini. Kau berdiri di yang satunya, exile!"}
+{"id": "271a644b0fd4", "tr": "Namaku Kirac, pelacak dan perwira di Citizen Vanguard baru Oriath. Kami garis depan, memastikan makhluk seperti Kitava dan Innocence takkan pernah menyergap kami lagi. Templar menyembunyikan sifat sejati dunia dari rakyat, tapi sekarang rahasianya sudah terbongkar, dan kami akan terus waspada. Atau satu mata waspada, dalam kasusku."}
+{"id": "69243e0804b6", "tr": "Akan kukatakan langsung, Godslayer. Aku punya masalah, dan mungkin hanya kau yang bisa membantu. \r\n\r\nAdik laki-lakiku, Baran, bergabung dengan seorang radikal bernama Zana Caeserius beberapa waktu lalu. Dia cukup terkenal di beberapa tempat. Banyak yang pernah bekerja dengannya akhirnya jadi kurang waras, mengoceh di sudut jalan atau menghadang warga acak... kau paham kenapa aku khawatir. Aku punya alasan percaya dia bekerja dari bekas Templar Laboratory di dekat Square. Ikut aku ke sana sekarang."}
+{"id": "562d7c455e99", "tr": "Demi pantat emas berotot Innocence! Apa itu tadi?!"}
+{"id": "52d7d2e53b26", "tr": "Adikku pernah menyebut alat seperti itu dalam surat-suratnya. Katanya alat itu dipakai membuka jalan ke negeri-negeri jauh, apa pun maksudnya... Bagaimanapun cara kerjanya, jelas berbahaya kalau bisa meledak seperti itu. Kita harus bekerja jauh dari warga sipil. Aku akan meminta satu tim tukang dan insinyur. Dengan catatan di laboratorium ini, kita bisa membuat alat serupa. Hideout-mu cocok sebagai markas. Ya, aku tahu di mana itu. Aku naik pangkat sebagai pelacak, ingat."}
+{"id": "7a1dff168899", "tr": "Konon ini dibangun atas perintah High Templar terdahulu bernama Venarius. Jika komponen mustahil yang kita butuhkan ada di alam fana ini, pasti ada di Vault of Venarius di Reliquary.\r\n\r\nKita harus menemukan kunci Vault itu. Dominus adalah High Templar berikutnya, jadi dialah yang menyatakan usaha pendahulunya sesat dan menyegelnya sebagai penistaan. Omong kosong untuk mengamankan rahasianya sendiri, pasti. Orang seperti dia akan menyimpan kuncinya dekat-dekat. Firasatku, kunci itu ada di bekas kantornya di Templar Courts. Ayo ke sana."}
+{"id": "fa876fd53549", "tr": "Cari dan hancurkan, kawan-kawan. Kita bukakan jalan!"}
+{"id": "f86ff3138a3b", "tr": "Itu kantor orangnya sendiri. Geledah mejanya."}
+{"id": "e7528e13cabd", "tr": "Itu yang kita butuhkan. Ayo ke Reliquary di seberang Oriath Square."}
+{"id": "c9fe4bd81612", "tr": "Ada bau menghantui di udara... waspadalah."}
+{"id": "ace69db50cd2", "tr": "Kawan-kawan! Bunuh semua yang bergerak... kecuali kita."}
+{"id": "151423f4de8e", "tr": "Kurasa aku bisa menyatukan semuanya dengan mengikuti cetak biru yang kita temukan. Hati-hati. Ini mungkin berhasil sempurna, atau meledak. Dari yang kita lihat, bisa jadi malah keduanya."}
+{"id": "fd0f54bbe569", "tr": "Alatnya tampak stabil sekarang, meski aku tak tahu ke mana portalnya mengarah. Naluri pelacakku biasanya memberi arah, tapi aku hanya merasa pusing memikirkannya... Surat terakhir Baran menyertakan peta batu kecil yang dipahat kasar agar aku bisa menyusulnya jika terjadi sesuatu. Ukirannya dulu tak masuk akal, tapi sekarang aku mengerti.\r\n\r\nMasukkan peta ini ke mesin. Entah bagaimana, aku yakin itulah tujuan kita."}
+{"id": "d37340b6a496", "tr": "Aku menemukan peta khusus di Templar Laboratory dekat alat lama. Kurasa kita bisa melengkapinya untuk mencatat kemajuan kita."}
+{"id": "0ed676822778", "tr": "Jika Caeserius masih hidup, akan kulacak dia, dan kuserahkan dalam rantai untuk diadili. Bukan hakku memutuskan apakah berkeliaran di Oriath dengan teknologi mistis yang meledak itu kejahatan yang layak dipenjara. Magistrate warga yang baru yang akan menanganinya."}
+{"id": "9f06185fca83", "tr": "Aku berniat membawa Caeserius ke para Magistrate, tapi sepertinya Baran dalam masalah besar. Ini bertentangan dengan posisiku di Citizen Vanguard, tapi kurasa aku sudah berhak atas sedikit kelonggaran. Kita sebaiknya bekerja dengannya sampai adikku terselamatkan."}
+{"id": "c66370c6b5b4", "tr": "Caeserius berotak jernih. Aku mulai berpikir reputasinya sebagai radikal itu tidak adil. Menurut semua catatan, soal makhluk 'Elder' yang dikalahkannya bersama para exile, dia mungkin telah berjasa bagi Wraeclast, dan tak seorang pun tahu. Tentu pendapat itu bergantung pada apakah mereka jujur, dan apakah adikku bisa diselamatkan."}
+{"id": "9d23a9780c2d", "tr": "Dalam hatiku, aku memang menyalahkannya atas apa yang menimpa Baran. Kalau dia sekadar mati, itu lain cerita, tapi dia di luar sana menderita kegilaan abadi karenanya. Aku tak bisa menyangkal kepahitan itu. Namun, tugas memanggil. Orang-orang yang kita punya hanyalah ini. Kalau kita coba menjelaskan semua ini kepada para Magistrate warga, Caeserius akan dikurung karena bergaul dengan penjahat, dan kita semua dimasukkan ke rumah sakit jiwa karena cerita liar kita. Kita harus menghadapi 'Sirus' ini bersama, dendam dikesampingkan."}
+{"id": "1f3b9b64c5bd", "tr": "Aku menyimpan pendapatku sendiri soal Zana, terima kasih. Eh, Caeserius, maksudku. Namun, sepertinya ada yang melapor ke para Magistrate bahwa dia tak bersalah atas semua dugaan kegiatan curangnya... lucu juga."}
+{"id": "a854c9025815", "tr": "Baran mengirimiku surat. Dia menulis akan berangkat dalam ekspedisi bersama Caeserius dan beberapa exile cakap. Amukan Kitava menahanku dari Oriath, tapi adikku seharusnya sudah lama kembali. Aku tahu mencari adik seseorang bukan tugas penting bagi seorang Godslayer, tapi firasatku buruk."}
+{"id": "9d3a6f53826d", "tr": "Seharusnya kutinggalkan segalanya dan pulang saat dia pertama menulis bahwa dia bergabung dengan si radikal itu. Kita akan menemukannya. Meluruskan semuanya."}
+{"id": "5919fd09e996", "tr": "Dia dalam masalah, tapi ada kita yang menjaganya. Gunakan keahlianku. Dengan bantuanku, kau bisa melacaknya dalam waktu singkat."}
+{"id": "39b3a11f2181", "tr": "Kau benar-benar melihat adikku? Dia masih hidup? Kalau begitu menemukan tempat persembunyiannya langkah kita berikutnya."}
+{"id": "6bb5ae71e556", "tr": "Sepertinya dia agak tidak waras. Mari terus mengejarnya. Aku yakin dia bisa diselamatkan, exile."}
+{"id": "5d4dbaf74731", "tr": "Jadi begitu. Baran tak bisa diselamatkan. Caeserius... apakah dia paham harganya? Apakah dia tahu nasib yang dia timpakan pada adikku? Aku menyimpan kepahitan yang tak kecil atas sejauh apa dia berusaha menyelamatkan ayahnya, namun di sinilah kita, meninggalkan adikku dalam kegilaan abadi. Tak ada yang bisa dilakukan, tapi tetap saja perih."}
+{"id": "ded943a72218", "tr": "Bahkan setelah semua yang terjadi, aku tak bisa melupakannya. Terus kejar Baran, exile. Mari terus berusaha menyelamatkannya. Kita juga takkan jatuh ke dalam kegilaan yang sama, karena aku akan tetap di sini, di dunia nyata. Akulah yang punya keinginan, dan kaulah yang punya kekuatan. Jika keduanya kita pisahkan, Atlas tak bisa menjebak kita.\r\n\r\nDan suatu hari, kita akan menemukan cara menyelamatkannya."}
+{"id": "12d46b92e9af", "tr": "Sepertinya sudah cukup. Vanguard melakukan evakuasi terbesar dalam sejarah... ratusan kapal... dan Oriath telah ditinggalkan. Setelah dominasi Templar, lalu penindasan di bawah Innocence, lalu pembantaian oleh Kitava, dan akhirnya kehancuran oleh Sirus, jelas pulau kecil kita bukan tempat bagi manusia untuk hidup. Bahkan terkutuk, bisa dibilang, meski kita tak sepenuhnya lepas dari kesalahan atas bencana itu.\r\n\r\nIroni besar bahwa rakyat Oriath kini bergantung pada Karui yang dulu kita perbudak. Aku selalu bilang kalau kau menendang pantat rhoa, suatu hari ia akan menendang kepalamu, tapi aku meremehkan kehormatan tuan rumah baru kita. Mereka berbeda setelah dewa-dewa mereka mati... dan kita pun begitu, setelah dewa kita pergi. Aku bukan penganut, tapi aku bisa merasakannya. Kita sendirian sekarang.\r\n\r\nKita harus bekerja sama menghadapi apa yang datang berikutnya..."}
+{"id": "2f981a0a1568", "tr": "Tak ada gunanya mengunjungi Vault tanpa kunci dari kantor pribadi Dominus di Courts."}
+{"id": "8c8afa47fe6f", "tr": "Caeserius pembuat peta yang ahli, tapi dia tak punya pemahaman militer soal medan. Kalau aku yang membangun benteng, aku tahu di mana akan menempatkannya. Sudah kutandai di Atlas-mu. Mungkin dia bisa membawamu ke sana."}
+{"id": "26d397834a5f", "tr": "Dilihat dari jejak buruan kita, aku bertaruh ada benteng... di sana. Sudah kutandai di Atlas-mu. Mungkin Caeserius bisa membawamu ke sana."}
+{"id": "ab68057a2d45", "tr": "Adikku mungkin sudah hilang, tapi aku akan menuntaskan ini sampai akhir, demi mengenangnya."}
+{"id": "66d8e8329e0b", "tr": "Zana!"}
+{"id": "cf939a1fb01e", "tr": "Tinggalkan aku... Oriath membutuhkanmu!"}
+{"id": "7a16019d6a02", "tr": "Aku menangkapnya!"}
+{"id": "7f13d625abdd", "tr": "Oh, tidak bisa!"}
+{"id": "92849618cb1f", "tr": "Kau tak akan lolos."}
+{"id": "bcf7eca73162", "tr": "Sekarang, Zana!"}
+{"id": "4c0c77aa4989", "tr": "Sekarang!"}
+{"id": "f983e0ae8321", "tr": "Ada yang bilang Citizen Vanguard gagal dalam misinya, tapi aku bilang kita berhasil, dan luar biasa. Oriath mungkin hancur, tapi rakyatnya akan terus hidup, karena kau dan aku ada di luar sana di alam liar tak dikenal menghadapi bahaya yang kalau tidak akan menghancurkan seluruh Wraeclast.\r\n\r\nHidup di Karui Archipelago akan berat, tapi kita sudah melewati yang lebih buruk berkali-kali. Kita akan baik-baik saja."}
+{"id": "18a9b399bde3", "tr": "Pasti ini yang kita cari."}
+{"id": "08c41b36408c", "tr": "Satu mata yang baik sudah cukup bagiku!"}
+{"id": "2b235610b979", "tr": "Demi Oriath!"}
+{"id": "1d426e20bad4", "tr": "Tidak di kotaku!"}
+{"id": "15944e9b58e5", "tr": "Abominasi!"}
+{"id": "a1d65f5d20a5", "tr": "Mungkin terdengar naif, tapi setiap entitas yang kita temui di luar sana yang tidak langsung mencoba memakan kita atau membuat kita gila sudah kemenangan bagiku. Kita harus belajar sebanyak mungkin. Cermati setiap kata The Envoy. Nasib dunia mungkin suatu hari bergantung padanya."}
+{"id": "dd378fcd02df", "tr": "Kau mengusir The Maven untuk sementara, tapi The Envoy masih ada? Itu pertanda buruk. Kukira dia melayani The Maven, tapi kalau bukan, kita mungkin segera menghadapi masalah yang lebih besar..."}
+{"id": "ff831235f2ce", "tr": "Jangan pernah percaya wanita melayang. Aku belajar itu dengan cara pahit di kampanye keduaku, dan lebih baik tak dibahas lagi. Kalau The Maven mencoba berkomunikasi denganmu, pelajari apa yang kau bisa, tapi jangan lengah sedetik pun."}
+{"id": "75f6cb284261", "tr": "Sudah kubilang pekerjaan ini tak pernah berakhir, kan? Kita akan melacak para Conqueror, kita akan menghadapi Sirus, lalu kita pecahkan misteri entitas Maven ini juga. Setelah itu, kita minum, lalu kembali bekerja saat musuh umat manusia berikutnya muncul. Itulah yang kujalani, dan itulah yang akan kita lakukan."}
+{"id": "dc861fe3b52b", "tr": "Setelah semua itu, ternyata The Maven adalah entitas eldritch yang <i>{muda}? Aku sudah melihat banyak hal mengerikan, tapi ini... Seharusnya aku lega. Tapi aku malah dipenuhi kecemasan. Jika <i>{itu} masih anak-anak, kekuatan apa yang dimiliki para tetuanya? Apa yang terjadi saat iblis kosmik itu akhirnya menoleh dengan mata mereka yang tak terhitung ke arah <i>{kita}? Kita berada di jalan yang sangat gelap, Exile."}
+{"id": "8dcbc77092c6", "tr": "Kau <i>{melihat} Baran? Bagaimana mungkin, kalau kau sudah membunuhnya? Kecuali -\r\n\r\nIni The Maven. Pasti dia. Dia menciptakan ulang makhluk-makhluk kuat lain di Atlas demi hiburannya. Tentu dia akan melakukan hal sama pada adikku, mengingat kekuatannya yang luar biasa. Tak ada makhluk di luar sana yang bisa menandinginya, artinya The Maven membangkitkannya untuk menonton pertarungannya melawan <i>{kau}, dan Atlas sudah menjadi medan laga sempurna untuk pertunjukan semacam itu.\r\n\r\nBuat dia terhibur, Exile. Itu memberi kita lebih banyak waktu untuk mempelajarinya. Jika kita bisa memainkannya dengan benar, mungkin Baran masih bisa diselamatkan."}
+{"id": "96a3ca2c7e25", "tr": "Aku benar. The Maven mampu membangkitkan Baran, dan melakukannya sesuka hatinya. Kalau dia alasan Baran tak bisa tenang, kita harus membunuhnya, atau membujuknya melepaskan Baran. Bagaimanapun, kampanye kita masih sangat panjang. Tetap di jalur, Exile."}
+{"id": "463b0c3c8062", "tr": "Kau sudah memberi The Maven pelajaran, tapi dia belum kalah, kalau kita memang bisa mengalahkan entitas seperti dia. Aku bahkan tak yakin kita bisa berkomunikasi dengannya secara bermakna, tapi aku harus menjaga harapan. Terus mainkan permainannya, Exile. Mungkin suatu hari dia akan mengakuimu sebagai setara, dan mungkin kita bisa memintanya mengembalikan Baran."}
+{"id": "f9fab6beee87", "tr": "Caeserius bilang Sirus hampir menyelesaikan sebuah map device. Seharusnya kita sudah menduga ini terjadi begitu kita mencegah para Conqueror saling mengganggu.\r\n\r\nEnergi alat itu yang kian besar membocorkan lokasi benteng rahasia yang tersembunyi dalam badai raksasa. Caeserius bisa membawa kita masuk, dan dari melacak pertemuanmu dengan Sirus, aku tahu dia sedang tidak di sana. Jika kita bisa mencapai map device-nya dan menghancurkannya sebelum dia memakainya, kita mungkin bisa mengakhiri ini sebelum dimulai.\r\n\r\nDunia dipertaruhkan lagi. Persetan bahaya! Kami berdua ikut denganmu. Kalau ini terakhir kalinya kita bicara, ini suatu kehormatan."}
+{"id": "babe018c8904", "tr": "Sirus <i>{hidup?} Kurasa Caeserius senang sekali, kecuali dia segila para Conqueror lainnya. Aku akan mencatat pertemuanmu dengannya. Mungkin kita bisa tahu di mana dia bersembunyi."}
+{"id": "5bafe0ca1a32", "tr": "Kalau kata-kata terakhir adikku adalah peringatan terhadap Sirus, berarti dia memang ancaman besar. Aku bahkan tak pernah memikirkan apa yang bisa dilakukan badainya pada umat manusia jika mengamuk di Wraeclast, bukan di Atlas..."}
+{"id": "4bed58e622cd", "tr": "Ada sesuatu yang terjadi pada Atlas, Exile. Saat kau memasang Watchstone keempat di sebuah Citadel, ada yang menanggapi. Badai di cakrawala... anak sungai menjadi sungai besar... aku bukan orang yang suka metafora, tapi aku tak tahu cara lain menggambarkan rasa kekuatan yang berderak di angin. Kalau Atlas raksasa yang tidur, kekuatan tak dikenal di luar sana perlahan membangunkannya."}
+{"id": "5889ceadad63", "tr": "Selama kau melacak para Conqueror, aku terus mendapati hamparan kehancuran yang ditinggalkan kekuatan tak dikenal. Tanah membentuk ulang dan terbangun dengan kekuatan liar sesudahnya, jadi kukira itu sekadar sifat Atlas, tapi kini kulihat ada pola: badai. Ada badai di luar sana, sangat besar melampaui apa pun yang pernah kita lihat, dan menderu dengan kekuatan cukup untuk menghancurkan apa pun di jalurnya. Badai itu... berani taruhan mataku, kita akan menemukan Awakener yang misterius itu tepat di pusatnya."}
+{"id": "c86aed338b1b", "tr": "Apakah dia orang jahat? Aku memikirkannya saat sulit tidur malam, karena luka yang dia berikan padaku sepertinya takkan pernah sembuh sepenuhnya. Gatalnya seperti lalat lumpur gila, disintegrasi laten itu menggerogotiku dengan kecepatan yang sama seperti kulit tumbuh kembali...\r\n\r\nOh, tapi Sirus. Aku tak bisa membayangkan ditinggalkan dalam kegelapan selama keabadian yang terasa nyata. Aku juga tak bisa membayangkan menjadi begitu hampa hingga menyerang orang-orang yang kucintai. Kurasa, pada akhirnya, itu tak penting. Kita melakukan apa yang harus dilakukan... dan kita akan melakukannya lagi, saat waktunya tiba."}
+{"id": "31e90fdc6a45", "tr": "Dia setia, tapi tak cocok bertugas, karena alasan yang jelas. Kadang aku sendiri ingin punya topi dengan lampu di atasnya. Aku sering tersandung di malam hari saat ke jamban. Tapi mungkin sebaiknya aku tak mempertaruhkan satu-satunya mata baikku dengan api terbuka."}
+{"id": "5fdc5aaf9a4c", "tr": "Navali sudah mati, setahuku. Atau di antara hidup dan mati. Aku bertanya apakah Hinekora bisa menyelamatkan Baran dengan melakukan hal yang sama padanya, dan Navali... dia berbicara dengan amarah untuk pertama dan satu-satunya kali yang pernah kudengar. Satu kata: <i>{bodoh!}\r\n\r\nTak pernah terpikir olehku bahwa kematian hidupnya yang tak berujung mungkin... menyakitkan."}
+{"id": "24292e2c878d", "tr": "Dia itu botol berisi amarah, kalau pernah kulihat. Aku kenal beberapa orang baik yang menderita hal serupa. Saat hal tertentu menimpa seorang prajurit di medan kampanye, dia pulang berubah. Warga sipil takkan pernah mengerti. Biarkan dia melewati rasa sakit dan balas dendamnya sebelum kita minta bantuannya soal para Conqueror."}
+{"id": "95bd63381716", "tr": "Seumur hidup aku tak pernah mempercayai Blackguard. Bertobat atau tidak. Tak pernah, takkan pernah. Si bajingan Gravicius dan murid psikopatnya Cameria... tapi kurasa aku tak boleh menyalahkan Helena untuk itu. Hanya mengganjal bahwa dia masih memegang mataku."}
+{"id": "c1a6ca73a758", "tr": "Sebagai pelacak sendiri, aku tak asing dengan perburuan, tapi dia - dia perwujudan perburuan, dan tak lebih. Aku mencoba meminta bantuannya mengejar para Conqueror, tapi mustahil mendapat jawaban lurus darinya. Kesanku jelas dia sering bertemu mereka saat berkeliaran di alam liar. Dia menganggap... <i>{sangat tinggi} masing-masing dari mereka... bahkan Sirus. Aku tak bisa membayangkan apa yang akan mereka katakan satu sama lain."}
+{"id": "7e4607eedc06", "tr": "Dia cantik - aku bermata satu, bukan buta - tapi dia <i>{jauh} terlalu intens. Aku pernah bekerja dengannya sekali, secara tidak langsung, saat kampanye untuk Templar. Tentu dia takkan ingat. Terlalu tenggelam dalam Tuhan dan pekerjaannya. Kami para prajurit yang mati, dan dia memberi pujian pada yang ilahi. Andai aku bisa mengeluarkan lagu-lagu sialnya dari kepalaku."}
+{"id": "570584af2c82", "tr": "Jejaknya sudah dingin, exile. Para Conqueror mencari Watchstone, tapi kita membela beberapa wilayah terlalu baik. Coba pasang beberapa Watchstone di wilayah yang kurang kita selidiki untuk memancing mereka keluar. Pakai agenda mereka untuk melawan mereka."}
+{"id": "e37d3f501aef", "tr": "Untuk memancing buruan kita, kita harus menggoda mereka dengan umpan. Para Conqueror mencari Watchstone, jadi mari beri mereka kesempatan mendapatkan yang mereka mau. Pasang beberapa Watchstone di Citadel terbuka untuk menarik perhatian mereka. Saat mereka keluar dari persembunyian, kita ambil jejak mereka."}
+{"id": "3c83a6089b75", "tr": "Kita belum tahu banyak soal wilayah itu, Exile. Mari kita jelajahi."}
+{"id": "9e667f9fcea5", "tr": "Kita butuh setidaknya satu Watchstone di Citadel wilayah itu untuk memancing keluar seorang Conqueror."}
+{"id": "3131a26e6a7c", "tr": "Mereka waspada pada kita. Kita butuh setidaknya dua Watchstone di Citadel wilayah itu untuk memancing keluar seorang Conqueror."}
+{"id": "c45d3ea418df", "tr": "Mereka sudah sadar sedang diburu. Kita butuh setidaknya tiga Watchstone di Citadel wilayah itu untuk memancing salah satu Conqueror keluar dari persembunyian."}
+{"id": "84d941077bff", "tr": "Sekarang mereka tahu ini pertarungan sampai mati, Exile. Kita butuh setidaknya empat Watchstone di Citadel wilayah itu untuk memaksa mereka bergerak."}
+{"id": "378b35324ec6", "tr": "Aku melihat petunjuk jejak di Lex Proxima."}
+{"id": "ad8f08b5d1d3", "tr": "Firasatku bilang kita harus menggeledah Tirn's End."}
+{"id": "04d82f17a7c9", "tr": "Kita mungkin perlu menyelidiki Glennach Cairns."}
+{"id": "d894abd98fdd", "tr": "Caeserius mungkin tak suka ini, tapi kita harus melewati Valdo's Rest."}
+{"id": "69303737677e", "tr": "Lex Ejoris menunjukkan tanda-tanda aktivitas musuh."}
+{"id": "8cfb3d1fda10", "tr": "Haewark Hamlet sepertinya menjadi tempat persinggahan buruan kita."}
+{"id": "3eccb730bf0d", "tr": "Rute-rute New Vastir baru saja dilalui seseorang selain kita."}
+{"id": "e337d8eb8502", "tr": "Lira Arthain adalah tempat perlindungan seorang Conqueror. Aku yakin itu."}
+{"id": "e38ff6ddd8e1", "tr": "Ah, Godslayer!"}
+{"id": "28558f5f3c35", "tr": "Namaku Kirac, Komandan Citizen Vanguard. Kami garis depan, memastikan dewa-dewa kejam dan iblis haus darah takkan pernah menyergap kami lagi. Para Templar menyembunyikan sifat sejati dunia dari rakyat, tapi sekarang rahasianya sudah terbongkar, dan kami akan terus waspada. Atau satu mata waspada, dalam kasusku."}
+{"id": "4342dd7b1dcf", "tr": "Kami punya misi penting untukmu, Godslayer, tapi kau takkan percaya sampai melihatnya sendiri. Ambil peta ini dan masukkan ke salah satu map device di bawah. Itu akan membawamu ke alam yang kami sebut Atlas. Setelah kau melihat dunia di seberang dan bertarung sekali dua kali, kita bicara."}
+{"id": "766d2ce70147", "tr": "Setelah kau melihat sekilas Atlas, misi kita mungkin lebih masuk akal. Ada seluruh alam tak terpetakan di luar sana, wilayah tak terhitung seperti yang kau jelajahi, penuh makhluk aneh dan ancaman kuno. Tak ada yang tahu persis apa Atlas itu, tapi bisa kuceritakan pengalaman pribadiku: bahaya, kematian, dan kehilangan.\r\n\r\nKami berusaha sebaik mungkin menjelajahi kedalamannya, tapi terlalu banyak orang baik yang gugur. Kami kewalahan. Itulah sebabnya kami butuh kau. Teruslah menjelajahi Atlas. Cari apa pun yang bisa kita pakai untuk membela Wraeclast. Percayalah, kita akan membutuhkannya melawan kegelapan yang datang."}
+{"id": "620f166b4393", "tr": "Kau bertemu The Envoy? Inilah yang kuharapkan. Dia makhluk misterius, tapi tak pernah jauh dari asuhannya. Dia melayani dan menjaga sosok bernama The Maven, dan dia alasan sebenarnya aku memintamu bekerja dengan kami. Dia... abominasi mengerikan sejenis dengan yang sedang menuju ke sini. Kau mungkin mengira aku gila karena sengaja mencarinya, tapi dia mungkin satu-satunya yang bisa membantu kita. Kau akan mengerti ketika - dan jika - kau menemukannya.\r\n\r\nSesuatu yang gelap akan datang, Godslayer. Waktu sempit. Teruslah menjelajahi Atlas. Di mana The Envoy berada, The Maven pasti tak jauh."}
+{"id": "0186c87bfc92", "tr": "Kau menemukan The Maven! Kalau begitu mungkin kita masih punya peluang. Berusahalah memenangkan hatinya. Dia tertarik pada konflik - makin berdarah, makin baik. Coba masuk lebih dalam ke Atlas. Hibur dia dengan pertarungan. Dia mungkin akan membantu 'mainan kesayangannya' saat waktunya tiba."}
+{"id": "d3e6278227e1", "tr": "Setelah sekian lama, semua kecemasan dan penantian ini... mereka akhirnya di sini. Inilah saatnya, Godslayer. Perjuangan demi nasib Wraeclast. Dari yang bisa kukumpulkan, Atlas adalah harta menggoda yang membuat makhluk-makhluk ini sibuk. Selama kita berperang di alam luar, Wraeclast aman. Jika kita kehilangan Atlas ke tangan mereka, tinggal soal waktu mereka menyadari kita... kita bukan apa-apa bagi mereka, dan itulah peluang terbesar kita. Bantu The Maven. Adu entitas-entitas ini satu sama lain. Mungkin satu-satunya kesempatan kita."}
+{"id": "64dd835059cc", "tr": "Jadi The Maven memberimu alat untuk mulai memburu The Tangle. Aku tahu menemukannya adalah peluang terbaik kita menghadapi para abominasi ini. Serang dia atas namanya, dan kita bisa mulai mengadu mereka."}
+{"id": "40793141032b", "tr": "Dengan perlengkapan baru ini, kita bisa memburu pijakan The Cleansing Fire di Atlas. Serang mereka atas namanya, dan kita bisa membuat mereka bertarung satu sama lain, bukan melawan kita."}
+{"id": "d78cb6d16558", "tr": "Para insinyurku sudah memeriksa kunci itu... semacam undangan yang disengaja, rancangannya hampir seperti upacara. Kalau kau memasukkannya ke Map Device, jalan akan terbuka ke suatu tempat jauh di luar Atlas. Sudah waktunya kita menyerang. Bersiaplah untuk bentrokan."}
+{"id": "f5c79fcd635f", "tr": "Kunci ini bersinar lebih terang di dekat Map Device, seolah ingin memberitahu kita bahwa ia mau dipakai. Ia akan membawamu melampaui Atlas itu sendiri, ke suatu tempat tak dikenal di alam langit. Bukan membela tanah yang dikenal, ini misi ofensif ke wilayah musuh. Ke mana pun ia mengarah, bersiaplah untuk baku hantam."}
+{"id": "07c40a6c52c9", "tr": "Peneliti terbaik kami yakin kau baru saja memenangkan semacam ritual perebutan kendali Atlas melawan The Tangle. Mengalahkan The Infinite Hunger hanya satu tahap konflik, namun. Tak pernah sederhana, ya? Teruslah memburu, Godslayer. Ada sesuatu yang jauh lebih buruk di luar sana, sedang bersiap."}
+{"id": "8bfbe3d47646", "tr": "Ahli strategi kami yakin dengan mengalahkan The Black Star, kau memperkuat klaim The Maven atas Atlas. Belum waktunya merayakan, ya. Ini masih jauh dari selesai. Menurut semua laporan, ada sesuatu yang jauh lebih mematikan di depan. Bersiaplah, Godslayer."}
+{"id": "b525879305bd", "tr": "Inilah saatnya, Godslayer. Kunci itu undangan untuk menghadapi juara utama The Tangle di alam yang jauh. Musuh menantimu, jadi tetap waspada."}
+{"id": "aeea9da28c47", "tr": "Kunci itu bukan mekanisme, bukan juga peta. Tampaknya sebuah undangan. Bersiaplah bertempur. Juara The Cleansing Fire akan siap menyambutmu."}
+{"id": "b63a17d42560", "tr": "Kau sudah menghajar juara The Tangle, tapi ini hanya satu bagian dari ritual kepemilikan antar entitas eldritch. Kau telah memperkuat cengkeraman The Maven atas Atlas, tapi kurasa ini bukan akhir konflik. Tetap waspada."}
+{"id": "28151f94c2e9", "tr": "Aku senang kau selamat dari pertarunganmu dengan utusan The Cleansing Fire, tapi kurasa ini bukan akhir perjuangan The Maven memperebutkan Atlas. Terus bertarung sebagai juaranya, Godslayer. Dia yang terbaik di antara pilihan-pilihan buruk kita."}
+{"id": "d61fb24d3f08", "tr": "Demi para dewa, kau benar-benar berhasil! Kau bertarung melawan iblis eldritch itu dan hidup untuk menceritakannya. Kau memberi kita waktu, Godslayer. Untuk saat ini, The Maven menguasai penuh Atlas, dan dia puas bermain di sana dan membiarkan kita sendiri. Teruskan apa yang kau lakukan... dengan sangat hati-hati."}
+{"id": "db5d12c24cea", "tr": "Cukup banyak yang sudah terjadi di Atlas. Cukup dikatakan, kami mendapat kabar dari sumber yang menyeramkan bahwa 'mereka' yang tak dikenal akan datang. Dilihat dari yang memberi peringatan itu, seluruh Wraeclast terancam jika 'mereka' memperhatikan kita. Yang terbaik bagi semua adalah menarik garis tegas di Atlas dan membuat mereka sibuk di sana."}
+{"id": "21c82e8dd8ed", "tr": "Keluarga. Pria dan wanita pemberani ini punya keluarga. Itulah beda mereka dengan militer tradisional. Tak bermaksud tidak hormat pada rekan seperjuanganku dulu, tapi organisasi ini tidak terdiri dari pemuda penyendiri berpikiran kekerasan. Citizen Vanguard adalah upaya sukarela yang diisi orang-orang biasa yang lelah dengan parade tak berujung malapetaka dan mimpi buruk yang kita sebut Wraeclast. Kubilang kita semua harus bekerja sama menghadapi apa yang datang, dan itulah yang kita lakukan."}
+{"id": "958181f590ed", "tr": "Atlas adalah ancaman besar bagi umat manusia, alam yang tak seperti apa pun yang pernah kita lihat. Ia menawarkan keinginan terliarmu, mendorongmu terus maju ke dalam kegilaan dan bahaya... namun, ia mungkin juga pertahanan terbaik kita. Atlas menarik perhatian makhluk eldritch yang kalau tidak akan menghancurkan kita tanpa berpikir dua kali. Terlalu berbahaya untuk dihubungi, tapi terlalu berharga untuk dibiarkan. Kau lihat posisi kita jadinya.\r\n\r\nDulu kita punya peta Atlas yang lengkap, tapi ia berubah. Ia tumbuh. Setelah peristiwa besar baru-baru ini, bentuknya berubah total. Kita mulai dari nol di saat kita tak boleh buta. Makin banyak kau menjelajahi Atlas, makin besar peluang kita bertahan."}
+{"id": "a6ab6ef43ea8", "tr": "Map device akan membawamu ke tanah yang tak seperti lainnya. Kami menyebutnya Atlas - wilayah tangguh tak terpetakan yang menyimpan bahaya terbesar yang pernah dilihat manusia.\r\n\r\nAlat itu sendiri - atau alat-alatnya, tepatnya, karena kami berhasil mendapatkan tiga - punya sejarah panjang dan penuh cerita. Sebagai arkeolog kami, Helena mungkin tahu lebih banyak soal itu."}
+{"id": "573d0a576d08", "tr": "Dia aneh. Berwujud manusia... dengan buruk. Aku tak tahu harus menilainya bagaimana. Dia suka berpidato samar, tapi setiap katanya bermakna. Kusarankan kau menyimak baik-baik. Kita butuh informasi sebanyak mungkin jika ingin selamat."}
+{"id": "1d0491fd7646", "tr": "The Maven entitas kuat yang gemar memaksa para petarung bertarung sampai mati. Lalu dia membangkitkan mereka untuk mengulanginya lagi dan lagi. Dia sudah menyiksa lebih dari beberapa anak buahku dan menambahkan mereka ke koleksinya... termasuk adikku sendiri.\r\n\r\nSeorang exile terdahulu bekerja dengannya demi kami, sempat menarik minatnya. Tak bertahan lama. Jangan biarkan dia menjadikanmu bagian koleksinya."}
+{"id": "884cff42a3d5", "tr": "Adikku, Baran, salah satu Elderslayer. Aku sangat bangga padanya untuk itu, tapi harga kemenangan itu terlalu mahal. Itu merenggut kewarasannya. Dalam kampanye pertamaku di Atlas, aku bekerja dengan seorang exile yang terpaksa membunuhnya. Tak mungkin berakhir lain. Kukira itu akhir segalanya... tapi The Maven 'mengoleksi' Baran dan terus membangkitkannya untuk permainan sakitnya.\r\n\r\nSetelah semua ini selesai, akan ada perhitungan dengan makhluk itu. Ingat kata-kataku."}
+{"id": "b222cfda3a3c", "tr": "The Elder penyebab kita semua dalam kekacauan ini. Dari yang kudengar, ia memangsa umat manusia ribuan tahun, memakan ingatan dan mengeringkan tubuh. Itu tak bisa kujamin, tapi aku tahu entitas serupa lainnya sudah menyadari ketiadaannya yang tiba-tiba. Kita tak bisa menanggung perhatian semacam itu. Dengan mengalahkan Elder, para Elderslayer mungkin telah mencelakakan kita semua."}
+{"id": "b818a1a98e22", "tr": "Mereka bukan yang pertama menemukan Atlas, tapi mungkin yang paling berdampak. Mereka bekerja dengan seorang wanita bernama Zana Caeserius untuk menyegel entitas bernama The Elder yang menguasai alam itu... dan kemenangan itu merenggut kewarasan kebanyakan dari mereka.\r\n\r\nTak lama kemudian, aku bekerja dengan Zana dan seorang exile kuat untuk mengalahkan para Elderslayer gila, yang saat itu menganggap diri mereka Conqueror. Sayangnya, kami terlalu lambat, dan pemimpin Elderslayer, Sirus, lolos dari Atlas dan menghancurkan upaya pembangunan kembali Oriath. Sudah jatuh tertimpa tangga..."}
+{"id": "407b6ed2eadc", "tr": "Kau belum melihat tragedi sampai melihat bekas rekan terpaksa saling membunuh karena keadaan. Sirus bisa menjadi penyelamat kita melawan kegelapan yang datang, andai dia tidak dilahap kegelapannya sendiri. Exile kuat yang bekerja denganku saat itu memberikan nyawanya untuk memberi Sirus luka nyaris mematikan, lalu delapan ratus anggota Vanguard tewas menuntaskan pekerjaan berdarah itu. Aku sendiri mendapat luka yang takkan pernah sembuh sepenuhnya... dan Zana... yah, sering kali hati menderita luka lebih dalam daripada tubuh. Itulah terakhir kalinya kami bekerja dengannya."}
+{"id": "25550bd13a0a", "tr": "Kau belum melihat tragedi sampai melihat bekas rekan terpaksa saling membunuh karena keadaan. Sirus bisa menjadi penyelamat kita melawan kegelapan yang datang, andai dia tidak dilahap kegelapannya sendiri. Exile kuat yang bekerja denganku saat itu memberikan nyawanya untuk memberi Sirus luka nyaris mematikan, lalu delapan ratus anggota Vanguard tewas menuntaskan pekerjaan berdarah itu. Aku sendiri mendapat luka yang takkan pernah sembuh sepenuhnya... dan Zana... yah, sering kali hati menderita luka lebih dalam daripada tubuh. Itulah terakhir kalinya kami bekerja dengannya."}
+{"id": "c8f2feb7ff7f", "tr": "Jelas pulau kecil kita bukan tempat bagi manusia untuk hidup. Bahkan terkutuk, bisa dibilang, meski kita tak sepenuhnya lepas dari kesalahan atas bencana itu. Kita kira amukan Kitava sudah cukup buruk, belum lagi dominasi Templar dan penindasan di bawah Innocence... tapi Oriath diserang lagi saat kau pergi. Upaya pembangunan kembali sia-sia. Vanguard melakukan evakuasi terbesar dalam sejarah... ratusan kapal... dan Oriath telah ditinggalkan.\r\n\r\nIroni besar bahwa rakyat Oriath kini bergantung pada Karui yang dulu kita perbudak. Aku selalu bilang kalau kau menendang pantat rhoa, suatu hari ia akan menendang kepalamu, tapi aku meremehkan kehormatan tuan rumah baru kita. Mereka berbeda setelah dewa-dewa mereka mati... dan kita pun begitu, setelah dewa kita pergi. Aku bukan penganut, tapi aku bisa merasakannya. Kita sendirian.\r\n\r\nKita harus bekerja sama menghadapi apa yang datang berikutnya..."}
+{"id": "8eb9df0ab9b5", "tr": "Dia punya kisah panjang dan penuh cerita soal Atlas dan ayahnya, tapi kau harus tanya orang lain soal itu. Aku bukan tukang gosip. Yang akan kukatakan: kampanye kita di Atlas berujung pada kematian pria yang dia cintai. Dia tampak dipenuhi keputusasaan setelahnya, lalu kesedihan itu menjadi amarah. Aku tahu seperti apa hasrat balas dendam, Godslayer. Seseorang akan menerima balasannya."}
+{"id": "cf275441ccc1", "tr": "Dulu aku bersumpah takkan pernah mempercayai Blackguard seumur hidupku, bertobat atau tidak. Aku terpaksa dengan berat hati memikirkan ulang itu. Helena sangat penting dalam menyusun sejarah Wraeclast yang menyeramkan dan kuno. Segala yang kita hadapi hari ini berakar pada kejahatan masa lalu."}
+{"id": "a7ace00dffeb", "tr": "Operasimu terlalu penting untuk dilakukan di depan umum. Mari pindah ke hideout-mu."}
+{"id": "6121c01df4b8", "tr": "Kami berhasil membangun map device lain dari suku cadang bekas. Memasangnya di hideout-mu sepertinya ide bagus. Itu akan membuatmu lebih leluasa makan, tidur, dan bernapas dengan penjelajahan Atlas. Itu satu-satunya cara kita bertahan. Kerahkan segalanya, Godslayer."}
+{"id": "3205594dbe01", "tr": "Setelah semua itu, ternyata The Maven adalah entitas eldritch yang <i>{muda}? Pantas dia butuh kau bertarung sebagai juaranya. Dibutuhkan segalanya dari koalisi konyol kita untuk bertahan. Sekumpulan sukarelawan setengah terlatih, seorang Exile, dan anak menetas psikopat berdiri bersama melawan abominasi kosmik... aku butuh minum!"}
+{"id": "2a0acf8d7789", "tr": "Kau bukan exile pertama yang bekerja dengan kami. Wraeclast tampaknya wadah penempa pria dan wanita kuat. Sayangnya, ambisi adalah kelemahan kritis di Atlas. Beberapa pembelot berkeliaran, jadi waspadalah."}
+{"id": "12ddf2a7eeba", "tr": "Saat mundur baru-baru ini, kami terpaksa meninggalkan beberapa perbekalan. Kebanyakan tak akan dirindukan, tapi setidaknya ada satu peta di area itu. Mungkin berguna bagimu, jadi perhatikan."}
+{"id": "de0121bed4d2", "tr": "Salah satu pengintai kami melihat benda yang sangat tak biasa di area yang akan kau jelajahi. Detailnya sedikit, tapi dia belum pernah melihat yang seperti itu. Mungkin berguna jika kau menemukannya."}
+{"id": "5b08d9069425", "tr": "Salah satu teknisi kami mendeteksi sebuah divination card di wilayah itu. Jangan tanya bagaimana mereka tahu, aku tak paham ocehan teknologi. Aku hanya tahu kau pasti ingin mendapatkan kartu itu."}
+{"id": "f5d42898181d", "tr": "Kami melihat fragmen Vaal kuno di peta ini. Sulit dikatakan bagaimana ia sampai dari Wraeclast ke Atlas, tapi kurasa layak dilacak."}
+{"id": "18f93b339bf7", "tr": "Aku menerima laporan tentang lorong misterius penuh jebakan mematikan di peta ini. Firasatku kau cukup gila untuk menantangnya. Lakukan sesukamu, tapi jangan sampai mati."}
+{"id": "5fdb520a6fbc", "tr": "Kau harus hati-hati di yang ini. Sesuatu tampaknya mengintai di bawah tanah. Kami kehilangan dua prajurit karena cakar yang menarik mereka hilang dari pandangan dalam sekejap."}
+{"id": "a747a205c34b", "tr": "Peta di depan tampaknya dipenuhi kelompok monster yang rusak. Kusarankan hati-hati, tapi area itu pasti lebih aman jika kau berhasil membersihkannya."}
+{"id": "5ad4bfe44e12", "tr": "Kami sudah beberapa kali bentrok dengan penyerbu dari luar Atlas, tapi peta ini punya konsentrasi makhluk haus darah yang tak biasa. Kurasa mereka merencanakan sesuatu, dan kusarankan kau menghentikan mereka sebelum mereka memanggil yang lebih buruk."}
+{"id": "63960614f8ef", "tr": "Menurut semua laporan, area ini berisi setidaknya satu binatang kuat yang membeku dalam semacam kristal. Pribadi, aku akan membiarkannya terperangkap, tapi terserah kau."}
+{"id": "74e74a98836e", "tr": "Ancaman Atlas umum sudah bisa kami tangani, tapi ada binatang sangat mematikan di peta ini yang sudah membunuh selusin anak buahku. Lakukan apa yang kau lakukan... tanpa ampun."}
+{"id": "565f9f17b1f4", "tr": "Si biru brengsek itu mencoba mendapatkan pijakan di Atlas. Jangan biarkan! Beri mereka tendangan balas dendam di pantat... demi Vanguard."}
+{"id": "b9660bfef794", "tr": "Beberapa anak buahku melihat timbunan kuno di peta ini. Tentu saja itu jebakan, tapi aku yakin kau bisa menanganinya."}
+{"id": "732eeee24129", "tr": "Kami mendeteksi ketidakstabilan di peta ini, dan bukan yang biasa. Terbaca seperti robekan pada jalinan realitas itu sendiri. Aku tak tahu bagaimana kekerasan bisa menyelesaikan masalah seperti itu, tapi aku yakin kau akan menemukan caranya."}
+{"id": "f0a99142a8d2", "tr": "Yang ini bukan petualangan biasa, Godslayer. Peta ini mengarah ke ingatan mentah, pertarungan melawan penjaga makhluk bernama The Elder. Itu terjadi lama sekali, tapi entah bagaimana, ingatan bisa tetap nyata di Atlas... dan mematikan. Hati-hati."}
+{"id": "ac83c51083ec", "tr": "Peta ini berisi monolit aneh yang kami lihat dari jauh. Seperti segalanya di Atlas, mungkin ini jebakan, tapi aku yakin kau akan sengaja menerobos masuk. Semoga berhasil."}
+{"id": "7324c0a2b12a", "tr": "Ada semacam taman aneh di peta ini. Aku tak bisa memahami laporannya. Waspadalah."}
+{"id": "cda3d471bb0c", "tr": "Kau akan bekerja dengan Sister Cassia di yang ini. Area itu sepenuhnya dikuasai jamur terkontaminasi. Kalau kau cukup baik mempertahankan pompanya, dia mungkin memberimu sedikit pujian karena membantunya."}
+{"id": "bb67d5ce2212", "tr": "Sister Cassia meminta bantuan di peta ini. Dia memasang pompanya untuk melawan infeksi jamur terkontaminasi, dan dia butuh seseorang yang ahli kekerasan untuk menahan reaksi saat dia memulai operasinya. Selamat bersenang-senang, Godslayer."}
+{"id": "56c9c0a37dd6", "tr": "Aku tahu ini terdengar gila, tapi suara jahat membisikkan sesuatu di telingaku belum lama ini, memintamu mengunjungi area ini... Aku ragu apakah harus menyebut misi ini, tapi ini bukan jebakan pertama yang kau sengaja picu. Tetap waspada."}
+{"id": "1a6505d8c3db", "tr": "Tane sudah di wilayah itu melakukan penelitian. Dia bilang butuh bantuan jenis kekerasan, dan aku langsung tahu siapa yang harus kukirim. Jangan terlalu bersenang-senang."}
+{"id": "cb388f3f7447", "tr": "Pengaruh mengerikan menetap di peta ini, menumbuhkan bahaya tak dikenal. Tetap siaga tinggi."}
+{"id": "a8797dcab28c", "tr": "Gema kekuatan yang memudar masih bergema di peta ini. Tua, tapi belum kuno, dan samar mengingatkanku pada seseorang yang dulu kukenal. Sangat aneh, dan mungkin berbahaya. Tetap waspada."}
+{"id": "6fc293095dda", "tr": "Para Kalguuran bekerja di wilayah ini, dan kurasa mereka siap dengan 'keahlian'-mu. Lihat apakah kau bisa menggali sesuatu yang menarik."}
+{"id": "30578b90ca9f", "tr": "Anak buahku bertemu Trialmaster di peta ini. Kalau kau mau menerima tantangannya, dia menunggu. Aku pasti tidak akan melakukannya."}
+{"id": "1fd2e6ed4540", "tr": "Ada serangkaian altar aneh di peta ini. Kami menghindari area itu, tapi aku yakin kau akan menerobos dan... menyentuh barang-barang. Tetap jaga akalmu."}
+{"id": "54d066b3c43d", "tr": "Salah satu anak buahku baru-baru ini membuntuti seorang berandal. Kurasa ada timbunan barang curian di peta ini. Para penjahat pasti punya teknologi map device sendiri, tapi setidaknya hanya dipakai untuk pertukaran gelap. Timbunannya boleh diambil, kalau kau bisa menemukannya."}
+{"id": "9e410c4d38a7", "tr": "Sejauh yang kami tahu, ada ingatan mentah melayang di peta ini, tapi kami tak bisa mengenalinya dari jauh. Kusarankan kau melihatnya, kalau berminat."}
+{"id": "4fb8d579ae81", "tr": "Aduh. Belum pernah ada jebakan seterang peta yang tampak polos ini. Tak ada monster, dan kami melihat peti besar tak terhitung. Tak seorang pun anak buahku mau melangkah ke sana, jadi kuserahkan penjelajahannya padamu."}
+{"id": "1d191a0a5901", "tr": "Aku tahu Atlas bisa menyimpan kesan ingatan yang kuat, tapi tetap mengganggu bertemu dengan ingatanku sendiri. Peta ini mengarah ke ingatan mentah, pertarungan melawan seorang Elderslayer. Kau mungkin bahkan melihat adikku, Baran, tapi itu bukan dia sebenarnya. Hanya gema... jadi jangan menahan diri demi aku."}
+{"id": "0930aa74cd3d", "tr": "Ah, Pertempuran Phaaryl. Brigadeku diperintahkan menyerang apa yang menurut para komandan kami pos kecil Harbinger. Singkatnya, mereka salah. Itu sebenarnya basis utama seluruh invasi. Empat ribu orang berbaris ke medan perang itu. Seminggu kemudian, saat armada Oriath tiba menutupi pelarian kami, hanya dua ratus dari kami yang masih hidup. Kami menimbulkan kerusakan - percayalah - tapi pemuda bersemangat yang masuk pertempuran itu keluar dengan kecewa dan lelah."}
+{"id": "7b6a66211d88", "tr": "Mungkin Dominus mengira dia bisa membuang orang-orang tak diinginkan dari Oriath hanya dengan mengirim mereka pergi, tapi kalau begitu dia salah. Suatu musim semi, aku ditugaskan di kompi yang memburu kelompok exile yang jadi... bermasalah. Mereka mulai bekerja sama menjarah jalur pelayaran dan karavan pasokan, dan percayalah, kami para prajurit kewalahan. Tak yakin bagaimana aku selamat dari tugas itu. Jujur saja... Tak banyak yang selamat."}
+{"id": "d3c522c61ea4", "tr": "Para Templar menyebut iman mereka perisai - dan senjata. Aku melihat beberapa hal di Wraeclast yang membuatku bertanya seberapa benar ucapan itu. Monster yang kudengar tak berotak, mengitari kuil aneh, berdoa pada tuhan mereka. Tak ada yang mau mendengar di kampung, jadi aku diam, tapi aku melihat apa yang kulihat."}
+{"id": "abd87ec8a18a", "tr": "Ada banyak bahaya yang menunggu di Wraeclast. Beberapa memanfaatkan dorongan dasar manusia, seperti rasa ingin tahu. Di masa awal komandoku yang pertama, kami memasuki lembah dan mendapati abominasi yang kami kejar terkurung dalam kristal. Dalam kelengahan, kami mengira pertemuan ini seperti yang pernah kami lihat, dengan satu makhluk utama dan beberapa bawahan. Namun, kami tak siap saat beberapa musuh kuat muncul. Kami kehilangan dua prajurit baik dalam pergulatan itu. Seharusnya aku lebih memperhatikan."}
+{"id": "236bfde89371", "tr": "Setelah pembantaian di Phaaryl, aku mimpi buruk berbulan-bulan. Aku bermimpi aku seorang Harbinger. Aku bermimpi sesama prajuritku menyerangku, dan aku harus membantai mereka untuk bertahan hidup. Entah kenapa, aku selalu bangun merasa... bersalah. Bukan karena membunuh sesamaku, karena itu cuma mimpi, tapi... karena selamat dari yang nyata. Aneh, ya? Merasa bersalah karena tidak mati? Andai aku bisa kembali dan memberi tahu pemuda yang hancur itu... bahwa itu bukan salahnya.\r\n\r\nAhem... cukup bernostalgia. Kembali bekerja."}
+{"id": "e6f939938862", "tr": "Wraeclast rumah bagi banyak bahaya, tapi yang paling merasuk pastilah roh-roh pengembara terkutuk itu. Aku bahkan pernah dirasuki mereka, lebih dari sekali. Oh, pengalaman aneh, kuakui, tapi bisa dilawan. Kalau menimpamu, ah, aku yakin kau akan melepaskannya... akhirnya."}
+{"id": "c9a69651d9e7", "tr": "Mereka yang tak bisa kita bujuk membantu karena kebutuhan bersama biasanya mau menawarkan perlengkapan dan jasa untuk emas. Alva sumber kekayaan kuno yang tak habis, dan aku tak merasa perlu bertanya dari mana asalnya."}
+{"id": "85c4058752b3", "tr": "Aku tak punya keberatan moral memakai penelitian Tane. Nasib dunia dipertaruhkan. Kita tak boleh terpaku pada penggunaan penyiksaan... dan operasi tak perlu... dan eksperimen aneh. Ini... perlu. Itulah pendirianku."}
