@@ -20,7 +20,7 @@
 
 ## ✨ Sekilas
 
-Game ini tidak punya bahasa Indonesia resmi. Mod ini **menimpa slot bahasa Thai** dengan terjemahan Indonesia, jadi Anda cukup memilih *ไทย* di menu bahasa dan semuanya tampil dalam Bahasa Indonesia.
+Game ini tidak punya bahasa Indonesia resmi. Mod ini **menimpa slot bahasa English** dengan terjemahan Indonesia, jadi pilih *English* di menu bahasa. Untuk kembali ke English asli, uninstall mod.
 
 | | |
 |---|---|
@@ -30,7 +30,7 @@ Game ini tidak punya bahasa Indonesia resmi. Mod ini **menimpa slot bahasa Thai*
 | 📦 **Portabel** | Satu exe + satu `translations.json`, bisa disalin ke PC lain |
 | 🧪 **Divalidasi** | Setiap baris dicek: placeholder, tag markup, dan kurung `{}` harus identik dengan aslinya |
 
-> **Penting:** teks yang berasal dari server GGG (misalnya layar perjanjian/ToS) tidak bisa diubah dari sisi klien.
+> **Penting:** teks yang berasal dari server GGG (misalnya label filter Pasar dan layar perjanjian/ToS) tidak bisa diubah dari sisi klien, jadi tampil dalam bahasa Inggris.
 
 ---
 
@@ -58,7 +58,7 @@ Teks yang belum diterjemahkan **tidak merusak game**: otomatis tampil dalam baha
 
 1. **Tutup** Path of Exile 2.
 2. Jalankan **`PoE2-Indonesia.exe`** dan pilih **`1`** (Install / Update). Folder game Steam dicari otomatis.
-3. Buka game → **Options → Language → ไทย** → restart game.
+3. Buka game → **Options → Language → English** → restart game.
 
 ```text
 PoE2-Indonesia.exe
@@ -117,11 +117,11 @@ flowchart LR
     B -->|terjemahkan| C[translations/*.jsonl]
     C -->|validasi| D[translations.json]
     D --> E[PoE2-Indonesia.exe]
-    E -->|tulis ulang bundle<br/>+ backup| F[(Slot Thai<br/>di game)]
+    E -->|tulis ulang bundle<br/>+ backup| F[(Slot English<br/>di game)]
 ```
 
-- Format `.datc64`/`.datcl64` pada slot **Thai** ditulis ulang dengan teks Indonesia; nama file tetap Thai agar game memuatnya.
-- Deskripsi stat (`.csd`) memakai fallback ke English.
+- Tabel `.datc64`/`.datcl64` slot **English** (`data/balance/`) yang berisi teks terjemahan ditulis ulang; file lain tidak disentuh.
+- Slot Thai tidak dipakai lagi karena teks kiriman server akan ikut berbahasa Thai.
 - Installer ditulis dalam **Rust** dan membaca/menulis format bundle Oodle langsung, tanpa .NET.
 
 ---

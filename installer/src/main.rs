@@ -1,5 +1,5 @@
 //! PoE2 Bahasa Indonesia — installer/uninstaller.
-//! Replaces the Thai language slot with Indonesian UI/dialogue (names and gameplay terms stay English).
+//! Replaces one language slot (normally English) with Indonesian UI/dialogue (names and gameplay terms stay English).
 //!
 //! Usage: poe2-indonesia.exe [install|uninstall] [path to "Path of Exile 2" folder]
 //! Without arguments it shows a menu.
@@ -153,7 +153,10 @@ fn install(game: &Path, test_out: Option<&Path>) -> Res<()> {
     println!("Membaca index game...");
     let mut idx = index::Index::open(&b2)?;
 
-    let slot = format!("data/balance/{}/", pkg.slot);
+    // English is the game's default language: its tables sit directly in data/balance/ and need no font,
+    // layout or stat description changes. Server-sent text (e.g. trade filters) then arrives in English too.
+    let english = pkg.slot == "english";
+    let slot = if english { "data/balance/".to_string() } else { format!("data/balance/{}/", pkg.slot) };
     let mut outputs: BTreeMap<String, Vec<u8>> = BTreeMap::new();
     let keeps: HashMap<&str, Regex> = pkg
         .tables
@@ -164,7 +167,7 @@ fn install(game: &Path, test_out: Option<&Path>) -> Res<()> {
 
     let paths: Vec<String> = idx.paths.clone();
     // 1) language tables: English content (+ Indonesian for the configured columns) under the slot's file names
-    for p in paths.iter().filter(|p| p.starts_with(&slot)) {
+    for p in paths.iter().filter(|p| p.starts_with(&slot) && !p[slot.len()..].contains('/')) {
         if outputs.contains_key(p) {
             continue;
         }
@@ -173,23 +176,28 @@ fn install(game: &Path, test_out: Option<&Path>) -> Res<()> {
         let Ok(en) = idx.read(&en_path) else { continue };
         let (stem, ext) = name.rsplit_once('.').unwrap_or((name, ""));
         let wide = ext == "datcl64";
-        let content = match pkg.tables.get(stem) {
+        let translated = match pkg.tables.get(stem) {
             Some(t) if ext == "datc64" || ext == "datcl64" => match dat::apply(&en, wide, t, keeps.get(stem), &pkg.strings) {
                 dat::Outcome::Applied(v, n) => {
                     cells += n;
-                    v
+                    (n > 0).then_some(v)
                 }
                 dat::Outcome::LayoutChanged => {
                     changed_layout.push(name.to_string());
-                    en
+                    None
                 }
             },
-            _ => en,
+            _ => None,
         };
+        // English slot: untouched files stay where they are
+        if english && translated.is_none() {
+            continue;
+        }
+        let content = translated.unwrap_or(en);
         outputs.insert(p.clone(), content);
     }
     // 2) stat descriptions: drop the slot language so mods show in English
-    for p in paths.iter().filter(|p| p.starts_with("data/statdescriptions/") && p.ends_with(".csd")) {
+    for p in paths.iter().filter(|p| !english && p.starts_with("data/statdescriptions/") && p.ends_with(".csd")) {
         if outputs.contains_key(p) {
             continue;
         }
@@ -270,7 +278,11 @@ fn install(game: &Path, test_out: Option<&Path>) -> Res<()> {
     if !changed_layout.is_empty() {
         println!("Catatan: {} tabel berubah struktur setelah update game dan dibiarkan English: {}", changed_layout.len(), changed_layout.join(", "));
     }
-    println!("Di game: Options > Language > pilih \"ไทย\" (Thai), lalu restart game.");
+    if english {
+        println!("Di game: Options > Language > pilih \"English\", lalu restart game.");
+    } else {
+        println!("Di game: Options > Language > pilih \"ไทย\" (Thai), lalu restart game.");
+    }
     Ok(())
 }
 
@@ -302,7 +314,8 @@ fn run() -> Res<()> {
     }
     let game = find_game(game_arg)?;
     println!("Folder game: {}", game.display());
-    if game_running() {
+    // selftest only reads the game files, so it may run while the game is open
+    if action.as_deref() != Some("selftest") && game_running() {
         return err("Path of Exile 2 sedang berjalan. Tutup game dulu, lalu jalankan lagi.");
     }
     match action.as_deref() {

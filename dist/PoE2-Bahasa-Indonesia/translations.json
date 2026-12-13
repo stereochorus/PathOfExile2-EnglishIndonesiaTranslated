@@ -1,8 +1,8 @@
 {
  "name": "PoE2 Bahasa Indonesia",
  "version": "2026.12.13",
- "slot": "thai",
- "stat_lang": "Thai",
+ "slot": "english",
+ "stat_lang": "",
  "tables": {
   "npctextaudio": {
    "width": 143,

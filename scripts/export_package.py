@@ -19,7 +19,7 @@ for t, cols in {**config.DIALOGUE, **config.UI}.items():
     e = {'width': width, 'columns': [off[c] for c in cols], 'id_column': off.get('Id'), 'keep_id': None}
     if t == 'clientstrings': e['keep_id'] = config.CLIENTSTRINGS_KEEP.pattern
     tables[t] = e
-pkg = {'name': 'PoE2 Bahasa Indonesia', 'version': datetime.date.today().strftime('%Y.%m.%d'), 'slot': 'thai',
-       'stat_lang': 'Thai', 'tables': tables, 'strings': strings}
+pkg = {'name': 'PoE2 Bahasa Indonesia', 'version': datetime.date.today().strftime('%Y.%m.%d'), 'slot': 'english',
+       'stat_lang': '', 'tables': tables, 'strings': strings}
 json.dump(pkg, open(OUT + r'\translations.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('strings', len(strings), 'skipped', bad, 'tables', len(tables))
