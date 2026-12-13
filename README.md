@@ -121,7 +121,6 @@ flowchart LR
 ```
 
 - Tabel `.datc64`/`.datcl64` slot **English** (`data/balance/`) yang berisi teks terjemahan ditulis ulang; file lain tidak disentuh.
-- Slot Thai tidak dipakai lagi karena teks kiriman server akan ikut berbahasa Thai.
 - Installer ditulis dalam **Rust** dan membaca/menulis format bundle Oodle langsung, tanpa .NET.
 
 ---
