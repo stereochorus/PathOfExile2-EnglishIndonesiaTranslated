@@ -4,7 +4,7 @@
 
 <br>
 
-![Status](https://img.shields.io/badge/status-dalam%20pengerjaan-d4a94f?style=for-the-badge&labelColor=17141c)
+![Status](https://img.shields.io/badge/status-lengkap-d4a94f?style=for-the-badge&labelColor=17141c)
 ![Bahasa](https://img.shields.io/badge/bahasa-Indonesia-b3261e?style=for-the-badge&labelColor=17141c)
 ![Installer](https://img.shields.io/badge/installer-Rust-dea584?style=for-the-badge&logo=rust&logoColor=white&labelColor=17141c)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%C2%B7%20Steam-1b2838?style=for-the-badge&logo=steam&logoColor=white)
@@ -41,30 +41,16 @@ Game ini tidak punya bahasa Indonesia resmi. Mod ini **menimpa slot bahasa Thai*
 <tr><td>Teks UI (menu, pesan sistem, tips, notifikasi, perintah)</td><td><code>████████████████████</code> 100%</td><td align="right">13.256 / 13.256</td></tr>
 <tr><td>Quest tracker + judul quest</td><td><code>████████████████████</code> 100%</td><td align="right">2.582 / 2.582</td></tr>
 <tr><td>UI percakapan <code>uitalktext</code></td><td><code>████████████████████</code> 100%</td><td align="right">98 / 98</td></tr>
-<tr><td>Dialog NPC</td><td><code>████░░░░░░░░░░░░░░░░</code> 21%</td><td align="right">5.934 / 28.388</td></tr>
-<tr><td>Ucapan karakter pemain</td><td><code>░░░░░░░░░░░░░░░░░░░░</code> 0%</td><td align="right">66 / 15.877</td></tr>
-<tr><td><b>Total</b></td><td><code>███████░░░░░░░░░░░░░</code> <b>34%</b></td><td align="right"><b>19.354 / 57.619</b></td></tr>
+<tr><td>Dialog NPC</td><td><code>████████████████████</code> 100%</td><td align="right">28.388 / 28.388</td></tr>
+<tr><td>Ucapan karakter pemain</td><td><code>████████████████████</code> 100%</td><td align="right">15.877 / 15.877</td></tr>
+<tr><td><b>Total</b></td><td><code>████████████████████</code> <b>100%</b></td><td align="right"><b>57.619 / 57.619</b></td></tr>
 </table>
 
 > Baris UI di atas sudah termasuk nama quest dan varian konsol (XBOX/PlayStation) yang tampil saat memakai gamepad.
 
 Teks yang belum diterjemahkan **tidak merusak game**: otomatis tampil dalam bahasa Inggris.
 
-<details>
-<summary><b>Dialog NPC yang sudah selesai</b></summary>
-
-<br>
-
-| Babak | Karakter |
-|---|---|
-| **Act 1** | Una, Renly, Finn, Leitis, Hooded One / Sin, Count Geonor, Lachlann, para bos hutan |
-| **Act 2** | Asala, Zarka, Risu, Balbala, Azmadi, Zarokh, Shambrin, Rudja, Jamanra, para pembelot |
-| **Act 3** | Alva, Servi, Oswald |
-| **Lainnya** | Dialog Incursion (Alva) lewat `uitalktext` |
-
-Berikutnya: Rog, Makoru, Tavakai, Kaimana, lalu Doryani (±1.900 baris).
-
-</details>
+> Seluruh dialog NPC dan ucapan karakter sudah diterjemahkan. Terjemahan dialog dibuat dengan bantuan mesin dan belum diuji semuanya di dalam game, jadi laporan koreksi sangat diterima.
 
 ---
 
