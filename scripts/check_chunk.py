@@ -2,7 +2,7 @@
 import sys, os, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import validate
-SP = r'C:\Users\sabaw\AppData\Local\Temp\claude\s\431564105661\scratchpad\chunks'
+SP = r'D:\tmp\poe2-thai\work\chunks'
 n = sys.argv[1]
 def unesc(s): return re.sub(r'\\(\\|r|n|t)', lambda m: {'\\':'\\','r':'\r','n':'\n','t':'\t'}[m.group(1)], s)
 en = {}

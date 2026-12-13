@@ -1,6 +1,6 @@
 """python add_chunk.py N  : reads scratchpad/chunks/cN_out.tsv ('line<TAB>translation'), maps via cN_ids.json, runs add.py dialogue"""
 import sys, json, subprocess, os
-SP = r'C:\Users\sabaw\AppData\Local\Temp\claude\s\431564105661\scratchpad\chunks'
+SP = r'D:\tmp\poe2-thai\work\chunks'
 n = sys.argv[1]
 ids = json.load(open(f'{SP}\\c{n}_ids.json'))
 out = []; seen = set()

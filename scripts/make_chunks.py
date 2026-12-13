@@ -2,7 +2,7 @@
    scratchpad/chunks/cN.txt  (N<TAB>escaped en)   and cN_ids.json"""
 import sys, json, glob, re, collections, os
 ROOT = r'D:\tmp\poe2-thai'
-SP = r'C:\Users\sabaw\AppData\Local\Temp\claude\s\431564105661\scratchpad\chunks'
+SP = r'D:\tmp\poe2-thai\work\chunks'
 os.makedirs(SP, exist_ok=True)
 K, SIZE = int(sys.argv[1]), int(sys.argv[2])
 done = set()
